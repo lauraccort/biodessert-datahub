@@ -1,4 +1,4 @@
-Extração em 2026-12-02
+Extração em 2026-12-11
 
 Consultas que falharam: nenhuma
 
@@ -133,6 +133,58 @@ Buscas:
   Canela em pó (SR Legacy): 1 mantidos
   Whey protein isolado (Foundation): 0 mantidos
   Whey protein isolado (SR Legacy): 1 mantidos
+  Graviola (Foundation): 0 mantidos
+  Graviola (SR Legacy): 1 mantidos
+  Pitanga (Foundation): 0 mantidos
+  Pitanga (SR Legacy): 1 mantidos
+  Carambola (Foundation): 0 mantidos
+  Carambola (SR Legacy): 1 mantidos
+  Jaca (Foundation): 0 mantidos
+  Jaca (SR Legacy): 1 mantidos
+  Tamarindo (Foundation): 0 mantidos
+  Tamarindo (SR Legacy): 1 mantidos
+  Melancia (Foundation): 0 mantidos
+  Melancia (SR Legacy): 1 mantidos
+  Melão cantalupo (Foundation): 1 mantidos
+  Melão cantalupo (SR Legacy): 1 mantidos
+  Cereja (Foundation): 1 mantidos
+  Cereja (SR Legacy): 1 mantidos
+  Figo (Foundation): 0 mantidos
+  Figo (SR Legacy): 1 mantidos
+  Ameixa (Foundation): 0 mantidos
+  Ameixa (SR Legacy): 1 mantidos
+  Pera (Foundation): 1 mantidos
+  Pera (SR Legacy): 1 mantidos
+  Uva-passa (Foundation): 1 mantidos
+  Uva-passa (SR Legacy): 1 mantidos
+  Coco ralado (Foundation): 0 mantidos
+  Coco ralado (SR Legacy): 1 mantidos
+  Leite sem lactose (Foundation): 0 mantidos
+  Leite sem lactose (SR Legacy): 0 mantidos
+  Leite de cabra (Foundation): 0 mantidos
+  Leite de cabra (SR Legacy): 1 mantidos
+  Iogurte natural desnatado (Foundation): 0 mantidos
+  Iogurte natural desnatado (SR Legacy): 1 mantidos
+  Leitelho (buttermilk) (Foundation): 0 mantidos
+  Leitelho (buttermilk) (SR Legacy): 1 mantidos
+  Creme azedo (sour cream) (Foundation): 1 mantidos
+  Creme azedo (sour cream) (SR Legacy): 1 mantidos
+  Mascarpone (Foundation): 0 mantidos
+  Mascarpone (SR Legacy): 0 mantidos
+  Queijo cottage desnatado (Foundation): 0 mantidos
+  Queijo cottage desnatado (SR Legacy): 1 mantidos
+  Clara de ovo em pó (Foundation): 1 mantidos
+  Clara de ovo em pó (SR Legacy): 1 mantidos
+  Farelo de trigo (Foundation): 0 mantidos
+  Farelo de trigo (SR Legacy): 1 mantidos
+  Cevada em grão (Foundation): 0 mantidos
+  Cevada em grão (SR Legacy): 1 mantidos
+  Raiz de chicória (Foundation): 0 mantidos
+  Raiz de chicória (SR Legacy): 1 mantidos
+  Tupinambo (alcachofra-de-jerusalém) (Foundation): 0 mantidos
+  Tupinambo (alcachofra-de-jerusalém) (SR Legacy): 1 mantidos
+  Banana verde (farinha) (Foundation): 0 mantidos
+  Banana verde (farinha) (SR Legacy): 0 mantidos
   Uva (ID 174683, SR Legacy): mantido
   Kiwi (ID 168153, SR Legacy): mantido
   Leite evaporado (ID 171276, SR Legacy): mantido
@@ -159,18 +211,18 @@ Conferência dos IDs anotados pelas colegas:
   Iogurte natural integral: ID das colegas 171284 -> igual ao encontrado pela busca
 
 Produtos comerciais mantidos: 100
-Ingredientes básicos mantidos: 90
-Resultados excluídos: 472
+Ingredientes básicos mantidos: 119
+Resultados excluídos: 660
   palavra fora do escopo: 104
   categoria fora do escopo: 39
   descrição sem o termo buscado: 1
-  palavra proibida: 22
-  faltam as palavras: 306
+  palavra proibida: 26
+  faltam as palavras: 490
 
 Produtos comerciais sem lista de ingredientes: 0
 Produtos com o campo de microrganismos preenchido: 0
 Linhas de ingredientes: 1115 (compostas, com subingredientes entre parênteses: 149)
-Valores de nutrientes: 9287
+Valores de nutrientes: 11643
 
 Agentes e grupos nos produtos comerciais (número de produtos, de 100):
   carragena: 48

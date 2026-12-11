@@ -212,6 +212,52 @@ INGREDIENTES_BASICOS = {
     "Canela em pó": ("aroma/especiaria", "spices cinnamon ground", ["cinnamon", "ground"], []),
     "Whey protein isolado": ("proteína", "beverages whey protein powder isolate",
                              ["whey", "isolate"], []),
+
+    # ---- ampliação de 11/12/2026 ----
+    # Frutas. Frutas brasileiras como açaí, cupuaçu, caju, cajá, umbu e jabuticaba não existem no
+    # FoodData Central: virão da TACO. Aqui entram as que o USDA tem.
+    "Graviola": ("fruta", "soursop raw", ["soursop", "raw"], FRUTAS_PROIBIDAS),
+    "Pitanga": ("fruta", "pitanga surinam-cherry raw", ["pitanga", "raw"], FRUTAS_PROIBIDAS),
+    "Carambola": ("fruta", "carambola starfruit raw", ["carambola", "raw"], FRUTAS_PROIBIDAS),
+    "Jaca": ("fruta", "jackfruit raw", ["jackfruit", "raw"], FRUTAS_PROIBIDAS),
+    "Tamarindo": ("fruta", "tamarinds raw", ["tamarind", "raw"], FRUTAS_PROIBIDAS),
+    "Melancia": ("fruta", "watermelon raw", ["watermelon", "raw"], ["seed"] + FRUTAS_PROIBIDAS),
+    "Melão cantalupo": ("fruta", "melons cantaloupe raw", ["cantaloupe", "raw"], FRUTAS_PROIBIDAS),
+    "Cereja": ("fruta", "cherries sweet raw", ["cherries", "sweet", "raw"],
+               ["maraschino"] + FRUTAS_PROIBIDAS),
+    "Figo": ("fruta", "figs raw", ["figs", "raw"], FRUTAS_PROIBIDAS),
+    "Ameixa": ("fruta", "plums raw", ["plums", "raw"], FRUTAS_PROIBIDAS),
+    "Pera": ("fruta", "pears raw", ["pears", "raw"], ["asian", "prickly"] + FRUTAS_PROIBIDAS),
+    "Uva-passa": ("fruta", "raisins seedless", ["raisins", "seedless"],
+                  ["golden", "chocolate", "yogurt", "cooked"]),
+    "Coco ralado": ("fruta", "nuts coconut meat dried desiccated not sweetened",
+                    ["coconut", "dried"], [", sweetened", "toasted", "cream", "milk"]),
+    # ", sweetened" barra o coco adoçado sem barrar o "not sweetened"
+    # Laticínios, ovos e proteínas
+    "Leite sem lactose": ("base láctea", "milk lactose free", ["milk", "lactose"],
+                          LACTEOS_PROIBIDAS + ["dry", "powder", "cheese", "yogurt"]),
+    "Leite de cabra": ("base láctea", "milk goat fluid", ["milk", "goat"],
+                       ["dry", "powder", "cheese", "chocolate"]),
+    "Iogurte natural desnatado": ("base láctea", "yogurt plain skim milk",
+                                  ["yogurt", "plain", "skim"], NAO_LACTEOS + ["frozen", "fruit"]),
+    "Leitelho (buttermilk)": ("base láctea", "milk buttermilk fluid cultured lowfat",
+                              ["buttermilk", "cultured"], ["dried", "powder"]),
+    "Creme azedo (sour cream)": ("base láctea", "cream sour cultured", ["cream", "sour"],
+                                 ["imitation", "substitute", "reduced", "light", "fat free",
+                                  "dip"]),
+    "Mascarpone": ("base láctea", "cheese mascarpone", ["mascarpone"], []),
+    "Queijo cottage desnatado": ("base láctea", "cheese cottage nonfat uncreamed dry curd",
+                                 ["cottage", "nonfat"], ["fruit", "vegetables"]),
+    "Clara de ovo em pó": ("ovo", "egg white dried", ["egg", "white", "dried"],
+                           ["stabilized", "glucose reduced", "flakes"]),
+    # Fibras e alimentos fonte de prebióticos. Inulina, FOS, GOS e outros isolados não estão
+    # no FoodData Central: ficam nas fichas de ingredientes funcionais.
+    "Farelo de trigo": ("fibra", "wheat bran crude", ["wheat bran", "crude"], []),
+    "Cevada em grão": ("fibra", "barley pearled raw", ["barley", "pearled", "raw"], ["cooked"]),
+    "Raiz de chicória": ("fibra", "chicory roots raw", ["chicory", "roots"], []),
+    "Tupinambo (alcachofra-de-jerusalém)": ("fibra", "jerusalem-artichokes raw",
+                                            ["jerusalem", "raw"], []),
+    "Banana verde (farinha)": ("fibra", "banana flour", ["banana", "flour"], []),
 }
 
 # Ingredientes baixados direto pelo FDC ID (sem busca por termo).
