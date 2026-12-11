@@ -152,6 +152,12 @@ ADITIVOS = {
     "e133": ("Azul brilhante", "corante"),
     "e150": ("Caramelo", "corante"),
     "e160b": ("Urucum (annatto)", "corante"),
+    "e160bi": ("Urucum (bixina)", "corante"),
+    "e100": ("Cúrcuma (curcumina)", "corante"),
+    "e129": ("Vermelho 40 (vermelho allura)", "corante"),
+    "e211": ("Benzoato de sódio", "conservante"),
+    "e327": ("Lactato de cálcio", "regulador de acidez"),
+    "e417": ("Goma tara", "espessante"),
 }
 
 # Tipo de produto deduzido do nome (indicativo, para apoiar a curadoria).

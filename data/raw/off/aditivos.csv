@@ -1,49 +1,539 @@
 ﻿codigo_barras;codigo_aditivo;nome;funcao
-7891025115656;E331;Citratos de sódio;regulador de acidez/sequestrante
-7891025115656;E331III;Citratos de sódio;regulador de acidez/sequestrante
-7891025115656;E460;Celulose;estabilizante
-7891025115656;E460I;Celulose;estabilizante
+7891097089527;E14XX;Amido modificado;espessante/estabilizante
+7891097089527;E202;Sorbato de potássio;conservante
+7891097089527;E412;Goma guar;espessante
+7891097089527;E415;Goma xantana;espessante
+7891097089527;E466;Carboximetilcelulose (CMC);espessante/estabilizante
 7894321722016;E471;Mono e diglicerídeos;emulsificante
-7898215151807;E14XX;Amido modificado;espessante/estabilizante
-7898215151807;E412;Goma guar;espessante
-7898215151807;E415;Goma xantana;espessante
-7898215151807;E418;Goma gelana;gelificante
-7898215153207;E1200;Polidextrose;fibra/espessante/umectante
+7891025102496;E14XX;Amido modificado;espessante/estabilizante
+7891150055957;E339II;Fosfatos de sódio;estabilizante/sequestrante
+7891150055957;E401;Alginato de sódio;gelificante
+7891097000133;E14XX;Amido modificado;espessante/estabilizante
+7896051128045;E14XX;Amido modificado;espessante/estabilizante
+7896051128045;E460;Celulose;espessante/estabilizante
+7896051128045;E460I;Celulose microcristalina;espessante/estabilizante
+7891097101632;E14XX;Amido modificado;espessante/estabilizante
+7891999003140;E14XX;Amido modificado;espessante/estabilizante
+7891999003140;E412;Goma guar;espessante
+7891999003140;E415;Goma xantana;espessante
+7891999010735;E14XX;Amido modificado;espessante/estabilizante
+7891999010735;E327;Lactato de cálcio;regulador de acidez
+7891999010735;E415;Goma xantana;espessante
+7891999010735;E440;Pectina;gelificante/estabilizante
+7891000072998;E14XX;Amido modificado;espessante/estabilizante
+7891000072998;E415;Goma xantana;espessante
 7891025118978;E339II;Fosfatos de sódio;estabilizante/sequestrante
 7891025118978;E340;Fosfatos de potássio;regulador de acidez/estabilizante
 7891025118978;E340II;Fosfatos de potássio;regulador de acidez/estabilizante
-7891025118978;E460;Celulose;estabilizante
-7891025118978;E460I;Celulose;estabilizante
+7891025118978;E460;Celulose;espessante/estabilizante
+7891025118978;E460I;Celulose microcristalina;espessante/estabilizante
 7891025118978;E466;Carboximetilcelulose (CMC);espessante/estabilizante
-7891025124177;E14XX;Amido modificado;espessante/estabilizante
-7891025124177;E415;Goma xantana;espessante
-7891025124177;E950;Acesulfame K;edulcorante
-7891025124177;E955;Sucralose;edulcorante
+7891999003072;E14XX;Amido modificado;espessante/estabilizante
+7896060506483;E331;Citratos de sódio;regulador de acidez/sequestrante
+7896060506483;E331II;Citratos de sódio;regulador de acidez/sequestrante
+7896060506483;E339;Fosfatos de sódio;estabilizante/sequestrante
+7896060506483;E339I;Fosfatos de sódio;estabilizante/sequestrante
+7896060506483;E339II;Fosfatos de sódio;estabilizante/sequestrante
+7896060506483;E500;Carbonatos de sódio;regulador de acidez/fermento químico
+7896060506483;E500I;Carbonatos de sódio;regulador de acidez/fermento químico
+7896060506483;E500II;Carbonatos de sódio;regulador de acidez/fermento químico
+7897763530508;E307B;Alfa-tocoferol;antioxidante
+7897763530508;E330;Ácido cítrico;acidulante
+7897763530508;E412;Goma guar;espessante
+7897763530508;E450;Difosfatos;estabilizante
+7897763530508;E450III;Difosfatos;estabilizante
+7897763530508;E452;Polifosfatos;estabilizante
+7897763530508;E452VI;Polifosfatos;estabilizante
+7897763530508;E460;Celulose;espessante/estabilizante
+7897763530508;E460I;Celulose microcristalina;espessante/estabilizante
+7897763530508;E466;Carboximetilcelulose (CMC);espessante/estabilizante
+7897763530508;E500;Carbonatos de sódio;regulador de acidez/fermento químico
+7897763530508;E500II;Carbonatos de sódio;regulador de acidez/fermento químico
+7891025115656;E331;Citratos de sódio;regulador de acidez/sequestrante
+7891025115656;E331III;Citratos de sódio;regulador de acidez/sequestrante
+7891025115656;E460;Celulose;espessante/estabilizante
+7891025115656;E460I;Celulose microcristalina;espessante/estabilizante
+7896691103860;E14XX;Amido modificado;espessante/estabilizante
+7891025121251;E14XX;Amido modificado;espessante/estabilizante
+7891025121251;E415;Goma xantana;espessante
+7891025121916;E14XX;Amido modificado;espessante/estabilizante
+7898215153207;E1200;Polidextrose;fibra/espessante/umectante
+7898080642899;E955;Sucralose;edulcorante
+7896590802123;E412;Goma guar;espessante
+7896590802123;E460;Celulose;espessante/estabilizante
+7896590802123;E460I;Celulose microcristalina;espessante/estabilizante
+7896590802123;E466;Carboximetilcelulose (CMC);espessante/estabilizante
+7896691104355;E14XX;Amido modificado;espessante/estabilizante
+7896691104355;E202;Sorbato de potássio;conservante
+7898205924220;E440;Pectina;gelificante/estabilizante
+7898205924220;E960;Glicosídeos de esteviol;edulcorante
+7898205924725;E440;Pectina;gelificante/estabilizante
+7891000072974;E14XX;Amido modificado;espessante/estabilizante
+7891000072974;E415;Goma xantana;espessante
+7891025113447;E14XX;Amido modificado;espessante/estabilizante
+7891097000140;E14XX;Amido modificado;espessante/estabilizante
+7898205924732;E440;Pectina;gelificante/estabilizante
+7898205923940;E412;Goma guar;espessante
+7896045104499;E955;Sucralose;edulcorante
+7891097000270;E14XX;Amido modificado;espessante/estabilizante
+7891164028695;E202;Sorbato de potássio;conservante
+7891164028695;E270;Ácido lático;acidulante
+7891164028695;E412;Goma guar;espessante
+7891164028695;E428;Gelatina;gelificante/estabilizante
 7896625211036;E14XX;Amido modificado;espessante/estabilizante
 7896625211036;E339;Fosfatos de sódio;estabilizante/sequestrante
 7896625211036;E339II;Fosfatos de sódio;estabilizante/sequestrante
 7896625211036;E339III;Fosfatos de sódio;estabilizante/sequestrante
 7896625211036;E340;Fosfatos de potássio;regulador de acidez/estabilizante
 7896625211036;E340II;Fosfatos de potássio;regulador de acidez/estabilizante
-7891164028695;E202;Sorbato de potássio;conservante
-7891164028695;E270;;
-7891164028695;E412;Goma guar;espessante
-7891164028695;E428;Gelatina;gelificante
-7891097000126;E14XX;Amido modificado;espessante/estabilizante
+7896051166412;E14XX;Amido modificado;espessante/estabilizante
+7896051166412;E412;Goma guar;espessante
+7896034610031;E452;Polifosfatos;estabilizante
+7896034610031;E452VI;Polifosfatos;estabilizante
+7896256603477;E14XX;Amido modificado;espessante/estabilizante
+7896256603477;E428;Gelatina;gelificante/estabilizante
+7891000360361;E14XX;Amido modificado;espessante/estabilizante
+7898205925388;E418;Goma gelana;gelificante
+7898205925388;E440;Pectina;gelificante/estabilizante
+7896122301841;E14XX;Amido modificado;espessante/estabilizante
+7896122301841;E202;Sorbato de potássio;conservante
+7896122301841;E412;Goma guar;espessante
+7896122301841;E418;Goma gelana;gelificante
+7896122301841;E428;Gelatina;gelificante/estabilizante
+7896122301902;E14XX;Amido modificado;espessante/estabilizante
+7896122301902;E412;Goma guar;espessante
+7896122301902;E415;Goma xantana;espessante
+7891000252819;E14XX;Amido modificado;espessante/estabilizante
+7891000252819;E412;Goma guar;espessante
+7899975800509;E322;Lecitina;emulsificante
+7899975800509;E410;Goma alfarroba (LBG);espessante
+7899975800509;E471;Mono e diglicerídeos;emulsificante
+7899975800509;E500;Carbonatos de sódio;regulador de acidez/fermento químico
+7899975800509;E500II;Carbonatos de sódio;regulador de acidez/fermento químico
+7891000244449;E14XX;Amido modificado;espessante/estabilizante
+7891000244449;E412;Goma guar;espessante
+7891025123064;E14XX;Amido modificado;espessante/estabilizante
 7891025124030;E955;Sucralose;edulcorante
+7891025106067;E14XX;Amido modificado;espessante/estabilizante
+7891025106067;E415;Goma xantana;espessante
+7899975800585;E471;Mono e diglicerídeos;emulsificante
+7899975800585;E500;Carbonatos de sódio;regulador de acidez/fermento químico
+7899975800585;E500II;Carbonatos de sódio;regulador de acidez/fermento químico
+7891000120507;E471;Mono e diglicerídeos;emulsificante
+7896051164630;E14XX;Amido modificado;espessante/estabilizante
+7896051164630;E415;Goma xantana;espessante
+7896051165637;E14XX;Amido modificado;espessante/estabilizante
+7896051165637;E415;Goma xantana;espessante
+7896051165637;E440;Pectina;gelificante/estabilizante
+7896051124054;E14XX;Amido modificado;espessante/estabilizante
+7896051124054;E415;Goma xantana;espessante
+7896051166313;E14XX;Amido modificado;espessante/estabilizante
+7898205924466;E412;Goma guar;espessante
+7898080641557;E339;Fosfatos de sódio;estabilizante/sequestrante
+7898080641557;E339I;Fosfatos de sódio;estabilizante/sequestrante
+7898080641557;E415;Goma xantana;espessante
+7898080641557;E450;Difosfatos;estabilizante
+7898080641557;E450I;Difosfatos;estabilizante
+7898080641557;E460;Celulose;espessante/estabilizante
+7898080641557;E460I;Celulose microcristalina;espessante/estabilizante
+7891025124177;E14XX;Amido modificado;espessante/estabilizante
+7891025124177;E415;Goma xantana;espessante
+7891025124177;E950;Acesulfame K;edulcorante
+7891025124177;E955;Sucralose;edulcorante
+7898958161514;E202;Sorbato de potássio;conservante
+7898958161514;E440;Pectina;gelificante/estabilizante
+7896625210244;E14XX;Amido modificado;espessante/estabilizante
+7896625210244;E339II;Fosfatos de sódio;estabilizante/sequestrante
+7896625210244;E340;Fosfatos de potássio;regulador de acidez/estabilizante
+7896625210244;E340II;Fosfatos de potássio;regulador de acidez/estabilizante
+7898215151807;E14XX;Amido modificado;espessante/estabilizante
+7898215151807;E412;Goma guar;espessante
+7898215151807;E415;Goma xantana;espessante
+7898215151807;E418;Goma gelana;gelificante
+7891025114406;E14XX;Amido modificado;espessante/estabilizante
+7891025114406;E415;Goma xantana;espessante
+7771224007917;E1421;Amido modificado;espessante/estabilizante
+7771224007917;E331;Citratos de sódio;regulador de acidez/sequestrante
+7771224007917;E428;Gelatina;gelificante/estabilizante
+7771224007917;E440;Pectina;gelificante/estabilizante
+7891025121923;E14XX;Amido modificado;espessante/estabilizante
+7891025123361;E14XX;Amido modificado;espessante/estabilizante
+7891097103223;E14XX;Amido modificado;espessante/estabilizante
+7891097103230;E14XX;Amido modificado;espessante/estabilizante
+0768400029242;E407;Carragena;espessante/gelificante
+0768400029242;E412;Goma guar;espessante
+7891000120071;E330;Ácido cítrico;acidulante
+7891000120071;E471;Mono e diglicerídeos;emulsificante
+7891000120071;E500;Carbonatos de sódio;regulador de acidez/fermento químico
+7891000120071;E500II;Carbonatos de sódio;regulador de acidez/fermento químico
+7891025106845;E14XX;Amido modificado;espessante/estabilizante
+7891025106845;E428;Gelatina;gelificante/estabilizante
+7891025121244;E14XX;Amido modificado;espessante/estabilizante
+7891097000195;E14XX;Amido modificado;espessante/estabilizante
+7891097000201;E14XX;Amido modificado;espessante/estabilizante
+7891097000850;E14XX;Amido modificado;espessante/estabilizante
+7891097001253;E14XX;Amido modificado;espessante/estabilizante
+7891097103148;E14XX;Amido modificado;espessante/estabilizante
+7891150061057;E471;Mono e diglicerídeos;emulsificante
+7891150061057;E500;Carbonatos de sódio;regulador de acidez/fermento químico
+7891150061057;E500II;Carbonatos de sódio;regulador de acidez/fermento químico
+7897277703092;E412;Goma guar;espessante
+7897277703092;E428;Gelatina;gelificante/estabilizante
+7896625210367;E14XX;Amido modificado;espessante/estabilizante
+7896625210367;E339II;Fosfatos de sódio;estabilizante/sequestrante
+7896625210367;E428;Gelatina;gelificante/estabilizante
+7891999000170;E14XX;Amido modificado;espessante/estabilizante
+7891999000170;E420;Sorbitol;edulcorante/umectante
+7896625211142;E14XX;Amido modificado;espessante/estabilizante
+7896625210701;E1200;Polidextrose;fibra/espessante/umectante
+7896625210701;E14XX;Amido modificado;espessante/estabilizante
+7896625210541;E14XX;Amido modificado;espessante/estabilizante
+7896625210541;E428;Gelatina;gelificante/estabilizante
+7896229800674;E440;Pectina;gelificante/estabilizante
+7897277703030;E412;Goma guar;espessante
+7897277703030;E428;Gelatina;gelificante/estabilizante
+7896625210473;E14XX;Amido modificado;espessante/estabilizante
+7891999003713;E14XX;Amido modificado;espessante/estabilizante
+7896714803241;E14XX;Amido modificado;espessante/estabilizante
+7896714803241;E202;Sorbato de potássio;conservante
+7896714803241;E500;Carbonatos de sódio;regulador de acidez/fermento químico
+7891025109433;E14XX;Amido modificado;espessante/estabilizante
+7891097000126;E14XX;Amido modificado;espessante/estabilizante
+7891097000720;E14XX;Amido modificado;espessante/estabilizante
+7896051166566;E406;Ágar;gelificante
+7896051166566;E951;Aspartame;edulcorante
+7898080642912;E339II;Fosfatos de sódio;estabilizante/sequestrante
+7898080642912;E340;Fosfatos de potássio;regulador de acidez/estabilizante
+7898080642912;E340II;Fosfatos de potássio;regulador de acidez/estabilizante
+7896005809495;E460;Celulose;espessante/estabilizante
+7896005809495;E460I;Celulose microcristalina;espessante/estabilizante
+7898101972530;E110;Amarelo crepúsculo;corante
+7898101972530;E123;Amaranto;corante
+7898101972530;E330;Ácido cítrico;acidulante
+7898101972530;E407;Carragena;espessante/gelificante
+7898101972530;E412;Goma guar;espessante
+7898101972530;E433;Polissorbato 80;emulsificante
+7898101972530;E466;Carboximetilcelulose (CMC);espessante/estabilizante
+7898101972530;E471;Mono e diglicerídeos;emulsificante
+7898205925357;E418;Goma gelana;gelificante
+7898205925357;E440;Pectina;gelificante/estabilizante
+7898061708538;E14XX;Amido modificado;espessante/estabilizante
+7898061708538;E412;Goma guar;espessante
+7898061708538;E428;Gelatina;gelificante/estabilizante
+7898061708538;E954;Sacarina;edulcorante
 7891097104770;E14XX;Amido modificado;espessante/estabilizante
 7891097104770;E412;Goma guar;espessante
 7891097104770;E415;Goma xantana;espessante
-7898014852813;E14XX;Amido modificado;espessante/estabilizante
-7898014852813;E150D;Caramelo;corante
-7898014852813;E160B;;
-7898014852813;E160BI;;
-7898014852813;E202;Sorbato de potássio;conservante
-7898014852813;E440;Pectina;gelificante/estabilizante
+7896051125433;E14XX;Amido modificado;espessante/estabilizante
+7898205924060;E412;Goma guar;espessante
+7898686950978;E14XX;Amido modificado;espessante/estabilizante
+7898686950978;E340;Fosfatos de potássio;regulador de acidez/estabilizante
+7898686950978;E340II;Fosfatos de potássio;regulador de acidez/estabilizante
+7898686950978;E418;Goma gelana;gelificante
+7896001215443;E202;Sorbato de potássio;conservante
+7896001215443;E420;Sorbitol;edulcorante/umectante
+7896001215443;E440;Pectina;gelificante/estabilizante
+7896001215443;E500;Carbonatos de sódio;regulador de acidez/fermento químico
+7896001215443;E500II;Carbonatos de sódio;regulador de acidez/fermento químico
+7896001215443;E955;Sucralose;edulcorante
+7898571520552;E440;Pectina;gelificante/estabilizante
+7896590801263;E412;Goma guar;espessante
+7896590801263;E460;Celulose;espessante/estabilizante
+7896590801263;E460I;Celulose microcristalina;espessante/estabilizante
+7896590801263;E466;Carboximetilcelulose (CMC);espessante/estabilizante
+7891097106118;E14XX;Amido modificado;espessante/estabilizante
+7891097106118;E412;Goma guar;espessante
+7896653709666;E1200;Polidextrose;fibra/espessante/umectante
+7896653709666;E202;Sorbato de potássio;conservante
+7896653709666;E500;Carbonatos de sódio;regulador de acidez/fermento químico
+7896653709666;E500II;Carbonatos de sódio;regulador de acidez/fermento químico
+7891025124627;E14XX;Amido modificado;espessante/estabilizante
+7891025124627;E339II;Fosfatos de sódio;estabilizante/sequestrante
+7891025124627;E340;Fosfatos de potássio;regulador de acidez/estabilizante
+7891025124627;E340II;Fosfatos de potássio;regulador de acidez/estabilizante
+7891025124627;E466;Carboximetilcelulose (CMC);espessante/estabilizante
+7895000511747;E14XX;Amido modificado;espessante/estabilizante
+7895000511747;E202;Sorbato de potássio;conservante
+7896791904169;E14XX;Amido modificado;espessante/estabilizante
+7896791904169;E412;Goma guar;espessante
+7896791904169;E466;Carboximetilcelulose (CMC);espessante/estabilizante
 7898064011659;E14XX;Amido modificado;espessante/estabilizante
 7898064011659;E339II;Fosfatos de sódio;estabilizante/sequestrante
 7898064011659;E340;Fosfatos de potássio;regulador de acidez/estabilizante
 7898064011659;E340II;Fosfatos de potássio;regulador de acidez/estabilizante
-7898064011659;E460;Celulose;estabilizante
-7898064011659;E460I;Celulose;estabilizante
+7898064011659;E460;Celulose;espessante/estabilizante
+7898064011659;E460I;Celulose microcristalina;espessante/estabilizante
 7898064011659;E466;Carboximetilcelulose (CMC);espessante/estabilizante
+7898064016210;E14XX;Amido modificado;espessante/estabilizante
+7898064016210;E339II;Fosfatos de sódio;estabilizante/sequestrante
+7898064016210;E340;Fosfatos de potássio;regulador de acidez/estabilizante
+7898064016210;E340II;Fosfatos de potássio;regulador de acidez/estabilizante
+7898064016210;E460;Celulose;espessante/estabilizante
+7898064016210;E460I;Celulose microcristalina;espessante/estabilizante
+7898064016210;E466;Carboximetilcelulose (CMC);espessante/estabilizante
+7898918205135;E110;Amarelo crepúsculo;corante
+7898918205135;E150;Caramelo;corante
+7898918205135;E330;Ácido cítrico;acidulante
+7898918205135;E331;Citratos de sódio;regulador de acidez/sequestrante
+7898918205135;E331III;Citratos de sódio;regulador de acidez/sequestrante
+7898918205135;E412;Goma guar;espessante
+7898918205135;E433;Polissorbato 80;emulsificante
+7898918205135;E471;Mono e diglicerídeos;emulsificante
+7896862002534;E14XX;Amido modificado;espessante/estabilizante
+7896862002534;E428;Gelatina;gelificante/estabilizante
+7896862002534;E955;Sucralose;edulcorante
+7891000396452;E14XX;Amido modificado;espessante/estabilizante
+7898205923919;E440;Pectina;gelificante/estabilizante
+7898279710910;E102;Tartrazina;corante
+7898279710910;E297;Ácido fumárico;acidulante
+7898279710910;E330;Ácido cítrico;acidulante
+7898279710910;E471;Mono e diglicerídeos;emulsificante
+7896691104515;E14XX;Amido modificado;espessante/estabilizante
+7896691104515;E202;Sorbato de potássio;conservante
+7896691104515;E412;Goma guar;espessante
+7896691104515;E428;Gelatina;gelificante/estabilizante
+7898219651327;E14XX;Amido modificado;espessante/estabilizante
+7898219651327;E202;Sorbato de potássio;conservante
+7896256602111;E14XX;Amido modificado;espessante/estabilizante
+7896256602111;E331;Citratos de sódio;regulador de acidez/sequestrante
+7896256602111;E331III;Citratos de sódio;regulador de acidez/sequestrante
+7896256602111;E415;Goma xantana;espessante
+7896256602111;E418;Goma gelana;gelificante
+7896256602111;E460;Celulose;espessante/estabilizante
+7896256602111;E460I;Celulose microcristalina;espessante/estabilizante
+7896275984120;E14XX;Amido modificado;espessante/estabilizante
+7898014852813;E14XX;Amido modificado;espessante/estabilizante
+7898014852813;E150D;Caramelo;corante
+7898014852813;E160B;Urucum (annatto);corante
+7898014852813;E160BI;Urucum (bixina);corante
+7898014852813;E202;Sorbato de potássio;conservante
+7898014852813;E440;Pectina;gelificante/estabilizante
+7898215158837;E960;Glicosídeos de esteviol;edulcorante
+7896275970987;E14XX;Amido modificado;espessante/estabilizante
+7898598750420;E412;Goma guar;espessante
+7898598750420;E415;Goma xantana;espessante
+7898598750420;E418;Goma gelana;gelificante
+7802920010786;E100;Cúrcuma (curcumina);corante
+7802920010786;E14XX;Amido modificado;espessante/estabilizante
+7802920010786;E160B;Urucum (annatto);corante
+7802920010786;E202;Sorbato de potássio;conservante
+7802920010786;E428;Gelatina;gelificante/estabilizante
+7802920010786;E960;Glicosídeos de esteviol;edulcorante
+7802910301207;E1200;Polidextrose;fibra/espessante/umectante
+7802910301207;E160B;Urucum (annatto);corante
+7802910301207;E412;Goma guar;espessante
+7802910301207;E440;Pectina;gelificante/estabilizante
+7802910301207;E955;Sucralose;edulcorante
+7798304841650;E471;Mono e diglicerídeos;emulsificante
+7802930005307;E14XX;Amido modificado;espessante/estabilizante
+7802930005307;E330;Ácido cítrico;acidulante
+7802930005307;E428;Gelatina;gelificante/estabilizante
+7802930005307;E452;Polifosfatos;estabilizante
+7802930005307;E452I;Polifosfatos;estabilizante
+7802930005307;E955;Sucralose;edulcorante
+7802910008441;E202;Sorbato de potássio;conservante
+7802910008441;E211;Benzoato de sódio;conservante
+7802910008441;E330;Ácido cítrico;acidulante
+7802910008441;E428;Gelatina;gelificante/estabilizante
+7802910008441;E440;Pectina;gelificante/estabilizante
+7802910008441;E955;Sucralose;edulcorante
+7896691100692;E14XX;Amido modificado;espessante/estabilizante
+7896691100692;E202;Sorbato de potássio;conservante
+7802900004606;DI-AND-TRIPHOSPHATES;Di e trifosfatos;estabilizante
+7802900004606;E150A;Caramelo;corante
+7802900004606;E450;Difosfatos;estabilizante
+7802900004606;E451;Trifosfatos;estabilizante
+7802900004606;E955;Sucralose;edulcorante
+7802900004606;E960;Glicosídeos de esteviol;edulcorante
+7802920010762;E14XX;Amido modificado;espessante/estabilizante
+7802920010762;E955;Sucralose;edulcorante
+7891000096444;E14XX;Amido modificado;espessante/estabilizante
+7891000096444;E428;Gelatina;gelificante/estabilizante
+7891515411213;E14XX;Amido modificado;espessante/estabilizante
+7891097100963;E14XX;Amido modificado;espessante/estabilizante
+7804632980302;E14XX;Amido modificado;espessante/estabilizante
+7802920000176;E202;Sorbato de potássio;conservante
+7802920000176;E428;Gelatina;gelificante/estabilizante
+7802920000176;E960;Glicosídeos de esteviol;edulcorante
+8445291994201;E202;Sorbato de potássio;conservante
+8445291994201;E339;Fosfatos de sódio;estabilizante/sequestrante
+8445291994201;E339III;Fosfatos de sódio;estabilizante/sequestrante
+8445291994201;E412;Goma guar;espessante
+8445291994201;E428;Gelatina;gelificante/estabilizante
+8445291994201;E955;Sucralose;edulcorante
+7802920010748;E14XX;Amido modificado;espessante/estabilizante
+7802920010748;E950;Acesulfame K;edulcorante
+7802920010748;E955;Sucralose;edulcorante
+7802920010748;E960;Glicosídeos de esteviol;edulcorante
+4394703464068;E160B;Urucum (annatto);corante
+4394703464068;E202;Sorbato de potássio;conservante
+4394703464068;E406;Ágar;gelificante
+4394703464068;E428;Gelatina;gelificante/estabilizante
+4394703464068;E955;Sucralose;edulcorante
+4394703464068;E960;Glicosídeos de esteviol;edulcorante
+7891025125365;E14XX;Amido modificado;espessante/estabilizante
+7891025125365;E415;Goma xantana;espessante
+7802920000190;E202;Sorbato de potássio;conservante
+7802920000190;E428;Gelatina;gelificante/estabilizante
+7802920000190;E960;Glicosídeos de esteviol;edulcorante
+0862624010663;E14XX;Amido modificado;espessante/estabilizante
+0862624010663;E955;Sucralose;edulcorante
+0643435403888;E1200;Polidextrose;fibra/espessante/umectante
+0643435403888;E202;Sorbato de potássio;conservante
+0643435403888;E339;Fosfatos de sódio;estabilizante/sequestrante
+0643435403888;E339III;Fosfatos de sódio;estabilizante/sequestrante
+0643435403888;E407;Carragena;espessante/gelificante
+0643435403888;E410;Goma alfarroba (LBG);espessante
+0643435403888;E415;Goma xantana;espessante
+0643435403888;E417;Goma tara;espessante
+0643435403888;E955;Sucralose;edulcorante
+7802900228170;E202;Sorbato de potássio;conservante
+7802900228170;E322;Lecitina;emulsificante
+7802900228170;E322I;Lecitina;emulsificante
+7802900228170;E428;Gelatina;gelificante/estabilizante
+79810142;E955;Sucralose;edulcorante
+3330001618391;E1200;Polidextrose;fibra/espessante/umectante
+3330001618391;E460;Celulose;espessante/estabilizante
+3330001618391;E460I;Celulose microcristalina;espessante/estabilizante
+7898205924992;E440;Pectina;gelificante/estabilizante
+7802930003747;E120;Carmim/cochonilha;corante
+7802930003747;E1200;Polidextrose;fibra/espessante/umectante
+7802930003747;E14XX;Amido modificado;espessante/estabilizante
+7802930003747;E202;Sorbato de potássio;conservante
+7802930003747;E415;Goma xantana;espessante
+7802930003747;E428;Gelatina;gelificante/estabilizante
+7802930003747;E440;Pectina;gelificante/estabilizante
+7802930003747;E955;Sucralose;edulcorante
+7898931157015;E110;Amarelo crepúsculo;corante
+7898931157015;E122;Azorrubina;corante
+7898931157015;E132;Indigotina;corante
+7898931157015;E297;Ácido fumárico;acidulante
+7898931157015;E330;Ácido cítrico;acidulante
+7898931157015;E407;Carragena;espessante/gelificante
+7898931157015;E412;Goma guar;espessante
+7898931157015;E415;Goma xantana;espessante
+7898931157015;E451;Trifosfatos;estabilizante
+7898931157015;E451I;Trifosfatos;estabilizante
+7898931157015;E466;Carboximetilcelulose (CMC);espessante/estabilizante
+7898931157015;E471;Mono e diglicerídeos;emulsificante
+7671287424037;E202;Sorbato de potássio;conservante
+7671287424037;E406;Ágar;gelificante
+7671287424037;E428;Gelatina;gelificante/estabilizante
+7671287424037;E955;Sucralose;edulcorante
+7898098591080;E339II;Fosfatos de sódio;estabilizante/sequestrante
+7898098591080;E400;Ácido algínico;espessante
+7898098591080;E412;Goma guar;espessante
+7898098591080;E471;Mono e diglicerídeos;emulsificante
+7802900005108;E202;Sorbato de potássio;conservante
+7896791905241;E14XX;Amido modificado;espessante/estabilizante
+7802900120283;E120;Carmim/cochonilha;corante
+7802900120283;E14XX;Amido modificado;espessante/estabilizante
+7802900120283;E202;Sorbato de potássio;conservante
+7802900120283;E330;Ácido cítrico;acidulante
+7802900120283;E407;Carragena;espessante/gelificante
+7802900120283;E412;Goma guar;espessante
+7802900120283;E428;Gelatina;gelificante/estabilizante
+7802900120283;E440;Pectina;gelificante/estabilizante
+7802900120283;E466;Carboximetilcelulose (CMC);espessante/estabilizante
+7898964359318;E133;Azul brilhante;corante
+7898964359318;E412;Goma guar;espessante
+7898964359318;E415;Goma xantana;espessante
+11064602;E202;Sorbato de potássio;conservante
+11064602;E428;Gelatina;gelificante/estabilizante
+11064602;E955;Sucralose;edulcorante
+11064602;E960;Glicosídeos de esteviol;edulcorante
+7802900004781;E14XX;Amido modificado;espessante/estabilizante
+7802900004781;E428;Gelatina;gelificante/estabilizante
+7802900004781;E950;Acesulfame K;edulcorante
+7802900004781;E955;Sucralose;edulcorante
+7897277702118;E412;Goma guar;espessante
+7897277702118;E428;Gelatina;gelificante/estabilizante
+7898141552419;E440;Pectina;gelificante/estabilizante
+7898141552419;E955;Sucralose;edulcorante
+7898755200218;E955;Sucralose;edulcorante
+7804608121777;E129;Vermelho 40 (vermelho allura);corante
+7804608121777;E133;Azul brilhante;corante
+7804608121777;E202;Sorbato de potássio;conservante
+7804608121777;E428;Gelatina;gelificante/estabilizante
+0842774003371;E955;Sucralose;edulcorante
+5601620001061;E14XX;Amido modificado;espessante/estabilizante
+5601620001061;E428;Gelatina;gelificante/estabilizante
+5601620001061;E440;Pectina;gelificante/estabilizante
+7802910008465;E14XX;Amido modificado;espessante/estabilizante
+7802910008465;E202;Sorbato de potássio;conservante
+7802910008465;E428;Gelatina;gelificante/estabilizante
+7802910008465;E955;Sucralose;edulcorante
+80295990;E14XX;Amido modificado;espessante/estabilizante
+80295990;E955;Sucralose;edulcorante
+7898483533640;E1200;Polidextrose;fibra/espessante/umectante
+7898483533640;E466;Carboximetilcelulose (CMC);espessante/estabilizante
+0040141386229;E102;Tartrazina;corante
+0040141386229;E110;Amarelo crepúsculo;corante
+0040141386229;E160B;Urucum (annatto);corante
+0040141386229;E202;Sorbato de potássio;conservante
+0040141386229;E297;Ácido fumárico;acidulante
+0040141386229;E321;BHT;antioxidante
+0040141386229;E330;Ácido cítrico;acidulante
+0040141386229;E339;Fosfatos de sódio;estabilizante/sequestrante
+0040141386229;E339I;Fosfatos de sódio;estabilizante/sequestrante
+0040141386229;E339II;Fosfatos de sódio;estabilizante/sequestrante
+0040141386229;E400;Ácido algínico;espessante
+0040141386229;E401;Alginato de sódio;gelificante
+0040141386229;E412;Goma guar;espessante
+0040141386229;E415;Goma xantana;espessante
+0040141386229;E418;Goma gelana;gelificante
+0040141386229;E435;Polissorbato 60;emulsificante
+0040141386229;E460;Celulose;espessante/estabilizante
+0040141386229;E466;Carboximetilcelulose (CMC);espessante/estabilizante
+0040141386229;E470;Sais de ácidos graxos;emulsificante/antiumectante
+0040141386229;E471;Mono e diglicerídeos;emulsificante
+0040141386229;E472B;Ésteres láticos de mono e diglicerídeos;emulsificante
+0040141386229;E477;Ésteres de propilenoglicol de ácidos graxos;emulsificante
+0040141386229;E491;Monoestearato de sorbitana;emulsificante
+7802900005238;E331;Citratos de sódio;regulador de acidez/sequestrante
+7802900005238;E955;Sucralose;edulcorante
+7802900005245;E14XX;Amido modificado;espessante/estabilizante
+7802900005245;E428;Gelatina;gelificante/estabilizante
+7802900005245;E950;Acesulfame K;edulcorante
+7802900005245;E951;Aspartame;edulcorante
+7896275980306;E14XX;Amido modificado;espessante/estabilizante
+7896275980306;E202;Sorbato de potássio;conservante
+7896275980306;E330;Ácido cítrico;acidulante
+7896275980306;E428;Gelatina;gelificante/estabilizante
+7802920011066;E202;Sorbato de potássio;conservante
+7861025807318;E202;Sorbato de potássio;conservante
+7861025807318;E440;Pectina;gelificante/estabilizante
+7861025807318;E955;Sucralose;edulcorante
+7802920012131;E202;Sorbato de potássio;conservante
+7802920012131;E428;Gelatina;gelificante/estabilizante
+7702930035444;E14XX;Amido modificado;espessante/estabilizante
+7802920012063;E14XX;Amido modificado;espessante/estabilizante
+7891097108099;E14XX;Amido modificado;espessante/estabilizante
+7891097108099;E339;Fosfatos de sódio;estabilizante/sequestrante
+7891097108099;E339III;Fosfatos de sódio;estabilizante/sequestrante
+7891097108099;E460;Celulose;espessante/estabilizante
+7891097108099;E460I;Celulose microcristalina;espessante/estabilizante
+5806900003357;E202;Sorbato de potássio;conservante
+5806900003357;E407;Carragena;espessante/gelificante
+5806900003357;E440;Pectina;gelificante/estabilizante
+5806900003357;E955;Sucralose;edulcorante
+5806900003357;E960;Glicosídeos de esteviol;edulcorante
+5809000003371;E202;Sorbato de potássio;conservante
+5809000003371;E955;Sucralose;edulcorante
+7802900004910;E202;Sorbato de potássio;conservante
+7802900004910;E960;Glicosídeos de esteviol;edulcorante
+7896045115419;E340;Fosfatos de potássio;regulador de acidez/estabilizante
+7896045115419;E340II;Fosfatos de potássio;regulador de acidez/estabilizante
+7896045115419;E466;Carboximetilcelulose (CMC);espessante/estabilizante
+7896045115419;E500;Carbonatos de sódio;regulador de acidez/fermento químico
+7896045115419;E500II;Carbonatos de sódio;regulador de acidez/fermento químico
+7896045115419;E955;Sucralose;edulcorante
+7896791905265;E327;Lactato de cálcio;regulador de acidez
+7896791905258;E14XX;Amido modificado;espessante/estabilizante
+7896791905258;E202;Sorbato de potássio;conservante
+7896791905258;E330;Ácido cítrico;acidulante
+7899288900095;E14XX;Amido modificado;espessante/estabilizante
+7899288900095;E339;Fosfatos de sódio;estabilizante/sequestrante
+7899288900095;E339III;Fosfatos de sódio;estabilizante/sequestrante
+7896045122165;E500;Carbonatos de sódio;regulador de acidez/fermento químico
+7896045122165;E500II;Carbonatos de sódio;regulador de acidez/fermento químico

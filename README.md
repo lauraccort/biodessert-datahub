@@ -86,6 +86,8 @@ python scripts/gerar_json/formulacoes.py
 python scripts/gerar_json/ingredientes_funcionais.py
 ```
 
+**Extração ampla do Open Food Facts:** em vez da API (`off.py`, só uma amostra), o `off_dump.py` lê o arquivo completo do OFF e guarda todos os produtos brasileiros das categorias da Frente B. Baixe `https://static.openfoodfacts.org/data/en.openfoodfacts.org.products.csv.gz` (cerca de 0,9 GB, sem descompactar) para `data/raw/off/dump/` e rode `python scripts/extracao/off_dump.py`, depois `python scripts/gerar_json/formulacoes.py`. A pasta `dump/` está no `.gitignore`.
+
 Depois, reinicie a API.
 
 ## Formulações

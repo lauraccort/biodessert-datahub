@@ -108,7 +108,7 @@
 <header>
   <div class="conteudo">
     <h1>BioDessert DataHub · Frente B</h1>
-    <p>Ingredientes e formulações de sobremesas lácteas.</p>
+    <p>Ingredientes e formulações de sobremesas lácteas, sempre com a fonte de cada dado.</p>
     <div class="numeros" id="numeros"></div>
     <nav role="tablist">
       <button role="tab" aria-selected="true" data-aba="ingredientes">Ingredientes</button>
@@ -441,8 +441,9 @@ function mostrarSobre() {
 async function iniciar() {
   try {
     const [geral, ing, form, adit] = await Promise.all([
-      pegar("/"), pegar("/ingredientes"), pegar("/formulacoes?limite=500"), pegar("/aditivos")]);
+      pegar("/"), pegar("/ingredientes"), pegar("/formulacoes?limite=10000"), pegar("/aditivos")]);
     Object.assign(DADOS, { geral, ingredientes: ing.ingredientes, formulacoes: form.formulacoes, aditivos: adit });
+    if (form.total > form.mostrando) console.warn(`Mostrando ${form.mostrando} de ${form.total} formulações`);
   } catch (e) {
     $("aba-ingredientes").innerHTML = `<p class="erro">Não foi possível carregar os dados da API (${esc(e.message)}).
       Confira se a API está rodando e recarregue a página.</p>`;

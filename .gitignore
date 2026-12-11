@@ -11,6 +11,9 @@ __pycache__/
 data/raw/foodb/*
 !data/raw/foodb/.gitkeep
 
+# Arquivo completo do Open Food Facts (~0,9 GB): fica só no computador
+data/raw/off/dump/
+
 # Respostas brutas das APIs: grandes e podem ser geradas de novo pelos scripts
 data/raw/**/json_bruto/
 

@@ -23,7 +23,7 @@ def listar_formulacoes(
     funcao: str | None = Query(None, description="Função de algum aditivo ou ingrediente. "
                                                  "Ex.: espessante, edulcorante, prebiótico"),
     ingrediente: str | None = Query(None, description="Texto em algum ingrediente. Ex.: inulina"),
-    limite: int = Query(50, ge=1, le=500, description="Máximo de formulações na resposta"),
+    limite: int = Query(50, ge=1, le=10000, description="Máximo de formulações na resposta"),
 ):
     """Lista as formulações das três origens, com filtros que podem ser combinados."""
     r = FORMULACOES
