@@ -346,6 +346,12 @@ CONFERIR_IDS = {
     "Iogurte natural integral": 171284,
 }
 TIPOS_REFERENCIA = ["Foundation", "SR Legacy"]
+# Ingredientes buscados num conjunto só. Usado quando o Foundation e o SR Legacy têm o mesmo
+# alimento com códigos (ndb_number) diferentes: a junção não acontece e o ingrediente ficaria
+# duplicado. Fica o Foundation, que é o mais recente.
+SO_CONJUNTO = {
+    "Iogurte grego natural desnatado": "Foundation",
+}
 ITENS_POR_INGREDIENTE = 10  # resultados pedidos por ingrediente e tipo de dado
 MANTIDOS_POR_TIPO = 1       # resultados mantidos por ingrediente e tipo (o mais relevante)
 
@@ -641,6 +647,8 @@ def main():
         if nome in ja_extraidos:
             continue
         for tipo in TIPOS_REFERENCIA:
+            if SO_CONJUNTO.get(nome, tipo) != tipo:
+                continue
             print(f"Buscando '{nome}' ({tipo})...")
             resposta = buscar(termo, tipo, ITENS_POR_INGREDIENTE)
             time.sleep(1)

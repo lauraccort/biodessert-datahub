@@ -14132,6 +14132,132 @@
 170674;Zinc, Zn;0.03;MG
 170674;Copper, Cu;0.009;MG
 170674;Manganese, Mn;0.046;MG
+169118;Folic acid;0.0;UG
+169118;Vitamin D (D2 + D3), International Units;0.0;IU
+169118;Fatty acids, total trans;0.0;G
+169118;Magnesium, Mg;7.0;MG
+169118;Copper, Cu;0.082;MG
+169118;Vitamin A, RAE;1.0;UG
+169118;Cryptoxanthin, beta;2.0;UG
+169118;Lycopene;0.0;UG
+169118;Calcium, Ca;9.0;MG
+169118;Zinc, Zn;0.1;MG
+169118;Fluoride, F;2.2;UG
+169118;Retinol;0.0;UG
+169118;Phytosterols;8.0;MG
+169118;Vitamin B-12;0.0;UG
+169118;Cholesterol;0.0;MG
+169118;MUFA 20:1;0.001;G
+169118;Fatty acids, total monounsaturated;0.084;G
+169118;Fatty acids, total polyunsaturated;0.094;G
+169118;SFA 16:0;0.017;G
+169118;SFA 18:0;0.003;G
+169118;MUFA 18:1;0.081;G
+169118;PUFA 18:2;0.093;G
+169118;PUFA 18:3;0.001;G
+169118;Total lipid (fat);0.14;G
+169118;Carbohydrate, by difference;15.2;G
+169118;Energy;57.0;KCAL
+169118;Sucrose;0.71;G
+169118;Glucose;2.6;G
+169118;Maltose;0.0;G
+169118;Water;84.0;G
+169118;Potassium, K;116;MG
+169118;Total Sugars;9.75;G
+169118;Lutein + zeaxanthin;44.0;UG
+169118;Niacin;0.161;MG
+169118;Pantothenic acid;0.049;MG
+169118;Vitamin B-6;0.029;MG
+169118;MUFA 16:1;0.002;G
+169118;Fatty acids, total saturated;0.022;G
+169118;Vitamin C, total ascorbic acid;4.3;MG
+169118;Riboflavin;0.026;MG
+169118;Protein;0.36;G
+169118;Ash;0.32;G
+169118;Fructose;6.42;G
+169118;Lactose;0.0;G
+169118;Iron, Fe;0.18;MG
+169118;Manganese, Mn;0.048;MG
+169118;Vitamin A, IU;25.0;IU
+169118;Phosphorus, P;12.0;MG
+169118;Energy;239;kJ
+169118;Carotene, beta;14.0;UG
+169118;Carotene, alpha;1.0;UG
+169118;Vitamin K (phylloquinone);4.4;UG
+169118;Vitamin E, added;0.0;MG
+169118;Vitamin B-12, added;0.0;UG
+169118;SFA 4:0;0.0;G
+169118;SFA 6:0;0.0;G
+169118;SFA 10:0;0.0;G
+169118;PUFA 20:4;0.0;G
+169118;PUFA 18:4;0.0;G
+169118;MUFA 22:1;0.0;G
+169118;Choline, total;5.1;MG
+169118;Folate, DFE;7.0;UG
+169118;Betaine;0.2;MG
+169118;SFA 8:0;0.0;G
+169118;SFA 12:0;0.0;G
+169118;SFA 14:0;0.0;G
+169118;PUFA 22:6 n-3 (DHA);0.0;G
+169118;PUFA 20:5 n-3 (EPA);0.0;G
+169118;PUFA 22:5 n-3 (DPA);0.0;G
+169118;Folate, food;7.0;UG
+169118;Vitamin D (D2 + D3);0.0;UG
+169118;Isoleucine;0.011;G
+169118;Leucine;0.019;G
+169118;Lysine;0.017;G
+169118;Cystine;0.002;G
+169118;Valine;0.017;G
+169118;Arginine;0.01;G
+169118;Histidine;0.002;G
+169118;Aspartic acid;0.105;G
+169118;Serine;0.015;G
+169118;Tocopherol, beta;0.0;MG
+169118;Tocopherol, gamma;0.03;MG
+169118;Tocotrienol, alpha;0.02;MG
+169118;Tocotrienol, beta;0.0;MG
+169118;Selenium, Se;0.1;UG
+169118;Vitamin E (alpha-tocopherol);0.12;MG
+169118;Caffeine;0.0;MG
+169118;Theobromine;0.0;MG
+169118;Vitamin K (Dihydrophylloquinone);0.0;UG
+169118;Folate, total;7.0;UG
+169118;Thiamin;0.012;MG
+169118;Tocopherol, delta;0.0;MG
+169118;Tocotrienol, gamma;0.0;MG
+169118;Tocotrienol, delta;0.0;MG
+169118;Tryptophan;0.002;G
+169118;Threonine;0.011;G
+169118;Methionine;0.002;G
+169118;Phenylalanine;0.011;G
+169118;Tyrosine;0.002;G
+169118;Alanine;0.014;G
+169118;Glutamic acid;0.03;G
+169118;Glycine;0.013;G
+169118;Proline;0.021;G
+169118;Galactose;0.0;G
+169118;Fiber, total dietary;3.1;G
+169118;Sodium, Na;1.0;MG
+169118;Alcohol, ethyl;0.0;G
+2515373;Iron, Fe;2.47;MG
+2515373;Magnesium, Mg;351;MG
+2515373;Phosphorus, P;707;MG
+2515373;Potassium, K;592;MG
+2515373;Sodium, Na;0.0;MG
+2515373;Zinc, Zn;3.82;MG
+2515373;Nitrogen;2.75;G
+2515373;Copper, Cu;1.74;MG
+2515373;Total lipid (fat);57.4;G
+2515373;Manganese, Mn;1.26;MG
+2515373;Ash;3.63;G
+2515373;Selenium, Se;280;UG
+2515373;Fiber, total dietary;5.98;G
+2515373;Water;2.26;G
+2515373;Calcium, Ca;168;MG
+2515373;Protein;15.0;G
+2515373;Carbohydrate, by difference;21.6;G
+2515373;Energy (Atwater General Factors);664;KCAL
+2515373;Energy (Atwater Specific Factors);621;KCAL
 330137;Magnesium, Mg;10.7;MG
 330137;Vitamin K (Dihydrophylloquinone);0.0;UG
 330137;Vitamin K (phylloquinone);0.0;UG
@@ -14266,173 +14392,3 @@
 330137;PUFA 22:6 c;0.0;G
 330137;PUFA 20:2 c;0.0;G
 330137;Total fat (NLEA);0.17;G
-171312;Cholesterol;6.0;MG
-171312;Fatty acids, total trans;0.009;G
-171312;Fatty acids, total saturated;0.145;G
-171312;Protein;9.53;G
-171312;Ash;0.71;G
-171312;Fructose;0.0;G
-171312;Lactose;2.37;G
-171312;Energy;226;kJ
-171312;Fiber, total dietary;0.2;G
-171312;Iron, Fe;0.03;MG
-171312;Sodium, Na;37.0;MG
-171312;Vitamin A, IU;0.0;IU
-171312;Retinol;0.0;UG
-171312;Vitamin A, RAE;0.0;UG
-171312;Carotene, beta;0.0;UG
-171312;Vitamin C, total ascorbic acid;0.3;MG
-171312;Fatty acids, total monounsaturated;0.053;G
-171312;Fatty acids, total polyunsaturated;0.0;G
-171312;Total lipid (fat);0.24;G
-171312;Carbohydrate, by difference;3.43;G
-171312;Energy;54.0;KCAL
-171312;Sucrose;0.0;G
-171312;Glucose;0.0;G
-171312;Maltose;0.0;G
-171312;Water;86.1;G
-171312;Calcium, Ca;112;MG
-171312;Glutamic acid;2.04;G
-171312;Glycine;0.182;G
-171312;Proline;0.97;G
-171312;Tryptophan;0.141;G
-171312;Threonine;0.424;G
-171312;Methionine;0.263;G
-171312;Phenylalanine;0.475;G
-171312;Tyrosine;0.475;G
-171312;Alanine;0.323;G
-171312;Isoleucine;0.515;G
-171312;Leucine;0.949;G
-171312;Lysine;0.818;G
-171312;Cystine;0.061;G
-171312;Valine;0.626;G
-171312;Arginine;0.343;G
-171312;Histidine;0.273;G
-171312;Aspartic acid;0.758;G
-171312;Serine;0.525;G
-169118;Folic acid;0.0;UG
-169118;Vitamin D (D2 + D3), International Units;0.0;IU
-169118;Fatty acids, total trans;0.0;G
-169118;Magnesium, Mg;7.0;MG
-169118;Copper, Cu;0.082;MG
-169118;Vitamin A, RAE;1.0;UG
-169118;Cryptoxanthin, beta;2.0;UG
-169118;Lycopene;0.0;UG
-169118;Calcium, Ca;9.0;MG
-169118;Zinc, Zn;0.1;MG
-169118;Fluoride, F;2.2;UG
-169118;Retinol;0.0;UG
-169118;Phytosterols;8.0;MG
-169118;Vitamin B-12;0.0;UG
-169118;Cholesterol;0.0;MG
-169118;MUFA 20:1;0.001;G
-169118;Fatty acids, total monounsaturated;0.084;G
-169118;Fatty acids, total polyunsaturated;0.094;G
-169118;SFA 16:0;0.017;G
-169118;SFA 18:0;0.003;G
-169118;MUFA 18:1;0.081;G
-169118;PUFA 18:2;0.093;G
-169118;PUFA 18:3;0.001;G
-169118;Total lipid (fat);0.14;G
-169118;Carbohydrate, by difference;15.2;G
-169118;Energy;57.0;KCAL
-169118;Sucrose;0.71;G
-169118;Glucose;2.6;G
-169118;Maltose;0.0;G
-169118;Water;84.0;G
-169118;Potassium, K;116;MG
-169118;Total Sugars;9.75;G
-169118;Lutein + zeaxanthin;44.0;UG
-169118;Niacin;0.161;MG
-169118;Pantothenic acid;0.049;MG
-169118;Vitamin B-6;0.029;MG
-169118;MUFA 16:1;0.002;G
-169118;Fatty acids, total saturated;0.022;G
-169118;Vitamin C, total ascorbic acid;4.3;MG
-169118;Riboflavin;0.026;MG
-169118;Protein;0.36;G
-169118;Ash;0.32;G
-169118;Fructose;6.42;G
-169118;Lactose;0.0;G
-169118;Iron, Fe;0.18;MG
-169118;Manganese, Mn;0.048;MG
-169118;Vitamin A, IU;25.0;IU
-169118;Phosphorus, P;12.0;MG
-169118;Energy;239;kJ
-169118;Carotene, beta;14.0;UG
-169118;Carotene, alpha;1.0;UG
-169118;Vitamin K (phylloquinone);4.4;UG
-169118;Vitamin E, added;0.0;MG
-169118;Vitamin B-12, added;0.0;UG
-169118;SFA 4:0;0.0;G
-169118;SFA 6:0;0.0;G
-169118;SFA 10:0;0.0;G
-169118;PUFA 20:4;0.0;G
-169118;PUFA 18:4;0.0;G
-169118;MUFA 22:1;0.0;G
-169118;Choline, total;5.1;MG
-169118;Folate, DFE;7.0;UG
-169118;Betaine;0.2;MG
-169118;SFA 8:0;0.0;G
-169118;SFA 12:0;0.0;G
-169118;SFA 14:0;0.0;G
-169118;PUFA 22:6 n-3 (DHA);0.0;G
-169118;PUFA 20:5 n-3 (EPA);0.0;G
-169118;PUFA 22:5 n-3 (DPA);0.0;G
-169118;Folate, food;7.0;UG
-169118;Vitamin D (D2 + D3);0.0;UG
-169118;Isoleucine;0.011;G
-169118;Leucine;0.019;G
-169118;Lysine;0.017;G
-169118;Cystine;0.002;G
-169118;Valine;0.017;G
-169118;Arginine;0.01;G
-169118;Histidine;0.002;G
-169118;Aspartic acid;0.105;G
-169118;Serine;0.015;G
-169118;Tocopherol, beta;0.0;MG
-169118;Tocopherol, gamma;0.03;MG
-169118;Tocotrienol, alpha;0.02;MG
-169118;Tocotrienol, beta;0.0;MG
-169118;Selenium, Se;0.1;UG
-169118;Vitamin E (alpha-tocopherol);0.12;MG
-169118;Caffeine;0.0;MG
-169118;Theobromine;0.0;MG
-169118;Vitamin K (Dihydrophylloquinone);0.0;UG
-169118;Folate, total;7.0;UG
-169118;Thiamin;0.012;MG
-169118;Tocopherol, delta;0.0;MG
-169118;Tocotrienol, gamma;0.0;MG
-169118;Tocotrienol, delta;0.0;MG
-169118;Tryptophan;0.002;G
-169118;Threonine;0.011;G
-169118;Methionine;0.002;G
-169118;Phenylalanine;0.011;G
-169118;Tyrosine;0.002;G
-169118;Alanine;0.014;G
-169118;Glutamic acid;0.03;G
-169118;Glycine;0.013;G
-169118;Proline;0.021;G
-169118;Galactose;0.0;G
-169118;Fiber, total dietary;3.1;G
-169118;Sodium, Na;1.0;MG
-169118;Alcohol, ethyl;0.0;G
-2515373;Iron, Fe;2.47;MG
-2515373;Magnesium, Mg;351;MG
-2515373;Phosphorus, P;707;MG
-2515373;Potassium, K;592;MG
-2515373;Sodium, Na;0.0;MG
-2515373;Zinc, Zn;3.82;MG
-2515373;Nitrogen;2.75;G
-2515373;Copper, Cu;1.74;MG
-2515373;Total lipid (fat);57.4;G
-2515373;Manganese, Mn;1.26;MG
-2515373;Ash;3.63;G
-2515373;Selenium, Se;280;UG
-2515373;Fiber, total dietary;5.98;G
-2515373;Water;2.26;G
-2515373;Calcium, Ca;168;MG
-2515373;Protein;15.0;G
-2515373;Carbohydrate, by difference;21.6;G
-2515373;Energy (Atwater General Factors);664;KCAL
-2515373;Energy (Atwater Specific Factors);621;KCAL

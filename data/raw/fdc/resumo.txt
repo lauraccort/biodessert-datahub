@@ -3,19 +3,14 @@ Extração em 2026-12-12
 Consultas que falharam: nenhuma
 
 Buscas:
-  (modo --novos: 117 ingredientes e os produtos comerciais vieram da extração anterior)
+  (modo --novos: 119 ingredientes e os produtos comerciais vieram da extração anterior)
   Iogurte grego natural desnatado (Foundation): 1 mantidos
-  Iogurte grego natural desnatado (SR Legacy): 1 mantidos
-  Pera (Foundation): 0 mantidos
-  Pera (SR Legacy): 1 mantidos
   Leite sem lactose (Foundation): 0 mantidos
   Leite sem lactose (SR Legacy): 0 mantidos
   Mascarpone (Foundation): 0 mantidos
   Mascarpone (SR Legacy): 0 mantidos
   Banana verde (farinha) (Foundation): 0 mantidos
   Banana verde (farinha) (SR Legacy): 0 mantidos
-  Castanha-do-pará (Foundation): 1 mantidos
-  Castanha-do-pará (SR Legacy): 0 mantidos
 
 Conferência dos IDs anotados pelas colegas:
   Maçã: ID das colegas 171688 -> igual ao encontrado pela busca
@@ -35,18 +30,18 @@ Conferência dos IDs anotados pelas colegas:
   Iogurte natural integral: ID das colegas 171284 -> igual ao encontrado pela busca
 
 Produtos comerciais mantidos: 100
-Ingredientes básicos mantidos: 155
-Resultados excluídos: 862
+Ingredientes básicos mantidos: 154
+Resultados excluídos: 917
   palavra fora do escopo: 104
   categoria fora do escopo: 39
   descrição sem o termo buscado: 1
-  palavra proibida: 28
-  faltam as palavras: 690
+  palavra proibida: 29
+  faltam as palavras: 744
 
 Produtos comerciais sem lista de ingredientes: 0
 Produtos com o campo de microrganismos preenchido: 0
 Linhas de ingredientes: 1115 (compostas, com subingredientes entre parênteses: 1115)
-Valores de nutrientes: 14437
+Valores de nutrientes: 14393
 
 Agentes e grupos nos produtos comerciais (número de produtos, de 100):
   carragena: 48

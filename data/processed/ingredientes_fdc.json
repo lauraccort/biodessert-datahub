@@ -2,7 +2,7 @@
   "descricao": "Ingredientes básicos extraídos do FoodData Central",
   "regra_de_juncao": "Foundation e SR Legacy unidos pelo ndb_number; em caso de divergência prevalece o Foundation; componentes só do SR Legacy são acrescentados.",
   "gerado_em": "2026-12-12",
-  "total": 121,
+  "total": 120,
   "ingredientes": [
     {
       "id": "ING-0001",
@@ -37707,336 +37707,6 @@
     },
     {
       "id": "ING-0050",
-      "nome": "Iogurte grego natural desnatado",
-      "categoria": "base láctea",
-      "descricao_original": "Yogurt, Greek, nonfat, plain, CHOBANI",
-      "base_composicao": "100 g",
-      "composicao": [
-        {
-          "componente": "Cholesterol",
-          "componente_original": "Cholesterol",
-          "valor": 6.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Fatty acids, total trans",
-          "componente_original": "Fatty acids, total trans",
-          "valor": 0.009,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Fatty acids, total saturated",
-          "componente_original": "Fatty acids, total saturated",
-          "valor": 0.145,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Protein",
-          "componente_original": "Protein",
-          "valor": 9.53,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Ash",
-          "componente_original": "Ash",
-          "valor": 0.71,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Fructose",
-          "componente_original": "Fructose",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Lactose",
-          "componente_original": "Lactose",
-          "valor": 2.37,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Energy",
-          "componente_original": "Energy",
-          "valor": 226.0,
-          "unidade": "kJ",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Fiber, total dietary",
-          "componente_original": "Fiber, total dietary",
-          "valor": 0.2,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Iron, Fe",
-          "componente_original": "Iron, Fe",
-          "valor": 0.03,
-          "unidade": "MG",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Sodium, Na",
-          "componente_original": "Sodium, Na",
-          "valor": 37.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Vitamin A, IU",
-          "componente_original": "Vitamin A, IU",
-          "valor": 0.0,
-          "unidade": "IU",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Retinol",
-          "componente_original": "Retinol",
-          "valor": 0.0,
-          "unidade": "UG",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Vitamin A, RAE",
-          "componente_original": "Vitamin A, RAE",
-          "valor": 0.0,
-          "unidade": "UG",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Carotene, beta",
-          "componente_original": "Carotene, beta",
-          "valor": 0.0,
-          "unidade": "UG",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Vitamin C, total ascorbic acid",
-          "componente_original": "Vitamin C, total ascorbic acid",
-          "valor": 0.3,
-          "unidade": "MG",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Fatty acids, total monounsaturated",
-          "componente_original": "Fatty acids, total monounsaturated",
-          "valor": 0.053,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Fatty acids, total polyunsaturated",
-          "componente_original": "Fatty acids, total polyunsaturated",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Total lipid (fat)",
-          "componente_original": "Total lipid (fat)",
-          "valor": 0.24,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Carbohydrate, by difference",
-          "componente_original": "Carbohydrate, by difference",
-          "valor": 3.43,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Energy",
-          "componente_original": "Energy",
-          "valor": 54.0,
-          "unidade": "KCAL",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Sucrose",
-          "componente_original": "Sucrose",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Glucose",
-          "componente_original": "Glucose",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Maltose",
-          "componente_original": "Maltose",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Water",
-          "componente_original": "Water",
-          "valor": 86.1,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Calcium, Ca",
-          "componente_original": "Calcium, Ca",
-          "valor": 112.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Glutamic acid",
-          "componente_original": "Glutamic acid",
-          "valor": 2.04,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Glycine",
-          "componente_original": "Glycine",
-          "valor": 0.182,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Proline",
-          "componente_original": "Proline",
-          "valor": 0.97,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Tryptophan",
-          "componente_original": "Tryptophan",
-          "valor": 0.141,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Threonine",
-          "componente_original": "Threonine",
-          "valor": 0.424,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Methionine",
-          "componente_original": "Methionine",
-          "valor": 0.263,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Phenylalanine",
-          "componente_original": "Phenylalanine",
-          "valor": 0.475,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Tyrosine",
-          "componente_original": "Tyrosine",
-          "valor": 0.475,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Alanine",
-          "componente_original": "Alanine",
-          "valor": 0.323,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Isoleucine",
-          "componente_original": "Isoleucine",
-          "valor": 0.515,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Leucine",
-          "componente_original": "Leucine",
-          "valor": 0.949,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Lysine",
-          "componente_original": "Lysine",
-          "valor": 0.818,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Cystine",
-          "componente_original": "Cystine",
-          "valor": 0.061,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Valine",
-          "componente_original": "Valine",
-          "valor": 0.626,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Arginine",
-          "componente_original": "Arginine",
-          "valor": 0.343,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Histidine",
-          "componente_original": "Histidine",
-          "valor": 0.273,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Aspartic acid",
-          "componente_original": "Aspartic acid",
-          "valor": 0.758,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        },
-        {
-          "componente": "Serine",
-          "componente_original": "Serine",
-          "valor": 0.525,
-          "unidade": "G",
-          "fonte_fdc_id": 171312
-        }
-      ],
-      "fontes": [
-        {
-          "base": "FoodData Central (USDA)",
-          "conjunto": "SR Legacy",
-          "papel": "principal",
-          "fdc_id": 171312,
-          "ndb_number": "1314",
-          "descricao_original": "Yogurt, Greek, nonfat, plain, CHOBANI",
-          "link": "https://fdc.nal.usda.gov/food-details/171312/nutrients",
-          "data_consulta": "2026-12-12",
-          "licenca": "Domínio público (USDA)"
-        }
-      ]
-    },
-    {
-      "id": "ING-0051",
       "nome": "Whey protein isolado",
       "categoria": "proteína",
       "descricao_original": "Beverages, Whey protein powder isolate",
@@ -38562,7 +38232,7 @@
       ]
     },
     {
-      "id": "ING-0052",
+      "id": "ING-0051",
       "nome": "Café coado",
       "categoria": "aroma/especiaria",
       "descricao_original": "Beverages, coffee, brewed, prepared with tap water",
@@ -39424,7 +39094,7 @@
       ]
     },
     {
-      "id": "ING-0053",
+      "id": "ING-0052",
       "nome": "Café solúvel",
       "categoria": "aroma/especiaria",
       "descricao_original": "Beverages, coffee, instant, regular, powder",
@@ -40076,7 +39746,7 @@
       ]
     },
     {
-      "id": "ING-0054",
+      "id": "ING-0053",
       "nome": "Amendoim",
       "categoria": "castanha/semente",
       "descricao_original": "Peanuts, raw",
@@ -40767,7 +40437,7 @@
       ]
     },
     {
-      "id": "ING-0055",
+      "id": "ING-0054",
       "nome": "Pasta de amendoim",
       "categoria": "castanha/semente",
       "descricao_original": "Peanut butter, smooth style, without salt",
@@ -41720,7 +41390,7 @@
       ]
     },
     {
-      "id": "ING-0056",
+      "id": "ING-0055",
       "nome": "Caramelo",
       "categoria": "açúcar",
       "descricao_original": "Candies, caramels",
@@ -42372,7 +42042,7 @@
       ]
     },
     {
-      "id": "ING-0057",
+      "id": "ING-0056",
       "nome": "Chocolate meio amargo (gotas)",
       "categoria": "cacau/chocolate",
       "descricao_original": "Candies, semisweet chocolate",
@@ -43101,7 +42771,7 @@
       ]
     },
     {
-      "id": "ING-0058",
+      "id": "ING-0057",
       "nome": "Chocolate branco",
       "categoria": "cacau/chocolate",
       "descricao_original": "Candies, white chocolate",
@@ -43634,7 +43304,7 @@
       ]
     },
     {
-      "id": "ING-0059",
+      "id": "ING-0058",
       "nome": "Chocolate ao leite",
       "categoria": "cacau/chocolate",
       "descricao_original": "Candies, milk chocolate",
@@ -44321,7 +43991,7 @@
       ]
     },
     {
-      "id": "ING-0060",
+      "id": "ING-0059",
       "nome": "Cacau em pó",
       "categoria": "cacau/chocolate",
       "descricao_original": "Cocoa, dry powder, unsweetened",
@@ -44966,7 +44636,7 @@
       ]
     },
     {
-      "id": "ING-0061",
+      "id": "ING-0060",
       "nome": "Gelatina em pó",
       "categoria": "agente tecnológico",
       "descricao_original": "Gelatins, dry powder, unsweetened",
@@ -45611,7 +45281,7 @@
       ]
     },
     {
-      "id": "ING-0062",
+      "id": "ING-0061",
       "nome": "Mel",
       "categoria": "açúcar",
       "descricao_original": "Honey",
@@ -46305,7 +45975,7 @@
       ]
     },
     {
-      "id": "ING-0063",
+      "id": "ING-0062",
       "nome": "Geleia",
       "categoria": "açúcar",
       "descricao_original": "Jams and preserves",
@@ -47006,7 +46676,7 @@
       ]
     },
     {
-      "id": "ING-0064",
+      "id": "ING-0063",
       "nome": "Melaço",
       "categoria": "açúcar",
       "descricao_original": "Molasses",
@@ -47588,7 +47258,7 @@
       ]
     },
     {
-      "id": "ING-0065",
+      "id": "ING-0064",
       "nome": "Açúcar mascavo",
       "categoria": "açúcar",
       "descricao_original": "Sugars, brown",
@@ -48156,7 +47826,7 @@
       ]
     },
     {
-      "id": "ING-0066",
+      "id": "ING-0065",
       "nome": "Açúcar refinado",
       "categoria": "açúcar",
       "descricao_original": "Sugars, granulated",
@@ -48742,7 +48412,7 @@
       ]
     },
     {
-      "id": "ING-0067",
+      "id": "ING-0066",
       "nome": "Açúcar de confeiteiro",
       "categoria": "açúcar",
       "descricao_original": "Sugars, powdered",
@@ -49303,7 +48973,7 @@
       ]
     },
     {
-      "id": "ING-0068",
+      "id": "ING-0067",
       "nome": "Calda de chocolate",
       "categoria": "cacau/chocolate",
       "descricao_original": "Syrups, chocolate, fudge-type",
@@ -49822,7 +49492,7 @@
       ]
     },
     {
-      "id": "ING-0069",
+      "id": "ING-0068",
       "nome": "Xarope de glicose (milho)",
       "categoria": "açúcar",
       "descricao_original": "Syrups, corn, light",
@@ -50341,7 +50011,7 @@
       ]
     },
     {
-      "id": "ING-0070",
+      "id": "ING-0069",
       "nome": "Xarope de bordo",
       "categoria": "açúcar",
       "descricao_original": "Syrups, maple",
@@ -50944,7 +50614,7 @@
       ]
     },
     {
-      "id": "ING-0071",
+      "id": "ING-0070",
       "nome": "Chocolate amargo",
       "categoria": "cacau/chocolate",
       "descricao_original": "Chocolate, dark, 70-85% cacao solids",
@@ -51701,7 +51371,7 @@
       ]
     },
     {
-      "id": "ING-0072",
+      "id": "ING-0071",
       "nome": "Açúcar turbinado",
       "categoria": "açúcar",
       "descricao_original": "Sugar, turbinado",
@@ -51905,7 +51575,7 @@
       ]
     },
     {
-      "id": "ING-0073",
+      "id": "ING-0072",
       "nome": "Cevada em grão",
       "categoria": "fibra",
       "descricao_original": "Barley, pearled, raw",
@@ -52550,7 +52220,7 @@
       ]
     },
     {
-      "id": "ING-0074",
+      "id": "ING-0073",
       "nome": "Erva-doce (anis)",
       "categoria": "aroma/especiaria",
       "descricao_original": "Spices, anise seed",
@@ -52992,7 +52662,7 @@
       ]
     },
     {
-      "id": "ING-0075",
+      "id": "ING-0074",
       "nome": "Amido de milho",
       "categoria": "amido/cereal",
       "descricao_original": "Cornstarch",
@@ -53686,7 +53356,7 @@
       ]
     },
     {
-      "id": "ING-0076",
+      "id": "ING-0075",
       "nome": "Farelo de aveia",
       "categoria": "fibra",
       "descricao_original": "Oat bran, raw",
@@ -54380,7 +54050,7 @@
       ]
     },
     {
-      "id": "ING-0077",
+      "id": "ING-0076",
       "nome": "Cardamomo",
       "categoria": "aroma/especiaria",
       "descricao_original": "Spices, cardamom",
@@ -54703,7 +54373,7 @@
       ]
     },
     {
-      "id": "ING-0078",
+      "id": "ING-0077",
       "nome": "Farinha de arroz",
       "categoria": "amido/cereal",
       "descricao_original": "Rice flour, white, unenriched",
@@ -55348,7 +55018,7 @@
       ]
     },
     {
-      "id": "ING-0079",
+      "id": "ING-0078",
       "nome": "Tapioca",
       "categoria": "amido/cereal",
       "descricao_original": "Tapioca, pearl, dry",
@@ -55993,7 +55663,7 @@
       ]
     },
     {
-      "id": "ING-0080",
+      "id": "ING-0079",
       "nome": "Farelo de trigo",
       "categoria": "fibra",
       "descricao_original": "Wheat bran, crude",
@@ -56638,7 +56308,7 @@
       ]
     },
     {
-      "id": "ING-0081",
+      "id": "ING-0080",
       "nome": "Canela em pó",
       "categoria": "aroma/especiaria",
       "descricao_original": "Spices, cinnamon, ground",
@@ -57528,7 +57198,7 @@
       ]
     },
     {
-      "id": "ING-0082",
+      "id": "ING-0081",
       "nome": "Cravo",
       "categoria": "aroma/especiaria",
       "descricao_original": "Spices, cloves, ground",
@@ -58439,7 +58109,7 @@
       ]
     },
     {
-      "id": "ING-0083",
+      "id": "ING-0082",
       "nome": "Gengibre em pó",
       "categoria": "aroma/especiaria",
       "descricao_original": "Spices, ginger, ground",
@@ -59329,7 +58999,7 @@
       ]
     },
     {
-      "id": "ING-0084",
+      "id": "ING-0083",
       "nome": "Noz-moscada",
       "categoria": "aroma/especiaria",
       "descricao_original": "Spices, nutmeg, ground",
@@ -59869,7 +59539,7 @@
       ]
     },
     {
-      "id": "ING-0085",
+      "id": "ING-0084",
       "nome": "Extrato de baunilha",
       "categoria": "aroma/especiaria",
       "descricao_original": "Vanilla extract",
@@ -60388,7 +60058,7 @@
       ]
     },
     {
-      "id": "ING-0086",
+      "id": "ING-0085",
       "nome": "Hortelã",
       "categoria": "aroma/especiaria",
       "descricao_original": "Spearmint, fresh",
@@ -60858,7 +60528,7 @@
       ]
     },
     {
-      "id": "ING-0087",
+      "id": "ING-0086",
       "nome": "Óleo de coco",
       "categoria": "gordura",
       "descricao_original": "Oil, coconut",
@@ -61906,7 +61576,7 @@
       ]
     },
     {
-      "id": "ING-0088",
+      "id": "ING-0087",
       "nome": "Acerola",
       "categoria": "fruta",
       "descricao_original": "Acerola, (west indian cherry), raw",
@@ -62320,7 +61990,7 @@
       ]
     },
     {
-      "id": "ING-0089",
+      "id": "ING-0088",
       "nome": "Maçã",
       "categoria": "fruta",
       "descricao_original": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
@@ -63070,7 +62740,7 @@
       ]
     },
     {
-      "id": "ING-0090",
+      "id": "ING-0089",
       "nome": "Abacate",
       "categoria": "fruta",
       "descricao_original": "Avocados, raw, California",
@@ -63890,7 +63560,7 @@
       ]
     },
     {
-      "id": "ING-0091",
+      "id": "ING-0090",
       "nome": "Banana",
       "categoria": "fruta",
       "descricao_original": "Bananas, ripe and slightly ripe, raw",
@@ -64777,7 +64447,7 @@
       ]
     },
     {
-      "id": "ING-0092",
+      "id": "ING-0091",
       "nome": "Amora",
       "categoria": "fruta",
       "descricao_original": "Blackberries, raw",
@@ -65433,7 +65103,7 @@
       ]
     },
     {
-      "id": "ING-0093",
+      "id": "ING-0092",
       "nome": "Mirtilo",
       "categoria": "fruta",
       "descricao_original": "Blueberries, raw",
@@ -66236,7 +65906,7 @@
       ]
     },
     {
-      "id": "ING-0094",
+      "id": "ING-0093",
       "nome": "Carambola",
       "categoria": "fruta",
       "descricao_original": "Carambola, (starfruit), raw",
@@ -66881,7 +66551,7 @@
       ]
     },
     {
-      "id": "ING-0095",
+      "id": "ING-0094",
       "nome": "Cereja",
       "categoria": "fruta",
       "descricao_original": "Cherries, sweet, dark red, raw",
@@ -67726,7 +67396,7 @@
       ]
     },
     {
-      "id": "ING-0096",
+      "id": "ING-0095",
       "nome": "Figo",
       "categoria": "fruta",
       "descricao_original": "Figs, raw",
@@ -68385,7 +68055,7 @@
       ]
     },
     {
-      "id": "ING-0097",
+      "id": "ING-0096",
       "nome": "Uva",
       "categoria": "fruta",
       "descricao_original": "Grapes, red or green (European type, such as Thompson seedless), raw",
@@ -69205,7 +68875,7 @@
       ]
     },
     {
-      "id": "ING-0098",
+      "id": "ING-0097",
       "nome": "Goiaba",
       "categoria": "fruta",
       "descricao_original": "Guavas, common, raw",
@@ -69850,7 +69520,7 @@
       ]
     },
     {
-      "id": "ING-0099",
+      "id": "ING-0098",
       "nome": "Jaca",
       "categoria": "fruta",
       "descricao_original": "Jackfruit, raw",
@@ -70726,7 +70396,7 @@
       ]
     },
     {
-      "id": "ING-0100",
+      "id": "ING-0099",
       "nome": "Kiwi",
       "categoria": "fruta",
       "descricao_original": "Kiwifruit, green, raw",
@@ -71532,7 +71202,7 @@
       ]
     },
     {
-      "id": "ING-0101",
+      "id": "ING-0100",
       "nome": "Limão",
       "categoria": "fruta",
       "descricao_original": "Lemons, raw, without peel",
@@ -72058,7 +71728,7 @@
       ]
     },
     {
-      "id": "ING-0102",
+      "id": "ING-0101",
       "nome": "Raspas de limão",
       "categoria": "aroma/especiaria",
       "descricao_original": "Lemon peel, raw",
@@ -72584,7 +72254,7 @@
       ]
     },
     {
-      "id": "ING-0103",
+      "id": "ING-0102",
       "nome": "Manga",
       "categoria": "fruta",
       "descricao_original": "Mangos, raw",
@@ -73320,7 +72990,7 @@
       ]
     },
     {
-      "id": "ING-0104",
+      "id": "ING-0103",
       "nome": "Melão cantalupo",
       "categoria": "fruta",
       "descricao_original": "Melons, cantaloupe, raw",
@@ -74137,7 +73807,7 @@
       ]
     },
     {
-      "id": "ING-0105",
+      "id": "ING-0104",
       "nome": "Laranja",
       "categoria": "fruta",
       "descricao_original": "Oranges, raw, navels",
@@ -74814,7 +74484,7 @@
       ]
     },
     {
-      "id": "ING-0106",
+      "id": "ING-0105",
       "nome": "Raspas de laranja",
       "categoria": "aroma/especiaria",
       "descricao_original": "Orange peel, raw",
@@ -75256,7 +74926,7 @@
       ]
     },
     {
-      "id": "ING-0107",
+      "id": "ING-0106",
       "nome": "Mamão",
       "categoria": "fruta",
       "descricao_original": "Papayas, raw",
@@ -75999,7 +75669,7 @@
       ]
     },
     {
-      "id": "ING-0108",
+      "id": "ING-0107",
       "nome": "Maracujá",
       "categoria": "fruta",
       "descricao_original": "Passion-fruit, (granadilla), purple, raw",
@@ -76511,7 +76181,7 @@
       ]
     },
     {
-      "id": "ING-0109",
+      "id": "ING-0108",
       "nome": "Pêssego",
       "categoria": "fruta",
       "descricao_original": "Peaches, yellow, raw",
@@ -77328,7 +76998,7 @@
       ]
     },
     {
-      "id": "ING-0110",
+      "id": "ING-0109",
       "nome": "Pera",
       "categoria": "fruta",
       "descricao_original": "Pears, raw",
@@ -78099,7 +77769,7 @@
       ]
     },
     {
-      "id": "ING-0111",
+      "id": "ING-0110",
       "nome": "Abacaxi",
       "categoria": "fruta",
       "descricao_original": "Pineapple, raw",
@@ -78944,7 +78614,7 @@
       ]
     },
     {
-      "id": "ING-0112",
+      "id": "ING-0111",
       "nome": "Pitanga",
       "categoria": "fruta",
       "descricao_original": "Pitanga, (surinam-cherry), raw",
@@ -79127,7 +78797,7 @@
       ]
     },
     {
-      "id": "ING-0113",
+      "id": "ING-0112",
       "nome": "Ameixa",
       "categoria": "fruta",
       "descricao_original": "Plums, raw",
@@ -79898,7 +79568,7 @@
       ]
     },
     {
-      "id": "ING-0114",
+      "id": "ING-0113",
       "nome": "Uva-passa",
       "categoria": "fruta",
       "descricao_original": "Raisins, dark, seedless",
@@ -80673,7 +80343,7 @@
       ]
     },
     {
-      "id": "ING-0115",
+      "id": "ING-0114",
       "nome": "Framboesa",
       "categoria": "fruta",
       "descricao_original": "Raspberries, raw",
@@ -81385,7 +81055,7 @@
       ]
     },
     {
-      "id": "ING-0116",
+      "id": "ING-0115",
       "nome": "Graviola",
       "categoria": "fruta",
       "descricao_original": "Soursop, raw",
@@ -81925,7 +81595,7 @@
       ]
     },
     {
-      "id": "ING-0117",
+      "id": "ING-0116",
       "nome": "Morango",
       "categoria": "fruta",
       "descricao_original": "Strawberries, raw",
@@ -82777,7 +82447,7 @@
       ]
     },
     {
-      "id": "ING-0118",
+      "id": "ING-0117",
       "nome": "Tamarindo",
       "categoria": "fruta",
       "descricao_original": "Tamarinds, raw",
@@ -83317,7 +82987,7 @@
       ]
     },
     {
-      "id": "ING-0119",
+      "id": "ING-0118",
       "nome": "Melancia",
       "categoria": "fruta",
       "descricao_original": "Watermelon, raw",
@@ -84095,7 +83765,7 @@
       ]
     },
     {
-      "id": "ING-0120",
+      "id": "ING-0119",
       "nome": "Tâmara",
       "categoria": "fruta",
       "descricao_original": "Dates, medjool",
@@ -84579,7 +84249,7 @@
       ]
     },
     {
-      "id": "ING-0121",
+      "id": "ING-0120",
       "nome": "Maçã fuji",
       "categoria": "fruta",
       "descricao_original": "Apples, fuji, with skin, raw",
