@@ -31,6 +31,7 @@ import csv
 import json
 import os
 import re
+import sys
 import time
 import urllib.error
 import urllib.request
@@ -129,8 +130,10 @@ INGREDIENTES_BASICOS = {
                   ", salted"]),  # ", salted" barra a manteiga com sal, mas não "unsalted"
     "Iogurte natural integral": ("base láctea", "yogurt plain whole milk", ["yogurt", "plain"],
                                  NAO_LACTEOS + ["frozen", "fruit", "vanilla"]),
-    "Iogurte grego natural": ("base láctea", "yogurt greek plain", ["yogurt", "greek", "plain"],
-                              NAO_LACTEOS + ["frozen", "fruit"]),
+    # desnatado: é a versão que existe no Foundation e no SR Legacy, para os dois serem juntados
+    "Iogurte grego natural desnatado": ("base láctea", "yogurt greek plain nonfat",
+                                        ["yogurt", "greek", "plain", "nonfat"],
+                                        NAO_LACTEOS + ["frozen", "fruit"]),
     "Kefir": ("base láctea", "kefir plain", ["kefir"], ["water"]),
     "Cream cheese": ("base láctea", "cheese cream", ["cheese", "cream"],
                      ["sour", "frosting", "cake", "imitation", "substitute"]),
@@ -227,7 +230,9 @@ INGREDIENTES_BASICOS = {
                ["maraschino"] + FRUTAS_PROIBIDAS),
     "Figo": ("fruta", "figs raw", ["figs", "raw"], FRUTAS_PROIBIDAS),
     "Ameixa": ("fruta", "plums raw", ["plums", "raw"], FRUTAS_PROIBIDAS),
-    "Pera": ("fruta", "pears raw", ["pears", "raw"], ["asian", "prickly"] + FRUTAS_PROIBIDAS),
+    # pera genérica; as variedades do Foundation (bartlett, anjou, bosc) ficam de fora
+    "Pera": ("fruta", "pears raw", ["pears", "raw"],
+             ["asian", "prickly", "bartlett", "anjou", "bosc"] + FRUTAS_PROIBIDAS),
     "Uva-passa": ("fruta", "raisins seedless", ["raisins", "seedless"],
                   ["golden", "chocolate", "yogurt", "cooked"]),
     "Coco ralado": ("fruta", "nuts coconut meat dried desiccated not sweetened",
@@ -258,6 +263,62 @@ INGREDIENTES_BASICOS = {
     "Tupinambo (alcachofra-de-jerusalém)": ("fibra", "jerusalem-artichokes raw",
                                             ["jerusalem", "raw"], []),
     "Banana verde (farinha)": ("fibra", "banana flour", ["banana", "flour"], []),
+
+    # ---- ampliação de 12/12/2026 ----
+    # Castanhas e sementes
+    # só a versão crua: a "dried, unblanched" do SR Legacy é outro alimento e ficava duplicada
+    "Castanha-do-pará": ("castanha/semente", "nuts brazilnuts raw", ["brazilnuts", "raw"], []),
+    "Castanha de caju": ("castanha/semente", "nuts cashew nuts raw", ["cashew", "raw"],
+                         ["butter", "oil"]),
+    "Amendoim": ("castanha/semente", "peanuts all types raw", ["peanuts", "raw"],
+                 ["butter", "oil", "flour", "boiled"]),
+    "Pasta de amendoim": ("castanha/semente", "peanut butter smooth style without salt",
+                          ["peanut butter", "smooth", "without salt"],
+                          ["chunk", "reduced", "vitamin"]),
+    "Amêndoa": ("castanha/semente", "nuts almonds", ["almonds"],
+                ["butter", "paste", "blanched", "roasted", "honey", "milk", "flour", "oil"]),
+    "Nozes": ("castanha/semente", "nuts walnuts english", ["walnuts", "english"], ["glazed"]),
+    "Avelã": ("castanha/semente", "nuts hazelnuts or filberts", ["hazelnuts"],
+              ["blanched", "roasted", "oil"]),
+    "Pistache": ("castanha/semente", "nuts pistachio nuts raw", ["pistachio", "raw"], []),
+    "Macadâmia": ("castanha/semente", "nuts macadamia nuts raw", ["macadamia", "raw"], []),
+    "Gergelim": ("castanha/semente", "seeds sesame seeds whole dried", ["sesame", "whole", "dried"],
+                 ["butter", "oil", "flour", "roasted"]),
+    "Semente de abóbora": ("castanha/semente", "seeds pumpkin and squash seed kernels dried",
+                           ["pumpkin", "kernels", "dried"], ["roasted"]),
+    "Semente de girassol": ("castanha/semente", "seeds sunflower seed kernels dried",
+                            ["sunflower", "kernels", "dried"], ["butter", "toasted", "roasted"]),
+    # Aromas e especiarias
+    "Café solúvel": ("aroma/especiaria", "beverages coffee instant regular powder",
+                     ["coffee", "instant", "powder"],
+                     ["decaffeinated", "mocha", "flavored", "cappuccino", "french", "sweetened",
+                      "chicory", "prepared"]),
+    "Café coado": ("aroma/especiaria", "beverages coffee brewed prepared with tap water",
+                   ["coffee", "brewed"], ["decaffeinated", "espresso", "instant"]),
+    "Cravo": ("aroma/especiaria", "spices cloves ground", ["cloves", "ground"], []),
+    "Noz-moscada": ("aroma/especiaria", "spices nutmeg ground", ["nutmeg"], []),
+    "Cardamomo": ("aroma/especiaria", "spices cardamom", ["cardamom"], []),
+    "Erva-doce (anis)": ("aroma/especiaria", "spices anise seed", ["anise"], ["star"]),
+    "Hortelã": ("aroma/especiaria", "spearmint fresh", ["spearmint", "fresh"], []),
+    "Raspas de limão": ("aroma/especiaria", "lemon peel raw", ["lemon peel", "raw"], []),
+    "Raspas de laranja": ("aroma/especiaria", "orange peel raw", ["orange peel", "raw"], []),
+    "Gengibre fresco": ("aroma/especiaria", "ginger root raw", ["ginger root", "raw"], []),
+    # Açúcares e coberturas
+    "Xarope de glicose (milho)": ("açúcar", "syrups corn light", ["syrups", "corn", "light"],
+                                  ["high-fructose", "dark"]),
+    "Açúcar de confeiteiro": ("açúcar", "sugars powdered", ["sugars", "powdered"], []),
+    "Chocolate branco": ("cacau/chocolate", "candies white chocolate", ["white chocolate"],
+                         ["coated", "chip", "beverage"]),
+    "Doce de leite": ("açúcar", "dulce de leche", ["dulce de leche"], []),
+    "Caramelo": ("açúcar", "candies caramels", ["caramels"], ["chocolate", "coated", "nut"]),
+    "Chocolate meio amargo (gotas)": ("cacau/chocolate", "candies semisweet chocolate",
+                                      ["semisweet", "chocolate"],
+                                      ["coated", "beverage", "made with butter"]),
+    "Calda de chocolate": ("cacau/chocolate", "syrups chocolate fudge-type",
+                           ["chocolate", "fudge"], ["cake", "cookie"]),
+    "Chantilly (creme batido)": ("base láctea", "cream whipped cream topping pressurized",
+                                 ["whipped", "topping", "pressurized"],
+                                 ["imitation", "substitute", "nondairy", "non-dairy"]),
 }
 
 # Ingredientes baixados direto pelo FDC ID (sem busca por termo).
@@ -493,7 +554,26 @@ def salvar_json(resposta, nome):
         json.dump(resposta, f, ensure_ascii=False, indent=2)
 
 
+def ler_csv_existente(nome):
+    """Linhas de um CSV de uma extração anterior (lista vazia se não existir)."""
+    caminho = os.path.join(PASTA, nome)
+    if not os.path.exists(caminho):
+        return []
+    with open(caminho, encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f, delimiter=";"))
+
+
 def main():
+    # "python scripts/extracao/fdc.py --novos" busca só os ingredientes que ainda não estão
+    # em data/raw/fdc/produtos.csv e junta o resultado à extração anterior. Bem mais rápido
+    # quando só foram acrescentados ingredientes; os produtos comerciais não são buscados.
+    # "--refazer=Nome1,Nome2" apaga esses ingredientes da extração anterior e busca de novo
+    # (use depois de mudar o filtro de um ingrediente); implica --novos.
+    refazer = set()
+    for arg in sys.argv[1:]:
+        if arg.startswith("--refazer="):
+            refazer |= {n.strip() for n in arg.split("=", 1)[1].split(",") if n.strip()}
+    so_novos = "--novos" in sys.argv or bool(refazer)
     if not API_KEY:
         raise SystemExit("Defina a variável de ambiente FDC_API_KEY com a sua chave do "
                          "FoodData Central antes de rodar (veja o README).")
@@ -501,9 +581,29 @@ def main():
     produtos, ingredientes, nutrientes, excluidos = [], [], [], []
     campos, vistos, falhas = set(), set(), []
     resumo_buscas = []
+    anteriores = {}
+    ja_extraidos = set()
+    if so_novos:
+        anteriores = {n: ler_csv_existente(n + ".csv")
+                      for n in ("produtos", "ingredientes", "nutrientes", "produtos_excluidos")}
+        if not anteriores["produtos"]:
+            raise SystemExit("Não há extração anterior em data/raw/fdc: rode sem --novos.")
+        if refazer:
+            apagar = {p["fdc_id"] for p in anteriores["produtos"]
+                      if p.get("grupo") == "ingrediente básico" and p["termo_busca"] in refazer}
+            for nome_csv in ("produtos", "ingredientes", "nutrientes"):
+                anteriores[nome_csv] = [x for x in anteriores[nome_csv] if x["fdc_id"] not in apagar]
+            anteriores["produtos_excluidos"] = [
+                x for x in anteriores["produtos_excluidos"]
+                if x["termo_busca"].split(" (")[0] not in refazer]
+            print(f"Refazendo: {', '.join(sorted(refazer))} ({len(apagar)} alimentos apagados)")
+        ja_extraidos = {p["termo_busca"] for p in anteriores["produtos"]
+                        if p.get("grupo") == "ingrediente básico"}
+        vistos.update(int(p["fdc_id"]) for p in anteriores["produtos"] if p.get("fdc_id"))
+        print(f"Modo --novos: {len(ja_extraidos)} ingredientes já extraídos serão mantidos.")
 
-    # 1. Produtos comerciais (Branded)
-    for termo, (aceitas, proibidas) in TERMOS_PRODUTOS.items():
+    # 1. Produtos comerciais (Branded); no modo --novos ficam os da extração anterior
+    for termo, (aceitas, proibidas) in ({} if so_novos else TERMOS_PRODUTOS).items():
         mantidos, total = 0, "?"
         for pagina in range(1, PAGINAS_MAX + 1):
             print(f"Buscando '{termo}' (Branded), página {pagina}...")
@@ -538,6 +638,8 @@ def main():
 
     # 2. Ingredientes básicos (Foundation e SR Legacy)
     for nome, (categoria, termo, obrigatorias, proibidas) in INGREDIENTES_BASICOS.items():
+        if nome in ja_extraidos:
+            continue
         for tipo in TIPOS_REFERENCIA:
             print(f"Buscando '{nome}' ({tipo})...")
             resposta = buscar(termo, tipo, ITENS_POR_INGREDIENTE)
@@ -571,9 +673,10 @@ def main():
         # ingredientes sem nenhum resultado nos dois conjuntos ficam registrados para revisão
 
     # 2b. Ingredientes pelo FDC ID
-    if INGREDIENTES_POR_ID:
+    if INGREDIENTES_POR_ID and not all(n in ja_extraidos for n in INGREDIENTES_POR_ID):
         print("Baixando ingredientes pelo FDC ID...")
-        por_id = {i: nome for nome, (_, i, _) in INGREDIENTES_POR_ID.items()}
+        por_id = {i: nome for nome, (_, i, _) in INGREDIENTES_POR_ID.items()
+                  if nome not in ja_extraidos}
         resposta = buscar_por_id(por_id.keys())
         time.sleep(1)
         if resposta is None:
@@ -609,6 +712,17 @@ def main():
         for fdc_id, nome in por_id.items():
             if fdc_id not in devolvidos and resposta:
                 resumo_buscas.append(f"  {nome} (ID {fdc_id}): a API não devolveu este ID")
+
+    # no modo --novos, junta o que foi buscado agora à extração anterior
+    if so_novos:
+        novos_ing = {p["termo_busca"] for p in produtos}
+        print(f"Ingredientes novos extraídos: {len(novos_ing)}")
+        produtos = anteriores["produtos"] + produtos
+        ingredientes = anteriores["ingredientes"] + ingredientes
+        nutrientes = anteriores["nutrientes"] + nutrientes
+        excluidos = anteriores["produtos_excluidos"] + excluidos
+        resumo_buscas.insert(0, f"  (modo --novos: {len(ja_extraidos)} ingredientes e os produtos "
+                                "comerciais vieram da extração anterior)")
 
     # 2c. Conferência dos IDs das colegas com o que a busca encontrou
     conferencia = []
