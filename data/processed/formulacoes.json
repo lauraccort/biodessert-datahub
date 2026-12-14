@@ -7,13 +7,16 @@
     "sem lista de ingredientes": "produto sem ingredientes informados na base"
   },
   "observacao": "Percentuais estimados pelo Open Food Facts são cálculos da plataforma e não contam como quantidade. Culturas citadas em rótulos não comprovam efeito probiótico. tipo_produto segue as categorias da legislação brasileira de produtos lácteos; base_legal indica a norma da categoria, mas o DataHub não verifica se o produto a cumpre, e origem_classificacao diz de onde veio a categoria (nos produtos estrangeiros, é só uma equivalência aproximada).",
-  "gerado_em": "2026-12-11",
-  "total": 735,
+  "gerado_em": "2026-12-14",
+  "total": 749,
   "resumo": {
     "Open Food Facts | sem lista de ingredientes": 357,
     "Open Food Facts | qualitativo": 271,
     "Open Food Facts | parcial": 7,
-    "FoodData Central (Branded) | qualitativo": 100
+    "FoodData Central (Branded) | qualitativo": 100,
+    "artigo científico | quantitativo": 8,
+    "artigo científico | parcial": 5,
+    "artigo científico | qualitativo": 1
   },
   "formulacoes": [
     {
@@ -49955,7 +49958,7 @@
           "identificador": 2068836,
           "codigo_barras": "4710174104751",
           "link": "https://fdc.nal.usda.gov/food-details/2068836/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -50174,7 +50177,7 @@
           "identificador": 1935656,
           "codigo_barras": "027000413661",
           "link": "https://fdc.nal.usda.gov/food-details/1935656/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -50438,7 +50441,7 @@
           "identificador": 2573562,
           "codigo_barras": "027000002179",
           "link": "https://fdc.nal.usda.gov/food-details/2573562/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -50552,7 +50555,7 @@
           "identificador": 468054,
           "codigo_barras": "3870007052701",
           "link": "https://fdc.nal.usda.gov/food-details/468054/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -50681,7 +50684,7 @@
           "identificador": 2064404,
           "codigo_barras": "018053193822",
           "link": "https://fdc.nal.usda.gov/food-details/2064404/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -50845,7 +50848,7 @@
           "identificador": 2092846,
           "codigo_barras": "078742179285",
           "link": "https://fdc.nal.usda.gov/food-details/2092846/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -50984,7 +50987,7 @@
           "identificador": 1944388,
           "codigo_barras": "812161010749",
           "link": "https://fdc.nal.usda.gov/food-details/1944388/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -51118,7 +51121,7 @@
           "identificador": 2121745,
           "codigo_barras": "041303009475",
           "link": "https://fdc.nal.usda.gov/food-details/2121745/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -51267,7 +51270,7 @@
           "identificador": 510941,
           "codigo_barras": "5000157067678",
           "link": "https://fdc.nal.usda.gov/food-details/510941/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -51426,7 +51429,7 @@
           "identificador": 1891894,
           "codigo_barras": "010596301436",
           "link": "https://fdc.nal.usda.gov/food-details/1891894/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -51540,7 +51543,7 @@
           "identificador": 2500426,
           "codigo_barras": "041617480502",
           "link": "https://fdc.nal.usda.gov/food-details/2500426/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -51759,7 +51762,7 @@
           "identificador": 2103227,
           "codigo_barras": "027568049265",
           "link": "https://fdc.nal.usda.gov/food-details/2103227/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -51948,7 +51951,7 @@
           "identificador": 2008883,
           "codigo_barras": "033456050084",
           "link": "https://fdc.nal.usda.gov/food-details/2008883/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -52137,7 +52140,7 @@
           "identificador": 2475522,
           "codigo_barras": "633456050185",
           "link": "https://fdc.nal.usda.gov/food-details/2475522/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -52301,7 +52304,7 @@
           "identificador": 2068774,
           "codigo_barras": "859949003067",
           "link": "https://fdc.nal.usda.gov/food-details/2068774/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -52490,7 +52493,7 @@
           "identificador": 2008550,
           "codigo_barras": "023545402771",
           "link": "https://fdc.nal.usda.gov/food-details/2008550/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -52619,7 +52622,7 @@
           "identificador": 1896010,
           "codigo_barras": "882990140788",
           "link": "https://fdc.nal.usda.gov/food-details/1896010/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -52788,7 +52791,7 @@
           "identificador": 2076791,
           "codigo_barras": "859949003050",
           "link": "https://fdc.nal.usda.gov/food-details/2076791/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -52911,7 +52914,7 @@
           "identificador": 2076792,
           "codigo_barras": "859949003074",
           "link": "https://fdc.nal.usda.gov/food-details/2076792/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -53050,7 +53053,7 @@
           "identificador": 2076789,
           "codigo_barras": "859949003043",
           "link": "https://fdc.nal.usda.gov/food-details/2076789/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -53119,7 +53122,7 @@
           "identificador": 516227,
           "codigo_barras": "783963001450",
           "link": "https://fdc.nal.usda.gov/food-details/516227/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -53298,7 +53301,7 @@
           "identificador": 2416875,
           "codigo_barras": "184522000363",
           "link": "https://fdc.nal.usda.gov/food-details/2416875/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -53442,7 +53445,7 @@
           "identificador": 2494813,
           "codigo_barras": "013343082718",
           "link": "https://fdc.nal.usda.gov/food-details/2494813/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -53521,7 +53524,7 @@
           "identificador": 2543697,
           "codigo_barras": "7707353200448",
           "link": "https://fdc.nal.usda.gov/food-details/2543697/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -53665,7 +53668,7 @@
           "identificador": 1917922,
           "codigo_barras": "854654001063",
           "link": "https://fdc.nal.usda.gov/food-details/1917922/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -53809,7 +53812,7 @@
           "identificador": 1917838,
           "codigo_barras": "860839000332",
           "link": "https://fdc.nal.usda.gov/food-details/1917838/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -53928,7 +53931,7 @@
           "identificador": 1913027,
           "codigo_barras": "854217005002",
           "link": "https://fdc.nal.usda.gov/food-details/1913027/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -54112,7 +54115,7 @@
           "identificador": 2541329,
           "codigo_barras": "072730273573",
           "link": "https://fdc.nal.usda.gov/food-details/2541329/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -54286,7 +54289,7 @@
           "identificador": 2486615,
           "codigo_barras": "070494116280",
           "link": "https://fdc.nal.usda.gov/food-details/2486615/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -54535,7 +54538,7 @@
           "identificador": 2486219,
           "codigo_barras": "071043009787",
           "link": "https://fdc.nal.usda.gov/food-details/2486219/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -54779,7 +54782,7 @@
           "identificador": 381715,
           "codigo_barras": "056336022407",
           "link": "https://fdc.nal.usda.gov/food-details/381715/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -54838,7 +54841,7 @@
           "identificador": 1863369,
           "codigo_barras": "855516001153",
           "link": "https://fdc.nal.usda.gov/food-details/1863369/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -55007,7 +55010,7 @@
           "identificador": 1958832,
           "codigo_barras": "186852001164",
           "link": "https://fdc.nal.usda.gov/food-details/1958832/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -55171,7 +55174,7 @@
           "identificador": 2563976,
           "codigo_barras": "0036632027757",
           "link": "https://fdc.nal.usda.gov/food-details/2563976/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -55254,7 +55257,7 @@
           "identificador": 2214646,
           "codigo_barras": "850007391058",
           "link": "https://fdc.nal.usda.gov/food-details/2214646/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -55337,7 +55340,7 @@
           "identificador": 2663709,
           "codigo_barras": "850007391126",
           "link": "https://fdc.nal.usda.gov/food-details/2663709/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -55416,7 +55419,7 @@
           "identificador": 2289846,
           "codigo_barras": "072036709936",
           "link": "https://fdc.nal.usda.gov/food-details/2289846/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -55585,7 +55588,7 @@
           "identificador": 1909605,
           "codigo_barras": "073347355034",
           "link": "https://fdc.nal.usda.gov/food-details/1909605/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -55813,7 +55816,7 @@
           "identificador": 2071872,
           "codigo_barras": "785397010077",
           "link": "https://fdc.nal.usda.gov/food-details/2071872/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -56236,7 +56239,7 @@
           "identificador": 2189824,
           "codigo_barras": "681131277914",
           "link": "https://fdc.nal.usda.gov/food-details/2189824/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -56394,7 +56397,7 @@
           "identificador": 463067,
           "codigo_barras": "802630159819",
           "link": "https://fdc.nal.usda.gov/food-details/463067/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -56466,7 +56469,7 @@
           "identificador": 2554062,
           "codigo_barras": "786012004549",
           "link": "https://fdc.nal.usda.gov/food-details/2554062/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -56708,7 +56711,7 @@
           "identificador": 2185701,
           "codigo_barras": "036632027238",
           "link": "https://fdc.nal.usda.gov/food-details/2185701/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -56932,7 +56935,7 @@
           "identificador": 2185737,
           "codigo_barras": "036632036964",
           "link": "https://fdc.nal.usda.gov/food-details/2185737/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -57091,7 +57094,7 @@
           "identificador": 2622900,
           "codigo_barras": "070516900064",
           "link": "https://fdc.nal.usda.gov/food-details/2622900/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -57160,7 +57163,7 @@
           "identificador": 2554142,
           "codigo_barras": "810035182974",
           "link": "https://fdc.nal.usda.gov/food-details/2554142/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -57244,7 +57247,7 @@
           "identificador": 2638024,
           "codigo_barras": "713733097765",
           "link": "https://fdc.nal.usda.gov/food-details/2638024/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -57328,7 +57331,7 @@
           "identificador": 2638025,
           "codigo_barras": "713733097840",
           "link": "https://fdc.nal.usda.gov/food-details/2638025/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -57412,7 +57415,7 @@
           "identificador": 2638022,
           "codigo_barras": "713733097574",
           "link": "https://fdc.nal.usda.gov/food-details/2638022/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -57496,7 +57499,7 @@
           "identificador": 2638023,
           "codigo_barras": "713733097598",
           "link": "https://fdc.nal.usda.gov/food-details/2638023/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -57644,7 +57647,7 @@
           "identificador": 2090546,
           "codigo_barras": "885963002021",
           "link": "https://fdc.nal.usda.gov/food-details/2090546/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -57726,7 +57729,7 @@
           "identificador": 2213144,
           "codigo_barras": "051511030291",
           "link": "https://fdc.nal.usda.gov/food-details/2213144/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -57808,7 +57811,7 @@
           "identificador": 2213143,
           "codigo_barras": "051511555787",
           "link": "https://fdc.nal.usda.gov/food-details/2213143/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -58038,7 +58041,7 @@
           "identificador": 2090268,
           "codigo_barras": "687652153003",
           "link": "https://fdc.nal.usda.gov/food-details/2090268/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -58100,7 +58103,7 @@
           "identificador": 2129797,
           "codigo_barras": "017077804066",
           "link": "https://fdc.nal.usda.gov/food-details/2129797/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -58372,7 +58375,7 @@
           "identificador": 1911292,
           "codigo_barras": "795709090079",
           "link": "https://fdc.nal.usda.gov/food-details/1911292/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -58476,7 +58479,7 @@
           "identificador": 2616006,
           "codigo_barras": "0053600106405",
           "link": "https://fdc.nal.usda.gov/food-details/2616006/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -58610,7 +58613,7 @@
           "identificador": 2065062,
           "codigo_barras": "077890405185",
           "link": "https://fdc.nal.usda.gov/food-details/2065062/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -58750,7 +58753,7 @@
           "identificador": 2026538,
           "codigo_barras": "835481004168",
           "link": "https://fdc.nal.usda.gov/food-details/2026538/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -58822,7 +58825,7 @@
           "identificador": 2050136,
           "codigo_barras": "835481004090",
           "link": "https://fdc.nal.usda.gov/food-details/2050136/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -59066,7 +59069,7 @@
           "identificador": 2100807,
           "codigo_barras": "078742031880",
           "link": "https://fdc.nal.usda.gov/food-details/2100807/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -59185,7 +59188,7 @@
           "identificador": 2060018,
           "codigo_barras": "070852993331",
           "link": "https://fdc.nal.usda.gov/food-details/2060018/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -59349,7 +59352,7 @@
           "identificador": 2111933,
           "codigo_barras": "83715200950",
           "link": "https://fdc.nal.usda.gov/food-details/2111933/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -59603,7 +59606,7 @@
           "identificador": 2099906,
           "codigo_barras": "078742031903",
           "link": "https://fdc.nal.usda.gov/food-details/2099906/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -59722,7 +59725,7 @@
           "identificador": 2073764,
           "codigo_barras": "072036709318",
           "link": "https://fdc.nal.usda.gov/food-details/2073764/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -60036,7 +60039,7 @@
           "identificador": 449781,
           "codigo_barras": "072036020659",
           "link": "https://fdc.nal.usda.gov/food-details/449781/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -60260,7 +60263,7 @@
           "identificador": 449857,
           "codigo_barras": "072036981103",
           "link": "https://fdc.nal.usda.gov/food-details/449857/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -60429,7 +60432,7 @@
           "identificador": 2078494,
           "codigo_barras": "049022654242",
           "link": "https://fdc.nal.usda.gov/food-details/2078494/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -60648,7 +60651,7 @@
           "identificador": 2095330,
           "codigo_barras": "855734005896",
           "link": "https://fdc.nal.usda.gov/food-details/2095330/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -60787,7 +60790,7 @@
           "identificador": 358719,
           "codigo_barras": "20004200",
           "link": "https://fdc.nal.usda.gov/food-details/358719/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -60966,7 +60969,7 @@
           "identificador": 563602,
           "codigo_barras": "5206006003266",
           "link": "https://fdc.nal.usda.gov/food-details/563602/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -61213,7 +61216,7 @@
           "identificador": 1905426,
           "codigo_barras": "041483037701",
           "link": "https://fdc.nal.usda.gov/food-details/1905426/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -61472,7 +61475,7 @@
           "identificador": 2010429,
           "codigo_barras": "020735125359",
           "link": "https://fdc.nal.usda.gov/food-details/2010429/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -61691,7 +61694,7 @@
           "identificador": 2476723,
           "codigo_barras": "072060087420",
           "link": "https://fdc.nal.usda.gov/food-details/2476723/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -61898,7 +61901,7 @@
           "identificador": 1905421,
           "codigo_barras": "041483017390",
           "link": "https://fdc.nal.usda.gov/food-details/1905421/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -62057,7 +62060,7 @@
           "identificador": 1949829,
           "codigo_barras": "072730716315",
           "link": "https://fdc.nal.usda.gov/food-details/1949829/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -62275,7 +62278,7 @@
           "identificador": 2488945,
           "codigo_barras": "854562007287",
           "link": "https://fdc.nal.usda.gov/food-details/2488945/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -62508,7 +62511,7 @@
           "identificador": 1943477,
           "codigo_barras": "688267004995",
           "link": "https://fdc.nal.usda.gov/food-details/1943477/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -62741,7 +62744,7 @@
           "identificador": 1927640,
           "codigo_barras": "688267004971",
           "link": "https://fdc.nal.usda.gov/food-details/1927640/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -62924,7 +62927,7 @@
           "identificador": 1900966,
           "codigo_barras": "078742051109",
           "link": "https://fdc.nal.usda.gov/food-details/1900966/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -63078,7 +63081,7 @@
           "identificador": 2130471,
           "codigo_barras": "072036729941",
           "link": "https://fdc.nal.usda.gov/food-details/2130471/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -63167,7 +63170,7 @@
           "identificador": 2086009,
           "codigo_barras": "070424001440",
           "link": "https://fdc.nal.usda.gov/food-details/2086009/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -63316,7 +63319,7 @@
           "identificador": 2477737,
           "codigo_barras": "070852994031",
           "link": "https://fdc.nal.usda.gov/food-details/2477737/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -63450,7 +63453,7 @@
           "identificador": 2476605,
           "codigo_barras": "049387400454",
           "link": "https://fdc.nal.usda.gov/food-details/2476605/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -63584,7 +63587,7 @@
           "identificador": 1938284,
           "codigo_barras": "070543113116",
           "link": "https://fdc.nal.usda.gov/food-details/1938284/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -63708,7 +63711,7 @@
           "identificador": 2062321,
           "codigo_barras": "013086004404",
           "link": "https://fdc.nal.usda.gov/food-details/2062321/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -63842,7 +63845,7 @@
           "identificador": 2476606,
           "codigo_barras": "049387200276",
           "link": "https://fdc.nal.usda.gov/food-details/2476606/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -63956,7 +63959,7 @@
           "identificador": 2083472,
           "codigo_barras": "072730263079",
           "link": "https://fdc.nal.usda.gov/food-details/2083472/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -64115,7 +64118,7 @@
           "identificador": 2114172,
           "codigo_barras": "074336863967",
           "link": "https://fdc.nal.usda.gov/food-details/2114172/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -64199,7 +64202,7 @@
           "identificador": 2062442,
           "codigo_barras": "894374001721",
           "link": "https://fdc.nal.usda.gov/food-details/2062442/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -64383,7 +64386,7 @@
           "identificador": 587398,
           "codigo_barras": "855643006595",
           "link": "https://fdc.nal.usda.gov/food-details/587398/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -64802,7 +64805,7 @@
           "identificador": 2147495,
           "codigo_barras": "00038000111815",
           "link": "https://fdc.nal.usda.gov/food-details/2147495/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -65061,7 +65064,7 @@
           "identificador": 2127179,
           "codigo_barras": "643843715009",
           "link": "https://fdc.nal.usda.gov/food-details/2127179/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -65255,7 +65258,7 @@
           "identificador": 585891,
           "codigo_barras": "855643006618",
           "link": "https://fdc.nal.usda.gov/food-details/585891/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -65454,7 +65457,7 @@
           "identificador": 2339032,
           "codigo_barras": "857128001880",
           "link": "https://fdc.nal.usda.gov/food-details/2339032/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -65698,7 +65701,7 @@
           "identificador": 2475703,
           "codigo_barras": "710779770119",
           "link": "https://fdc.nal.usda.gov/food-details/2475703/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -66157,7 +66160,7 @@
           "identificador": 2476905,
           "codigo_barras": "681131015790",
           "link": "https://fdc.nal.usda.gov/food-details/2476905/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -66386,7 +66389,7 @@
           "identificador": 2475701,
           "codigo_barras": "710779770096",
           "link": "https://fdc.nal.usda.gov/food-details/2475701/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -66575,7 +66578,7 @@
           "identificador": 2490327,
           "codigo_barras": "014054135045",
           "link": "https://fdc.nal.usda.gov/food-details/2490327/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -66954,8 +66957,2264 @@
           "identificador": 2487924,
           "codigo_barras": "071464020194",
           "link": "https://fdc.nal.usda.gov/food-details/2487924/nutrients",
-          "data_consulta": "2026-12-11",
+          "data_consulta": "2026-12-12",
           "licenca": "Domínio público (USDA)"
+        }
+      ]
+    },
+    {
+      "id": "FORM-ART-HOSSEINIPOUR2024-OTM",
+      "nome": "Sobremesa láctea de baixa caloria – formulação otimizada (inulina e polidextrose substituindo parte do amido)",
+      "marca": null,
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": null,
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "como descrito pelos autores do artigo",
+      "tipo_fonte": "artigo científico",
+      "base": null,
+      "mercado": null,
+      "nivel_detalhe": "quantitativo",
+      "ingredientes": [
+        {
+          "ordem": 1,
+          "texto": "Leite desnatado",
+          "padronizado_fonte": null,
+          "quantidade": 69.5,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 2,
+          "texto": "Creme de leite (40% de gordura)",
+          "padronizado_fonte": null,
+          "quantidade": 10,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea; gordura",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 3,
+          "texto": "Leite em pó desnatado",
+          "padronizado_fonte": null,
+          "quantidade": 2,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "sólidos lácteos",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 4,
+          "texto": "Carragena kappa",
+          "padronizado_fonte": null,
+          "quantidade": 0.5,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "estruturante/estabilizante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 5,
+          "texto": "Sorbitol",
+          "padronizado_fonte": null,
+          "quantidade": 13,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "dulçor e corpo",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 6,
+          "texto": "Sucralose",
+          "padronizado_fonte": null,
+          "quantidade": 0.05,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "edulcorante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 7,
+          "texto": "Amido",
+          "padronizado_fonte": null,
+          "quantidade": 1,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "espessante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 8,
+          "texto": "Inulina",
+          "padronizado_fonte": null,
+          "quantidade": 2.49,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "fibra/prebiótico; substitui parte do amido",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 9,
+          "texto": "Polidextrose",
+          "padronizado_fonte": null,
+          "quantidade": 1.51,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "fibra; substitui parte do amido",
+          "ingrediente_id": null
+        }
+      ],
+      "aditivos": [],
+      "culturas_no_rotulo": [],
+      "probiotico": {
+        "cepa": "não informado"
+      },
+      "processamento": {
+        "etapas": "1. Mistura dos ingredientes em pó; 2. dissolução no leite desnatado e no creme (Thermomix) a 10 °C por 5 min; 3. agitação por 30 min a 350 rpm e 45 °C; 4. pasteurização; 5. envase a quente em potes de 100 mL; 6. armazenamento refrigerado",
+        "ordem_de_adicao": "Ingredientes em pó misturados antes da dissolução nos líquidos",
+        "temperatura_e_tempo": "Pasteurização a 73 °C por 30 s",
+        "ph": "não informado",
+        "armazenamento": "4 °C"
+      },
+      "resultados": [
+        {
+          "propriedade": "sinérese",
+          "metodo": "não informado no levantamento",
+          "condicao": "formulação otimizada, valor medido",
+          "dias_estocagem": null,
+          "valor": 3.49,
+          "unidade": "%",
+          "interpretacao_autores": "Valor medido não diferiu do previsto (2,66%; p = 0,662)",
+          "limitacoes": null
+        },
+        {
+          "propriedade": "sinérese (faixa entre as 16 formulações do planejamento)",
+          "metodo": "planejamento D-ótimo",
+          "condicao": "16 combinações de amido, inulina e polidextrose",
+          "dias_estocagem": null,
+          "valor": "2,4 a 5,02",
+          "unidade": "%",
+          "interpretacao_autores": "Substituição completa do amido pelas fibras aumentou a sinérese",
+          "limitacoes": null
+        },
+        {
+          "propriedade": "viscosidade aparente",
+          "metodo": "reologia",
+          "condicao": "não informado",
+          "dias_estocagem": null,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "Substituição parcial do amido por fibras reduziu a viscosidade; redução maior com polidextrose que com inulina",
+          "limitacoes": "resultado qualitativo"
+        }
+      ],
+      "nutricao_100g": null,
+      "curadoria": {
+        "limitacoes": "Carragena, sorbitol e sucralose mantidos fixos: efeito isolado não avaliado. O artigo cita leite em pó desnatado e, em outro trecho, leite em pó sem gordura.",
+        "extraido_por": "Maria Luiza"
+      },
+      "fontes": [
+        {
+          "tipo": "artigo",
+          "autores": "Hosseinipour, S. L.; Ghanbarzadeh, B.; Mofid, V.; Soltani, M.; Hosseini, H.",
+          "ano": 2024,
+          "titulo": "Low-calorie functional dairy dessert enriched by prebiotic fibers and high antioxidant herbal extracts: A study of optimization and rheological properties",
+          "doi": "10.1002/fsn3.4189",
+          "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11521735/",
+          "pagina_tabela": "Materiais e métodos; formulação otimizada",
+          "data_consulta": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "FORM-ART-HOSSEINIPOUR2024-GENG",
+      "nome": "Formulação otimizada + 0,4% de extrato de gengibre",
+      "marca": null,
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": null,
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "como descrito pelos autores do artigo",
+      "tipo_fonte": "artigo científico",
+      "base": null,
+      "mercado": null,
+      "nivel_detalhe": "quantitativo",
+      "ingredientes": [
+        {
+          "ordem": 1,
+          "texto": "Leite desnatado",
+          "padronizado_fonte": null,
+          "quantidade": 69.5,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 2,
+          "texto": "Creme de leite (40% de gordura)",
+          "padronizado_fonte": null,
+          "quantidade": 10,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea; gordura",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 3,
+          "texto": "Leite em pó desnatado",
+          "padronizado_fonte": null,
+          "quantidade": 2,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "sólidos lácteos",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 4,
+          "texto": "Carragena kappa",
+          "padronizado_fonte": null,
+          "quantidade": 0.5,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "estruturante/estabilizante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 5,
+          "texto": "Sorbitol",
+          "padronizado_fonte": null,
+          "quantidade": 13,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "dulçor e corpo",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 6,
+          "texto": "Sucralose",
+          "padronizado_fonte": null,
+          "quantidade": 0.05,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "edulcorante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 7,
+          "texto": "Amido",
+          "padronizado_fonte": null,
+          "quantidade": 1,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "espessante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 8,
+          "texto": "Inulina",
+          "padronizado_fonte": null,
+          "quantidade": 2.49,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "fibra/prebiótico; substitui parte do amido",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 9,
+          "texto": "Polidextrose",
+          "padronizado_fonte": null,
+          "quantidade": 1.51,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "fibra; substitui parte do amido",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 10,
+          "texto": "Extrato de gengibre",
+          "padronizado_fonte": null,
+          "quantidade": 0.4,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "sabor; antioxidante",
+          "ingrediente_id": null
+        }
+      ],
+      "aditivos": [],
+      "culturas_no_rotulo": [],
+      "probiotico": {
+        "cepa": "não informado"
+      },
+      "processamento": {
+        "etapas": "1. Mistura dos ingredientes em pó; 2. dissolução no leite desnatado e no creme (Thermomix) a 10 °C por 5 min; 3. agitação por 30 min a 350 rpm e 45 °C; 4. pasteurização; 5. envase a quente em potes de 100 mL; 6. armazenamento refrigerado",
+        "ordem_de_adicao": "Extrato adicionado à base otimizada",
+        "temperatura_e_tempo": "Pasteurização a 73 °C por 30 s",
+        "ph": "não informado",
+        "armazenamento": "4 °C"
+      },
+      "resultados": [
+        {
+          "propriedade": "atividade antioxidante (IC50)",
+          "metodo": "in vitro",
+          "condicao": "0,4% de extrato",
+          "dias_estocagem": null,
+          "valor": 31.94,
+          "unidade": "mg/mL",
+          "interpretacao_autores": "Maior atividade antioxidante que a canela (IC50 menor). Controle sem extrato: 88,30 mg/mL",
+          "limitacoes": "in vitro; não comprova benefício à saúde"
+        }
+      ],
+      "nutricao_100g": null,
+      "curadoria": {
+        "limitacoes": "Ingredientes da base iguais aos de HOSSEINIPOUR2024-OTM. Atividade antioxidante in vitro não comprova benefício à saúde.",
+        "extraido_por": "Maria Luiza"
+      },
+      "fontes": [
+        {
+          "tipo": "artigo",
+          "autores": "Hosseinipour, S. L.; Ghanbarzadeh, B.; Mofid, V.; Soltani, M.; Hosseini, H.",
+          "ano": 2024,
+          "titulo": "Low-calorie functional dairy dessert enriched by prebiotic fibers and high antioxidant herbal extracts: A study of optimization and rheological properties",
+          "doi": "10.1002/fsn3.4189",
+          "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11521735/",
+          "pagina_tabela": "Tabelas 6–7 (proporções exatas)",
+          "data_consulta": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "FORM-ART-HOSSEINIPOUR2024-CAN",
+      "nome": "Formulação otimizada + 0,4% de extrato de canela",
+      "marca": null,
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": null,
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "como descrito pelos autores do artigo",
+      "tipo_fonte": "artigo científico",
+      "base": null,
+      "mercado": null,
+      "nivel_detalhe": "quantitativo",
+      "ingredientes": [
+        {
+          "ordem": 1,
+          "texto": "Leite desnatado",
+          "padronizado_fonte": null,
+          "quantidade": 69.5,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 2,
+          "texto": "Creme de leite (40% de gordura)",
+          "padronizado_fonte": null,
+          "quantidade": 10,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea; gordura",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 3,
+          "texto": "Leite em pó desnatado",
+          "padronizado_fonte": null,
+          "quantidade": 2,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "sólidos lácteos",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 4,
+          "texto": "Carragena kappa",
+          "padronizado_fonte": null,
+          "quantidade": 0.5,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "estruturante/estabilizante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 5,
+          "texto": "Sorbitol",
+          "padronizado_fonte": null,
+          "quantidade": 13,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "dulçor e corpo",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 6,
+          "texto": "Sucralose",
+          "padronizado_fonte": null,
+          "quantidade": 0.05,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "edulcorante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 7,
+          "texto": "Amido",
+          "padronizado_fonte": null,
+          "quantidade": 1,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "espessante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 8,
+          "texto": "Inulina",
+          "padronizado_fonte": null,
+          "quantidade": 2.49,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "fibra/prebiótico; substitui parte do amido",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 9,
+          "texto": "Polidextrose",
+          "padronizado_fonte": null,
+          "quantidade": 1.51,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "fibra; substitui parte do amido",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 10,
+          "texto": "Extrato de canela",
+          "padronizado_fonte": null,
+          "quantidade": 0.4,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "aroma, sabor e cor; antioxidante",
+          "ingrediente_id": null
+        }
+      ],
+      "aditivos": [],
+      "culturas_no_rotulo": [],
+      "probiotico": {
+        "cepa": "não informado"
+      },
+      "processamento": {
+        "etapas": "1. Mistura dos ingredientes em pó; 2. dissolução no leite desnatado e no creme (Thermomix) a 10 °C por 5 min; 3. agitação por 30 min a 350 rpm e 45 °C; 4. pasteurização; 5. envase a quente em potes de 100 mL; 6. armazenamento refrigerado",
+        "ordem_de_adicao": "Extrato adicionado à base otimizada",
+        "temperatura_e_tempo": "Pasteurização a 73 °C por 30 s",
+        "ph": "não informado",
+        "armazenamento": "4 °C"
+      },
+      "resultados": [
+        {
+          "propriedade": "atividade antioxidante (IC50)",
+          "metodo": "in vitro",
+          "condicao": "0,4% de extrato",
+          "dias_estocagem": null,
+          "valor": 77.04,
+          "unidade": "mg/mL",
+          "interpretacao_autores": "Controle sem extrato: 88,30 mg/mL",
+          "limitacoes": "in vitro; não comprova benefício à saúde"
+        },
+        {
+          "propriedade": "cor",
+          "metodo": "colorimetria",
+          "condicao": "não informado",
+          "dias_estocagem": null,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "Extratos reduziram a luminosidade; canela teve maior parâmetro a* que o controle e o gengibre",
+          "limitacoes": "resultado qualitativo"
+        }
+      ],
+      "nutricao_100g": null,
+      "curadoria": {
+        "limitacoes": "Ingredientes da base iguais aos de HOSSEINIPOUR2024-OTM. Atividade antioxidante in vitro não comprova benefício à saúde.",
+        "extraido_por": "Maria Luiza"
+      },
+      "fontes": [
+        {
+          "tipo": "artigo",
+          "autores": "Hosseinipour, S. L.; Ghanbarzadeh, B.; Mofid, V.; Soltani, M.; Hosseini, H.",
+          "ano": 2024,
+          "titulo": "Low-calorie functional dairy dessert enriched by prebiotic fibers and high antioxidant herbal extracts: A study of optimization and rheological properties",
+          "doi": "10.1002/fsn3.4189",
+          "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11521735/",
+          "pagina_tabela": "Tabelas 6–7 (proporções exatas)",
+          "data_consulta": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "FORM-ART-HEMMATI2022-FORT",
+      "nome": "Sobremesa láctea probiótica fortificada (ingredientes usados nas formulações do estudo)",
+      "marca": null,
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "sobremesa láctea probiótica",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "como descrito pelos autores do artigo",
+      "tipo_fonte": "artigo científico",
+      "base": null,
+      "mercado": null,
+      "nivel_detalhe": "parcial",
+      "ingredientes": [
+        {
+          "ordem": 1,
+          "texto": "Leite integral",
+          "padronizado_fonte": null,
+          "quantidade": null,
+          "unidade": null,
+          "origem_quantidade": null,
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 2,
+          "texto": "Extrato de tâmara",
+          "padronizado_fonte": null,
+          "quantidade": 8,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "sólidos e compostos fenólicos",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 3,
+          "texto": "Proteína do soro (whey protein)",
+          "padronizado_fonte": null,
+          "quantidade": 1.56,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "enriquecimento proteico",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 4,
+          "texto": "Inulina",
+          "padronizado_fonte": null,
+          "quantidade": 4,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "fibra/prebiótico",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 5,
+          "texto": "Goma xantana",
+          "padronizado_fonte": null,
+          "quantidade": 0.2,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "estabilizante/espessante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 6,
+          "texto": "Amido de milho",
+          "padronizado_fonte": null,
+          "quantidade": 3,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "espessante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 7,
+          "texto": "Ácido fólico",
+          "padronizado_fonte": null,
+          "quantidade": 0.00066,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "fortificação",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 8,
+          "texto": "Vitamina D",
+          "padronizado_fonte": null,
+          "quantidade": 0.002,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "fortificação",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 9,
+          "texto": "Gluconato de cálcio",
+          "padronizado_fonte": null,
+          "quantidade": 0.66,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "fortificação mineral",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 10,
+          "texto": "Cultura de Lactobacillus casei",
+          "padronizado_fonte": null,
+          "quantidade": 1,
+          "unidade": "% (v/m) da cultura preparada",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "probiótico",
+          "ingrediente_id": null
+        }
+      ],
+      "aditivos": [],
+      "culturas_no_rotulo": [],
+      "probiotico": {
+        "cepa": "Lactobacillus casei (cultura DVS)"
+      },
+      "processamento": {
+        "etapas": "1. Preparo da cultura DVS de L. casei em leite integral esterilizado, armazenada a -18 °C, descongelada a 5 °C e incubada a 37 °C por 2 h; 2. adição dos ingredientes ao leite integral e mistura por 10 min; 3. aquecimento; 4. resfriamento a 37 °C; 5. inoculação de 1% da cultura em condições estéreis e mistura por 1–2 min; 6. envase em potes de 100 g; 7. armazenamento refrigerado",
+        "ordem_de_adicao": "Ingredientes adicionados ao leite integral; cultura inoculada após resfriamento a 37 °C",
+        "temperatura_e_tempo": "Aquecimento a 75 °C por 5 min",
+        "ph": "não informado",
+        "armazenamento": "5 °C por 28 dias"
+      },
+      "resultados": [
+        {
+          "propriedade": "viabilidade de L. casei",
+          "metodo": "contagem em placa",
+          "condicao": "5 °C",
+          "dias_estocagem": 28,
+          "valor": "> 8",
+          "unidade": "log UFC/g",
+          "interpretacao_autores": "Contagem manteve-se acima de 8 log UFC/g durante todo o armazenamento",
+          "limitacoes": null
+        },
+        {
+          "propriedade": "sinérese",
+          "metodo": "não informado",
+          "condicao": "5 °C",
+          "dias_estocagem": 28,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "Não foi observada sinérese nas formulações",
+          "limitacoes": null
+        },
+        {
+          "propriedade": "pH e acidez",
+          "metodo": "não informado",
+          "condicao": "5 °C",
+          "dias_estocagem": 28,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "pH diminuiu e acidez aumentou durante o armazenamento",
+          "limitacoes": null
+        },
+        {
+          "propriedade": "aceitação sensorial",
+          "metodo": "não informado",
+          "condicao": "não informado",
+          "dias_estocagem": null,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "Fortificação não prejudicou a aceitação",
+          "limitacoes": null
+        },
+        {
+          "propriedade": "proteína e fósforo",
+          "metodo": "não informado",
+          "condicao": "não informado",
+          "dias_estocagem": null,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "Whey protein aumentou o teor de proteína e de fósforo",
+          "limitacoes": null
+        },
+        {
+          "propriedade": "atividade antioxidante e fenólicos totais",
+          "metodo": "in vitro",
+          "condicao": "não informado",
+          "dias_estocagem": null,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "Formulações fortificadas tiveram maior atividade antioxidante e mais fenólicos",
+          "limitacoes": "in vitro; não comprova benefício à saúde"
+        }
+      ],
+      "nutricao_100g": null,
+      "curadoria": {
+        "limitacoes": "O estudo tem sete formulações; nem todos os ingredientes estão em todas (ácido fólico em três, vitamina D em duas, gluconato de cálcio só na última). Separar por formulação após conferir as tabelas do artigo.",
+        "extraido_por": "Maria Luiza"
+      },
+      "fontes": [
+        {
+          "tipo": "artigo",
+          "autores": "Hemmati, F. et al.",
+          "ano": 2022,
+          "titulo": "Development of fortified probiotic dairy desserts with added date extract, whey protein, inulin, folic acid, vitamin D and calcium",
+          "doi": "10.1007/s13197-022-05356-w",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9525538/",
+          "pagina_tabela": "Tabelas do artigo",
+          "data_consulta": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "FORM-ART-MORAIS2014-OTM",
+      "nome": "Sobremesa láctea de chocolate com prebióticos – formulação otimizada",
+      "marca": null,
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "sobremesa láctea de chocolate",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "como descrito pelos autores do artigo",
+      "tipo_fonte": "artigo científico",
+      "base": null,
+      "mercado": null,
+      "nivel_detalhe": "parcial",
+      "ingredientes": [
+        {
+          "ordem": 1,
+          "texto": "Inulina + FOS (prebióticos totais)",
+          "padronizado_fonte": null,
+          "quantidade": 7.5,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "fibra/prebiótico",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 2,
+          "texto": "Goma guar + goma xantana (2:1)",
+          "padronizado_fonte": null,
+          "quantidade": 0.2,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "espessantes",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 3,
+          "texto": "Sacarose",
+          "padronizado_fonte": null,
+          "quantidade": 8.13,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "dulçor",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 4,
+          "texto": "Leite",
+          "padronizado_fonte": null,
+          "quantidade": null,
+          "unidade": null,
+          "origem_quantidade": null,
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 5,
+          "texto": "Cacau ou chocolate",
+          "padronizado_fonte": null,
+          "quantidade": null,
+          "unidade": null,
+          "origem_quantidade": null,
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "sabor",
+          "ingrediente_id": null
+        }
+      ],
+      "aditivos": [],
+      "culturas_no_rotulo": [],
+      "probiotico": {
+        "cepa": "não informado"
+      },
+      "processamento": {
+        "etapas": "não informado",
+        "ordem_de_adicao": "não informado",
+        "temperatura_e_tempo": "não informado",
+        "ph": "não informado",
+        "armazenamento": "não informado"
+      },
+      "resultados": [
+        {
+          "propriedade": "aceitação",
+          "metodo": "escala hedônica de 9 cm",
+          "condicao": "100 consumidores",
+          "dias_estocagem": null,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "Formulação otimizada com 7,5% de prebióticos e 0,20% de gomas",
+          "limitacoes": null
+        },
+        {
+          "propriedade": "cremosidade",
+          "metodo": "escala do ideal (JAR) de 9 pontos",
+          "condicao": "100 consumidores",
+          "dias_estocagem": null,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "Usada na otimização junto com a aceitação",
+          "limitacoes": null
+        },
+        {
+          "propriedade": "poder adoçante relativo dos edulcorantes",
+          "metodo": "análise sensorial",
+          "condicao": "não informado",
+          "dias_estocagem": null,
+          "valor": "neotame > sucralose > aspartame > estévia",
+          "unidade": "ordem",
+          "interpretacao_autores": "Neotame teve o maior poder adoçante relativo",
+          "limitacoes": "concentrações equivalentes não informadas no resumo"
+        }
+      ],
+      "nutricao_100g": null,
+      "curadoria": {
+        "limitacoes": "Dados extraídos do resumo: quantidades de leite, cacau e demais ingredientes, proporção inulina:FOS e concentração dos edulcorantes não informadas no resumo.",
+        "extraido_por": "Maria Luiza"
+      },
+      "fontes": [
+        {
+          "tipo": "artigo",
+          "autores": "Morais, E. C. et al.",
+          "ano": 2014,
+          "titulo": "Development of chocolate dairy dessert with addition of prebiotics and replacement of sucrose with different high-intensity sweeteners",
+          "doi": "10.3168/jds.2013-7603",
+          "link": "https://www.journalofdairyscience.org/article/S0022-0302(14)00167-2/fulltext",
+          "pagina_tabela": "Resumo",
+          "data_consulta": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "FORM-ART-GONZALEZTOMAS2009-LD-ILONGA",
+      "nome": "Leite desnatado + inulina de cadeia longa 7,5%",
+      "marca": null,
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "sobremesa láctea à base de amido",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "como descrito pelos autores do artigo",
+      "tipo_fonte": "artigo científico",
+      "base": null,
+      "mercado": null,
+      "nivel_detalhe": "parcial",
+      "ingredientes": [
+        {
+          "ordem": 1,
+          "texto": "Leite desnatado",
+          "padronizado_fonte": null,
+          "quantidade": null,
+          "unidade": null,
+          "origem_quantidade": null,
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 2,
+          "texto": "Amido",
+          "padronizado_fonte": null,
+          "quantidade": null,
+          "unidade": null,
+          "origem_quantidade": null,
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "espessante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 3,
+          "texto": "Inulina de cadeia longa",
+          "padronizado_fonte": null,
+          "quantidade": 7.5,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "fibra/prebiótico; textura",
+          "ingrediente_id": null
+        }
+      ],
+      "aditivos": [],
+      "culturas_no_rotulo": [],
+      "probiotico": {
+        "cepa": "não informado"
+      },
+      "processamento": {
+        "etapas": "não informado",
+        "ordem_de_adicao": "não informado",
+        "temperatura_e_tempo": "não informado",
+        "ph": "não informado",
+        "armazenamento": "não informado"
+      },
+      "resultados": [
+        {
+          "propriedade": "comportamento de fluxo, cremosidade e consistência",
+          "metodo": "reologia e análise sensorial",
+          "condicao": "não informado",
+          "dias_estocagem": null,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "Semelhantes aos da amostra com leite integral sem inulina",
+          "limitacoes": null
+        },
+        {
+          "propriedade": "rugosidade percebida",
+          "metodo": "análise sensorial",
+          "condicao": "não informado",
+          "dias_estocagem": null,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "Inulina de cadeia longa aumentou a percepção de rugosidade",
+          "limitacoes": null
+        }
+      ],
+      "nutricao_100g": null,
+      "curadoria": {
+        "limitacoes": "Dados extraídos do resumo.",
+        "extraido_por": "Maria Luiza"
+      },
+      "fontes": [
+        {
+          "tipo": "artigo",
+          "autores": "González-Tomás, L.; Bayarri, S.; Costell, E.",
+          "ano": 2009,
+          "titulo": "Inulin-enriched dairy desserts: physicochemical and sensory aspects",
+          "doi": "10.3168/jds.2009-2241",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/19700679/",
+          "pagina_tabela": "Resumo",
+          "data_consulta": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "FORM-ART-GONZALEZTOMAS2009-LI-CONTROLE",
+      "nome": "Leite integral sem inulina (controle)",
+      "marca": null,
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "sobremesa láctea à base de amido",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "como descrito pelos autores do artigo",
+      "tipo_fonte": "artigo científico",
+      "base": null,
+      "mercado": null,
+      "nivel_detalhe": "qualitativo",
+      "ingredientes": [
+        {
+          "ordem": 1,
+          "texto": "Leite integral",
+          "padronizado_fonte": null,
+          "quantidade": null,
+          "unidade": null,
+          "origem_quantidade": null,
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 2,
+          "texto": "Amido",
+          "padronizado_fonte": null,
+          "quantidade": null,
+          "unidade": null,
+          "origem_quantidade": null,
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "espessante",
+          "ingrediente_id": null
+        }
+      ],
+      "aditivos": [],
+      "culturas_no_rotulo": [],
+      "probiotico": {
+        "cepa": "não informado"
+      },
+      "processamento": {
+        "etapas": "não informado",
+        "ordem_de_adicao": "não informado",
+        "temperatura_e_tempo": "não informado",
+        "ph": "não informado",
+        "armazenamento": "não informado"
+      },
+      "resultados": [],
+      "nutricao_100g": null,
+      "curadoria": {
+        "limitacoes": "Dados extraídos do resumo.",
+        "extraido_por": "Maria Luiza"
+      },
+      "fontes": [
+        {
+          "tipo": "artigo",
+          "autores": "González-Tomás, L.; Bayarri, S.; Costell, E.",
+          "ano": 2009,
+          "titulo": "Inulin-enriched dairy desserts: physicochemical and sensory aspects",
+          "doi": "10.3168/jds.2009-2241",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/19700679/",
+          "pagina_tabela": "Resumo",
+          "data_consulta": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "FORM-ART-GONZALEZTOMAS2009-INATIVA",
+      "nome": "Inulina nativa 7,5% (leite integral ou desnatado)",
+      "marca": null,
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "sobremesa láctea à base de amido",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "como descrito pelos autores do artigo",
+      "tipo_fonte": "artigo científico",
+      "base": null,
+      "mercado": null,
+      "nivel_detalhe": "parcial",
+      "ingredientes": [
+        {
+          "ordem": 1,
+          "texto": "Leite (integral ou desnatado)",
+          "padronizado_fonte": null,
+          "quantidade": null,
+          "unidade": null,
+          "origem_quantidade": null,
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 2,
+          "texto": "Amido",
+          "padronizado_fonte": null,
+          "quantidade": null,
+          "unidade": null,
+          "origem_quantidade": null,
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "espessante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 3,
+          "texto": "Inulina nativa",
+          "padronizado_fonte": null,
+          "quantidade": 7.5,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "fibra/prebiótico",
+          "ingrediente_id": null
+        }
+      ],
+      "aditivos": [],
+      "culturas_no_rotulo": [],
+      "probiotico": {
+        "cepa": "não informado"
+      },
+      "processamento": {
+        "etapas": "não informado",
+        "ordem_de_adicao": "não informado",
+        "temperatura_e_tempo": "não informado",
+        "ph": "não informado",
+        "armazenamento": "não informado"
+      },
+      "resultados": [],
+      "nutricao_100g": null,
+      "curadoria": {
+        "limitacoes": "Dados extraídos do resumo; o tipo de leite de cada amostra precisa ser conferido.",
+        "extraido_por": "Maria Luiza"
+      },
+      "fontes": [
+        {
+          "tipo": "artigo",
+          "autores": "González-Tomás, L.; Bayarri, S.; Costell, E.",
+          "ano": 2009,
+          "titulo": "Inulin-enriched dairy desserts: physicochemical and sensory aspects",
+          "doi": "10.3168/jds.2009-2241",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/19700679/",
+          "pagina_tabela": "Resumo",
+          "data_consulta": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "FORM-ART-GONZALEZTOMAS2009-ICURTA",
+      "nome": "Inulina de cadeia curta 7,5% (leite integral ou desnatado)",
+      "marca": null,
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "sobremesa láctea à base de amido",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "como descrito pelos autores do artigo",
+      "tipo_fonte": "artigo científico",
+      "base": null,
+      "mercado": null,
+      "nivel_detalhe": "parcial",
+      "ingredientes": [
+        {
+          "ordem": 1,
+          "texto": "Leite (integral ou desnatado)",
+          "padronizado_fonte": null,
+          "quantidade": null,
+          "unidade": null,
+          "origem_quantidade": null,
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 2,
+          "texto": "Amido",
+          "padronizado_fonte": null,
+          "quantidade": null,
+          "unidade": null,
+          "origem_quantidade": null,
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "espessante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 3,
+          "texto": "Inulina de cadeia curta",
+          "padronizado_fonte": null,
+          "quantidade": 7.5,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "fibra/prebiótico",
+          "ingrediente_id": null
+        }
+      ],
+      "aditivos": [],
+      "culturas_no_rotulo": [],
+      "probiotico": {
+        "cepa": "não informado"
+      },
+      "processamento": {
+        "etapas": "não informado",
+        "ordem_de_adicao": "não informado",
+        "temperatura_e_tempo": "não informado",
+        "ph": "não informado",
+        "armazenamento": "não informado"
+      },
+      "resultados": [],
+      "nutricao_100g": null,
+      "curadoria": {
+        "limitacoes": "Dados extraídos do resumo; o tipo de leite de cada amostra precisa ser conferido.",
+        "extraido_por": "Maria Luiza"
+      },
+      "fontes": [
+        {
+          "tipo": "artigo",
+          "autores": "González-Tomás, L.; Bayarri, S.; Costell, E.",
+          "ano": 2009,
+          "titulo": "Inulin-enriched dairy desserts: physicochemical and sensory aspects",
+          "doi": "10.3168/jds.2009-2241",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/19700679/",
+          "pagina_tabela": "Resumo",
+          "data_consulta": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "FORM-ART-NIKPOUR2025-D1",
+      "nome": "Sobremesa com 0,1% de cultura probiótica, 20,8% de sacarose e sem mel de tâmara",
+      "marca": null,
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "sobremesa láctea probiótica de baunilha",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "como descrito pelos autores do artigo",
+      "tipo_fonte": "artigo científico",
+      "base": null,
+      "mercado": null,
+      "nivel_detalhe": "quantitativo",
+      "ingredientes": [
+        {
+          "ordem": 1,
+          "texto": "Leite integral",
+          "padronizado_fonte": null,
+          "quantidade": 62.5,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 2,
+          "texto": "Essência de baunilha em pó",
+          "padronizado_fonte": null,
+          "quantidade": 1,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "aromatizante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 3,
+          "texto": "Farinha de arroz",
+          "padronizado_fonte": null,
+          "quantidade": 4.17,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "espessante; fonte de sólidos",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 4,
+          "texto": "Amido de milho",
+          "padronizado_fonte": null,
+          "quantidade": 7.36,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "espessante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 5,
+          "texto": "Creme de leite leve",
+          "padronizado_fonte": null,
+          "quantidade": 4.17,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea; gordura",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 6,
+          "texto": "Cultura de Lactobacillus acidophilus",
+          "padronizado_fonte": null,
+          "quantidade": 0.1,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "probiótico",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 7,
+          "texto": "Mel de tâmara",
+          "padronizado_fonte": null,
+          "quantidade": 0,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "edulcorante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 8,
+          "texto": "Sacarose",
+          "padronizado_fonte": null,
+          "quantidade": 20.8,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "edulcorante",
+          "ingrediente_id": null
+        }
+      ],
+      "aditivos": [],
+      "culturas_no_rotulo": [],
+      "probiotico": {
+        "cepa": "Lactobacillus acidophilus (cultura comercial liofilizada DVS; código da cepa não informado)"
+      },
+      "processamento": {
+        "etapas": "1. Mistura dos ingredientes sólidos em recipiente seco; 2. Aquecimento do leite integral a 40 °C; 3. Adição do leite à mistura sólida sob agitação contínua; 4. Aquecimento a 90 ± 2 °C por 3 min; 5. Resfriamento a 40 °C; 6. Adição do creme leve e da cultura probiótica ativada; 7. Mistura por mais 2 min; 8. Envase em copos plásticos de 40 mL; 9. Armazenamento refrigerado",
+        "ordem_de_adicao": "Ingredientes sólidos misturados primeiro; leite adicionado sob agitação; creme e cultura adicionados após resfriamento a 40 °C",
+        "temperatura_e_tempo": "90 ± 2 °C por 3 min",
+        "ph": "não informado",
+        "armazenamento": "4 ± 1 °C por até 14 dias"
+      },
+      "resultados": [
+        {
+          "propriedade": "pH",
+          "metodo": "pHmetro digital",
+          "condicao": "4 ± 1 °C",
+          "dias_estocagem": 14,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "pH diminuiu com o aumento do tempo de armazenamento e das concentrações de mel de tâmara e cultura probiótica",
+          "limitacoes": "Valores individuais não apresentados numericamente"
+        },
+        {
+          "propriedade": "acidez total titulável",
+          "metodo": "Titulação com NaOH 0,1 N e fenolftaleína",
+          "condicao": "4 ± 1 °C",
+          "dias_estocagem": 14,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "A acidez aumentou com o aumento das concentrações de mel de tâmara e cultura probiótica e durante o armazenamento",
+          "limitacoes": "Valores individuais não apresentados numericamente"
+        },
+        {
+          "propriedade": "viabilidade de Lactobacillus acidophilus",
+          "metodo": "Não informado no texto consultado",
+          "condicao": "4 °C",
+          "dias_estocagem": 14,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "A amostra manteve viabilidade padrão durante o armazenamento",
+          "limitacoes": "Valores apresentados graficamente, sem tabela numérica individual"
+        },
+        {
+          "propriedade": "aceitação sensorial – cor",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 1,
+          "unidade": "ponto",
+          "interpretacao_autores": "Nota média do grupo D1 e D2",
+          "limitacoes": "Artigo apresenta resultado agrupado para D1 e D2"
+        },
+        {
+          "propriedade": "aceitação sensorial – textura",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 3,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média do grupo D1 e D2",
+          "limitacoes": "Artigo apresenta resultado agrupado para D1 e D2"
+        },
+        {
+          "propriedade": "aceitação sensorial – sabor",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 8,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média do grupo D1 e D2",
+          "limitacoes": "Artigo apresenta resultado agrupado para D1 e D2"
+        },
+        {
+          "propriedade": "aceitação sensorial – aroma",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 4,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média do grupo D1 e D2",
+          "limitacoes": "Artigo apresenta resultado agrupado para D1 e D2"
+        },
+        {
+          "propriedade": "aceitação sensorial – impressão global",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 4,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média do grupo D1 e D2",
+          "limitacoes": "Artigo apresenta resultado agrupado para D1 e D2"
+        }
+      ],
+      "nutricao_100g": null,
+      "curadoria": {
+        "limitacoes": "Valores individuais de pH e acidez não apresentados numericamente por formulação; resultados de viabilidade apresentados em gráfico.",
+        "extraido_por": "Maria Luiza"
+      },
+      "fontes": [
+        {
+          "tipo": "artigo",
+          "autores": "Nikpour, S.; Hamed Mosavian, M. T.",
+          "ano": 2025,
+          "titulo": "Formulation of functional probiotic dairy dessert with date honey as a sucrose replacement: Chemical, physical, and sensory analysis",
+          "doi": "10.1016/j.heliyon.2024.e41504",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11742823/",
+          "pagina_tabela": "Seções 2.2, 2.5 e 2.6; Tabela 1, p. 2; Tabela 3, p. 5; Figura 2, p. 4",
+          "data_consulta": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "FORM-ART-NIKPOUR2025-D2",
+      "nome": "Sobremesa com 0,1% de cultura probiótica, 20,8% de mel de tâmara e sem sacarose",
+      "marca": null,
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "sobremesa láctea probiótica de baunilha",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "como descrito pelos autores do artigo",
+      "tipo_fonte": "artigo científico",
+      "base": null,
+      "mercado": null,
+      "nivel_detalhe": "quantitativo",
+      "ingredientes": [
+        {
+          "ordem": 1,
+          "texto": "Leite integral",
+          "padronizado_fonte": null,
+          "quantidade": 62.5,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 2,
+          "texto": "Essência de baunilha em pó",
+          "padronizado_fonte": null,
+          "quantidade": 1,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "aromatizante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 3,
+          "texto": "Farinha de arroz",
+          "padronizado_fonte": null,
+          "quantidade": 4.17,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "espessante; fonte de sólidos",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 4,
+          "texto": "Amido de milho",
+          "padronizado_fonte": null,
+          "quantidade": 7.36,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "espessante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 5,
+          "texto": "Creme de leite leve",
+          "padronizado_fonte": null,
+          "quantidade": 4.17,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea; gordura",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 6,
+          "texto": "Cultura de Lactobacillus acidophilus",
+          "padronizado_fonte": null,
+          "quantidade": 0.1,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "probiótico",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 7,
+          "texto": "Mel de tâmara",
+          "padronizado_fonte": null,
+          "quantidade": 20.8,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "edulcorante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 8,
+          "texto": "Sacarose",
+          "padronizado_fonte": null,
+          "quantidade": 0,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "edulcorante",
+          "ingrediente_id": null
+        }
+      ],
+      "aditivos": [],
+      "culturas_no_rotulo": [],
+      "probiotico": {
+        "cepa": "Lactobacillus acidophilus (cultura comercial liofilizada DVS; código da cepa não informado)"
+      },
+      "processamento": {
+        "etapas": "1. Mistura dos ingredientes sólidos em recipiente seco; 2. Aquecimento do leite integral a 40 °C; 3. Adição do leite à mistura sólida sob agitação contínua; 4. Aquecimento a 90 ± 2 °C por 3 min; 5. Resfriamento a 40 °C; 6. Adição do creme leve e da cultura probiótica ativada; 7. Mistura por mais 2 min; 8. Envase em copos plásticos de 40 mL; 9. Armazenamento refrigerado",
+        "ordem_de_adicao": "Ingredientes sólidos misturados primeiro; leite adicionado sob agitação; creme e cultura adicionados após resfriamento a 40 °C",
+        "temperatura_e_tempo": "90 ± 2 °C por 3 min",
+        "ph": "não informado",
+        "armazenamento": "4 ± 1 °C por até 14 dias"
+      },
+      "resultados": [
+        {
+          "propriedade": "pH",
+          "metodo": "pHmetro digital",
+          "condicao": "4 ± 1 °C",
+          "dias_estocagem": 14,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "pH diminuiu com o aumento do tempo de armazenamento e das concentrações de mel de tâmara e cultura probiótica",
+          "limitacoes": "Valores individuais não apresentados numericamente"
+        },
+        {
+          "propriedade": "acidez total titulável",
+          "metodo": "Titulação com NaOH 0,1 N e fenolftaleína",
+          "condicao": "4 ± 1 °C",
+          "dias_estocagem": 14,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "A acidez aumentou com o aumento das concentrações de mel de tâmara e cultura probiótica e durante o armazenamento",
+          "limitacoes": "Valores individuais não apresentados numericamente"
+        },
+        {
+          "propriedade": "viabilidade de Lactobacillus acidophilus",
+          "metodo": "Não informado no texto consultado",
+          "condicao": "4 °C",
+          "dias_estocagem": 14,
+          "valor": 0,
+          "unidade": "log UFC/g",
+          "interpretacao_autores": "A amostra com 20,8% de mel de tâmara e 0,1% de cultura probiótica ficou abaixo de 10⁶ UFC/g no 14º dia",
+          "limitacoes": "Artigo informa viabilidade abaixo do limite, representada como zero"
+        },
+        {
+          "propriedade": "aceitação sensorial – cor",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 1,
+          "unidade": "ponto",
+          "interpretacao_autores": "Nota média do grupo D1 e D2",
+          "limitacoes": "Artigo apresenta resultado agrupado para D1 e D2"
+        },
+        {
+          "propriedade": "aceitação sensorial – textura",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 3,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média do grupo D1 e D2",
+          "limitacoes": "Artigo apresenta resultado agrupado para D1 e D2"
+        },
+        {
+          "propriedade": "aceitação sensorial – sabor",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 8,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média do grupo D1 e D2",
+          "limitacoes": "Artigo apresenta resultado agrupado para D1 e D2"
+        },
+        {
+          "propriedade": "aceitação sensorial – aroma",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 4,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média do grupo D1 e D2",
+          "limitacoes": "Artigo apresenta resultado agrupado para D1 e D2"
+        },
+        {
+          "propriedade": "aceitação sensorial – impressão global",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 4,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média do grupo D1 e D2",
+          "limitacoes": "Artigo apresenta resultado agrupado para D1 e D2"
+        }
+      ],
+      "nutricao_100g": null,
+      "curadoria": {
+        "limitacoes": "Esta formulação apresentou viabilidade abaixo de 10⁶ UFC/g no 14º dia de armazenamento. Valores individuais de pH e acidez não apresentados numericamente.",
+        "extraido_por": "Maria Luiza"
+      },
+      "fontes": [
+        {
+          "tipo": "artigo",
+          "autores": "Nikpour, S.; Hamed Mosavian, M. T.",
+          "ano": 2025,
+          "titulo": "Formulation of functional probiotic dairy dessert with date honey as a sucrose replacement: Chemical, physical, and sensory analysis",
+          "doi": "10.1016/j.heliyon.2024.e41504",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11742823/",
+          "pagina_tabela": "Seções 2.2, 2.5 e 2.6; Tabela 1, p. 2; Tabela 3, p. 5; Figura 2, p. 4",
+          "data_consulta": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "FORM-ART-NIKPOUR2025-D3",
+      "nome": "Sobremesa com 0,2% de cultura probiótica, 10,4% de mel de tâmara e 10,4% de sacarose",
+      "marca": null,
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "sobremesa láctea probiótica de baunilha",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "como descrito pelos autores do artigo",
+      "tipo_fonte": "artigo científico",
+      "base": null,
+      "mercado": null,
+      "nivel_detalhe": "quantitativo",
+      "ingredientes": [
+        {
+          "ordem": 1,
+          "texto": "Leite integral",
+          "padronizado_fonte": null,
+          "quantidade": 62.5,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 2,
+          "texto": "Essência de baunilha em pó",
+          "padronizado_fonte": null,
+          "quantidade": 1,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "aromatizante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 3,
+          "texto": "Farinha de arroz",
+          "padronizado_fonte": null,
+          "quantidade": 4.17,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "espessante; fonte de sólidos",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 4,
+          "texto": "Amido de milho",
+          "padronizado_fonte": null,
+          "quantidade": 7.36,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "espessante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 5,
+          "texto": "Creme de leite leve",
+          "padronizado_fonte": null,
+          "quantidade": 4.17,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea; gordura",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 6,
+          "texto": "Cultura de Lactobacillus acidophilus",
+          "padronizado_fonte": null,
+          "quantidade": 0.2,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "probiótico",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 7,
+          "texto": "Mel de tâmara",
+          "padronizado_fonte": null,
+          "quantidade": 10.4,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "edulcorante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 8,
+          "texto": "Sacarose",
+          "padronizado_fonte": null,
+          "quantidade": 10.4,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "edulcorante",
+          "ingrediente_id": null
+        }
+      ],
+      "aditivos": [],
+      "culturas_no_rotulo": [],
+      "probiotico": {
+        "cepa": "Lactobacillus acidophilus (cultura comercial liofilizada DVS; código da cepa não informado)"
+      },
+      "processamento": {
+        "etapas": "1. Mistura dos ingredientes sólidos em recipiente seco; 2. Aquecimento do leite integral a 40 °C; 3. Adição do leite à mistura sólida sob agitação contínua; 4. Aquecimento a 90 ± 2 °C por 3 min; 5. Resfriamento a 40 °C; 6. Adição do creme leve e da cultura probiótica ativada; 7. Mistura por mais 2 min; 8. Envase em copos plásticos de 40 mL; 9. Armazenamento refrigerado",
+        "ordem_de_adicao": "Ingredientes sólidos misturados primeiro; leite adicionado sob agitação; creme e cultura adicionados após resfriamento a 40 °C",
+        "temperatura_e_tempo": "90 ± 2 °C por 3 min",
+        "ph": "não informado",
+        "armazenamento": "4 ± 1 °C por até 14 dias"
+      },
+      "resultados": [
+        {
+          "propriedade": "pH",
+          "metodo": "pHmetro digital",
+          "condicao": "4 ± 1 °C",
+          "dias_estocagem": 14,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "pH diminuiu com o aumento do tempo de armazenamento e das concentrações de mel de tâmara e cultura probiótica",
+          "limitacoes": "Valores individuais não apresentados numericamente"
+        },
+        {
+          "propriedade": "acidez total titulável",
+          "metodo": "Titulação com NaOH 0,1 N e fenolftaleína",
+          "condicao": "4 ± 1 °C",
+          "dias_estocagem": 14,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "A acidez aumentou com o aumento das concentrações de mel de tâmara e cultura probiótica e durante o armazenamento",
+          "limitacoes": "Valores individuais não apresentados numericamente"
+        },
+        {
+          "propriedade": "viabilidade de Lactobacillus acidophilus",
+          "metodo": "Não informado no texto consultado",
+          "condicao": "4 °C",
+          "dias_estocagem": 14,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "A amostra manteve viabilidade padrão durante o armazenamento",
+          "limitacoes": "Valores apresentados graficamente, sem tabela numérica individual"
+        },
+        {
+          "propriedade": "aceitação sensorial – cor",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 5,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média do grupo D3 e D4",
+          "limitacoes": "Artigo apresenta resultado agrupado para D3 e D4"
+        },
+        {
+          "propriedade": "aceitação sensorial – textura",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 4,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média do grupo D3 e D4",
+          "limitacoes": "Artigo apresenta resultado agrupado para D3 e D4"
+        },
+        {
+          "propriedade": "aceitação sensorial – sabor",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 2,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média do grupo D3 e D4",
+          "limitacoes": "Artigo apresenta resultado agrupado para D3 e D4"
+        },
+        {
+          "propriedade": "aceitação sensorial – aroma",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 3,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média do grupo D3 e D4",
+          "limitacoes": "Artigo apresenta resultado agrupado para D3 e D4"
+        },
+        {
+          "propriedade": "aceitação sensorial – impressão global",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 3,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média do grupo D3 e D4",
+          "limitacoes": "Artigo apresenta resultado agrupado para D3 e D4"
+        }
+      ],
+      "nutricao_100g": null,
+      "curadoria": {
+        "limitacoes": "Valores individuais de pH e acidez não apresentados numericamente por formulação; resultados de viabilidade apresentados em gráfico.",
+        "extraido_por": "Maria Luiza"
+      },
+      "fontes": [
+        {
+          "tipo": "artigo",
+          "autores": "Nikpour, S.; Hamed Mosavian, M. T.",
+          "ano": 2025,
+          "titulo": "Formulation of functional probiotic dairy dessert with date honey as a sucrose replacement: Chemical, physical, and sensory analysis",
+          "doi": "10.1016/j.heliyon.2024.e41504",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11742823/",
+          "pagina_tabela": "Seções 2.2, 2.5 e 2.6; Tabela 1, p. 2; Tabela 3, p. 5; Figura 2, p. 4",
+          "data_consulta": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "FORM-ART-NIKPOUR2025-D4",
+      "nome": "Sobremesa com 0,3% de cultura probiótica, 20,8% de sacarose e sem mel de tâmara",
+      "marca": null,
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "sobremesa láctea probiótica de baunilha",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "como descrito pelos autores do artigo",
+      "tipo_fonte": "artigo científico",
+      "base": null,
+      "mercado": null,
+      "nivel_detalhe": "quantitativo",
+      "ingredientes": [
+        {
+          "ordem": 1,
+          "texto": "Leite integral",
+          "padronizado_fonte": null,
+          "quantidade": 62.5,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 2,
+          "texto": "Essência de baunilha em pó",
+          "padronizado_fonte": null,
+          "quantidade": 1,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "aromatizante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 3,
+          "texto": "Farinha de arroz",
+          "padronizado_fonte": null,
+          "quantidade": 4.17,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "espessante; fonte de sólidos",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 4,
+          "texto": "Amido de milho",
+          "padronizado_fonte": null,
+          "quantidade": 7.36,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "espessante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 5,
+          "texto": "Creme de leite leve",
+          "padronizado_fonte": null,
+          "quantidade": 4.17,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea; gordura",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 6,
+          "texto": "Cultura de Lactobacillus acidophilus",
+          "padronizado_fonte": null,
+          "quantidade": 0.3,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "probiótico",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 7,
+          "texto": "Mel de tâmara",
+          "padronizado_fonte": null,
+          "quantidade": 0,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "edulcorante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 8,
+          "texto": "Sacarose",
+          "padronizado_fonte": null,
+          "quantidade": 20.8,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "edulcorante",
+          "ingrediente_id": null
+        }
+      ],
+      "aditivos": [],
+      "culturas_no_rotulo": [],
+      "probiotico": {
+        "cepa": "Lactobacillus acidophilus (cultura comercial liofilizada DVS; código da cepa não informado)"
+      },
+      "processamento": {
+        "etapas": "1. Mistura dos ingredientes sólidos em recipiente seco; 2. Aquecimento do leite integral a 40 °C; 3. Adição do leite à mistura sólida sob agitação contínua; 4. Aquecimento a 90 ± 2 °C por 3 min; 5. Resfriamento a 40 °C; 6. Adição do creme leve e da cultura probiótica ativada; 7. Mistura por mais 2 min; 8. Envase em copos plásticos de 40 mL; 9. Armazenamento refrigerado",
+        "ordem_de_adicao": "Ingredientes sólidos misturados primeiro; leite adicionado sob agitação; creme e cultura adicionados após resfriamento a 40 °C",
+        "temperatura_e_tempo": "90 ± 2 °C por 3 min",
+        "ph": "não informado",
+        "armazenamento": "4 ± 1 °C por até 14 dias"
+      },
+      "resultados": [
+        {
+          "propriedade": "pH",
+          "metodo": "pHmetro digital",
+          "condicao": "4 ± 1 °C",
+          "dias_estocagem": 14,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "pH diminuiu com o aumento do tempo de armazenamento e das concentrações de mel de tâmara e cultura probiótica",
+          "limitacoes": "Valores individuais não apresentados numericamente"
+        },
+        {
+          "propriedade": "acidez total titulável",
+          "metodo": "Titulação com NaOH 0,1 N e fenolftaleína",
+          "condicao": "4 ± 1 °C",
+          "dias_estocagem": 14,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "A acidez aumentou com o aumento das concentrações de mel de tâmara e cultura probiótica e durante o armazenamento",
+          "limitacoes": "Valores individuais não apresentados numericamente"
+        },
+        {
+          "propriedade": "viabilidade de Lactobacillus acidophilus",
+          "metodo": "Não informado no texto consultado",
+          "condicao": "4 °C",
+          "dias_estocagem": 14,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "A amostra manteve viabilidade padrão durante o armazenamento",
+          "limitacoes": "Valores apresentados graficamente, sem tabela numérica individual"
+        },
+        {
+          "propriedade": "aceitação sensorial – cor",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 5,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média do grupo D3 e D4",
+          "limitacoes": "Artigo apresenta resultado agrupado para D3 e D4"
+        },
+        {
+          "propriedade": "aceitação sensorial – textura",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 4,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média do grupo D3 e D4",
+          "limitacoes": "Artigo apresenta resultado agrupado para D3 e D4"
+        },
+        {
+          "propriedade": "aceitação sensorial – sabor",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 2,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média do grupo D3 e D4",
+          "limitacoes": "Artigo apresenta resultado agrupado para D3 e D4"
+        },
+        {
+          "propriedade": "aceitação sensorial – aroma",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 3,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média do grupo D3 e D4",
+          "limitacoes": "Artigo apresenta resultado agrupado para D3 e D4"
+        },
+        {
+          "propriedade": "aceitação sensorial – impressão global",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 3,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média do grupo D3 e D4",
+          "limitacoes": "Artigo apresenta resultado agrupado para D3 e D4"
+        }
+      ],
+      "nutricao_100g": null,
+      "curadoria": {
+        "limitacoes": "Valores individuais de pH e acidez não apresentados numericamente por formulação; resultados de viabilidade apresentados em gráfico.",
+        "extraido_por": "Maria Luiza"
+      },
+      "fontes": [
+        {
+          "tipo": "artigo",
+          "autores": "Nikpour, S.; Hamed Mosavian, M. T.",
+          "ano": 2025,
+          "titulo": "Formulation of functional probiotic dairy dessert with date honey as a sucrose replacement: Chemical, physical, and sensory analysis",
+          "doi": "10.1016/j.heliyon.2024.e41504",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11742823/",
+          "pagina_tabela": "Seções 2.2, 2.5 e 2.6; Tabela 1, p. 2; Tabela 3, p. 5; Figura 2, p. 4",
+          "data_consulta": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "FORM-ART-NIKPOUR2025-D5",
+      "nome": "Sobremesa com 0,3% de cultura probiótica, 20,8% de mel de tâmara e sem sacarose",
+      "marca": null,
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "sobremesa láctea probiótica de baunilha",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "como descrito pelos autores do artigo",
+      "tipo_fonte": "artigo científico",
+      "base": null,
+      "mercado": null,
+      "nivel_detalhe": "quantitativo",
+      "ingredientes": [
+        {
+          "ordem": 1,
+          "texto": "Leite integral",
+          "padronizado_fonte": null,
+          "quantidade": 62.5,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 2,
+          "texto": "Essência de baunilha em pó",
+          "padronizado_fonte": null,
+          "quantidade": 1,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "aromatizante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 3,
+          "texto": "Farinha de arroz",
+          "padronizado_fonte": null,
+          "quantidade": 4.17,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "espessante; fonte de sólidos",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 4,
+          "texto": "Amido de milho",
+          "padronizado_fonte": null,
+          "quantidade": 7.36,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "espessante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 5,
+          "texto": "Creme de leite leve",
+          "padronizado_fonte": null,
+          "quantidade": 4.17,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "base láctea; gordura",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 6,
+          "texto": "Cultura de Lactobacillus acidophilus",
+          "padronizado_fonte": null,
+          "quantidade": 0.3,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "probiótico",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 7,
+          "texto": "Mel de tâmara",
+          "padronizado_fonte": null,
+          "quantidade": 20.8,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "edulcorante",
+          "ingrediente_id": null
+        },
+        {
+          "ordem": 8,
+          "texto": "Sacarose",
+          "padronizado_fonte": null,
+          "quantidade": 0,
+          "unidade": "% (m/m)",
+          "origem_quantidade": "informada no artigo",
+          "percentual_estimado_off": null,
+          "funcao_no_produto": "edulcorante",
+          "ingrediente_id": null
+        }
+      ],
+      "aditivos": [],
+      "culturas_no_rotulo": [],
+      "probiotico": {
+        "cepa": "Lactobacillus acidophilus (cultura comercial liofilizada DVS; código da cepa não informado)"
+      },
+      "processamento": {
+        "etapas": "1. Mistura dos ingredientes sólidos em recipiente seco; 2. Aquecimento do leite integral a 40 °C; 3. Adição do leite à mistura sólida sob agitação contínua; 4. Aquecimento a 90 ± 2 °C por 3 min; 5. Resfriamento a 40 °C; 6. Adição do creme leve e da cultura probiótica ativada; 7. Mistura por mais 2 min; 8. Envase em copos plásticos de 40 mL; 9. Armazenamento refrigerado",
+        "ordem_de_adicao": "Ingredientes sólidos misturados primeiro; leite adicionado sob agitação; creme e cultura adicionados após resfriamento a 40 °C",
+        "temperatura_e_tempo": "90 ± 2 °C por 3 min",
+        "ph": "não informado",
+        "armazenamento": "4 ± 1 °C por até 14 dias"
+      },
+      "resultados": [
+        {
+          "propriedade": "pH",
+          "metodo": "pHmetro digital",
+          "condicao": "4 ± 1 °C",
+          "dias_estocagem": 14,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "pH diminuiu com o aumento do tempo de armazenamento e das concentrações de mel de tâmara e cultura probiótica",
+          "limitacoes": "Valores individuais não apresentados numericamente"
+        },
+        {
+          "propriedade": "acidez total titulável",
+          "metodo": "Titulação com NaOH 0,1 N e fenolftaleína",
+          "condicao": "4 ± 1 °C",
+          "dias_estocagem": 14,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "A acidez aumentou com o aumento das concentrações de mel de tâmara e cultura probiótica e durante o armazenamento",
+          "limitacoes": "Valores individuais não apresentados numericamente"
+        },
+        {
+          "propriedade": "viabilidade de Lactobacillus acidophilus",
+          "metodo": "Não informado no texto consultado",
+          "condicao": "4 °C",
+          "dias_estocagem": 14,
+          "valor": null,
+          "unidade": null,
+          "interpretacao_autores": "A amostra manteve viabilidade padrão durante o armazenamento",
+          "limitacoes": "Valores apresentados graficamente, sem tabela numérica individual"
+        },
+        {
+          "propriedade": "aceitação sensorial – cor",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 7,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média da formulação D5",
+          "limitacoes": "Valor apresentado na Tabela 3"
+        },
+        {
+          "propriedade": "aceitação sensorial – textura",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 7,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média da formulação D5",
+          "limitacoes": "Valor apresentado na Tabela 3"
+        },
+        {
+          "propriedade": "aceitação sensorial – sabor",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 9,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média da formulação D5",
+          "limitacoes": "Valor apresentado na Tabela 3"
+        },
+        {
+          "propriedade": "aceitação sensorial – aroma",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 9,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média da formulação D5",
+          "limitacoes": "Valor apresentado na Tabela 3"
+        },
+        {
+          "propriedade": "aceitação sensorial – impressão global",
+          "metodo": "Escala hedônica de 9 pontos; 100 avaliadores",
+          "condicao": "Análise sensorial",
+          "dias_estocagem": null,
+          "valor": 8,
+          "unidade": "pontos",
+          "interpretacao_autores": "Nota média da formulação D5",
+          "limitacoes": "Valor apresentado na Tabela 3"
+        }
+      ],
+      "nutricao_100g": null,
+      "curadoria": {
+        "limitacoes": "Valores individuais de pH e acidez não apresentados numericamente por formulação; resultados de viabilidade apresentados em gráfico.",
+        "extraido_por": "Maria Luiza"
+      },
+      "fontes": [
+        {
+          "tipo": "artigo",
+          "autores": "Nikpour, S.; Hamed Mosavian, M. T.",
+          "ano": 2025,
+          "titulo": "Formulation of functional probiotic dairy dessert with date honey as a sucrose replacement: Chemical, physical, and sensory analysis",
+          "doi": "10.1016/j.heliyon.2024.e41504",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11742823/",
+          "pagina_tabela": "Seções 2.2, 2.5 e 2.6; Tabela 1, p. 2; Tabela 3, p. 5; Figura 2, p. 4",
+          "data_consulta": "2026-12-14"
         }
       ]
     }

@@ -169,6 +169,8 @@ def valor(v):
     """NaN vira null; floats inteiros viram int; tipos do numpy viram tipos do Python."""
     if v is None or (not isinstance(v, (str, list, dict)) and pd.isna(v)):
         return None
+    if isinstance(v, (date, pd.Timestamp)):  # datas lidas do Excel (ex.: data_consulta)
+        return v.strftime("%Y-%m-%d")
     if hasattr(v, "item"):
         v = v.item()
     if isinstance(v, float) and v.is_integer():
