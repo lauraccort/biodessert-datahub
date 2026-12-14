@@ -14,8 +14,12 @@ Nível de detalhe da composição:
   - "quantitativo": todos os ingredientes com quantidade declarada ou informada no artigo
   Percentuais ESTIMADOS pelo Open Food Facts são guardados, mas não contam como quantidade.
 
+Cada ingrediente é ligado ao cadastro de ingredientes (FDC e fichas funcionais) pela lista
+data/ingredientes/sinonimos.csv (veja ligacao_ingredientes.py): os campos ingrediente_id e
+ligacao dizem a qual ingrediente cadastrado o texto corresponde e como a ligação foi feita.
+
 Como usar (a partir da raiz do repositório):  python scripts/gerar_json/formulacoes.py
-Origens ausentes são puladas.
+Rode DEPOIS de ingredientes_fdc.py e ingredientes_funcionais.py. Origens ausentes são puladas.
 """
 
 import json
@@ -24,6 +28,8 @@ import re
 from datetime import date
 
 import pandas as pd
+
+import ligacao_ingredientes  # mesmo diretório deste script
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # raiz do repositório
 SAIDA_OFF = os.path.join(RAIZ, "data", "raw", "off")
@@ -222,7 +228,7 @@ def formulacoes_off():
             "unidade": "%" if valor(i["percentual_declarado"]) is not None else None,
             "origem_quantidade": "declarada no rótulo" if valor(i["percentual_declarado"]) is not None else None,
             "percentual_estimado_off": valor(i["percentual_estimado_off"]),  # cálculo do OFF
-            "ingrediente_id": None,  # ligação com a base de ingredientes: a definir
+            "ingrediente_id": None,  # preenchido por ligacao_ingredientes.aplicar
         } for i in ing.to_dict(orient="records")]
         tem_ing = booleano(p.get("tem_ingredientes"))
         registros.append({
@@ -404,6 +410,9 @@ def formulacoes_artigos():
 # ---------------------------------------------------------------- juntar e gravar
 registros = formulacoes_off() + formulacoes_fdc_branded() + formulacoes_artigos()
 
+# Liga o texto de cada ingrediente ao cadastro (ingredientes_fdc.json e ingredientes_funcionais.json)
+ligacao_ingredientes.aplicar(registros, ligacao_ingredientes.preparar())
+
 resumo = {}
 for r in registros:
     chave = f"{r['base'] or r['tipo_fonte']} | {r['nivel_detalhe']}"
@@ -417,6 +426,11 @@ saida = {
         "quantitativo": "todos os ingredientes com quantidade (em geral, artigos)",
         "sem lista de ingredientes": "produto sem ingredientes informados na base",
     },
+    "ligacao_ingredientes": ("ingrediente_id e ligacao indicam o ingrediente cadastrado "
+                             "(FDC ou ficha funcional) que corresponde ao texto, pela lista "
+                             "data/ingredientes/sinonimos.csv. Termos genéricos (ex.: leite, "
+                             "cream) não são ligados de propósito. Ligação feita pelo nome não "
+                             "garante a mesma composição (ex.: cacau alcalino x cacau natural)."),
     "observacao": ("Percentuais estimados pelo Open Food Facts são cálculos da plataforma e não "
                    "contam como quantidade. Culturas citadas em rótulos não comprovam efeito probiótico. "
                    "tipo_produto segue as categorias da legislação brasileira de produtos lácteos; "
@@ -436,3 +450,6 @@ with open(caminho, "w", encoding="utf-8") as f:
 print(f"\n{len(registros)} formulações gravadas em {caminho}")
 for k, v in sorted(resumo.items()):
     print(f"  {k}: {v}")
+
+# Quanto dos ingredientes foi ligado ao cadastro e quais textos ficaram sem ligação
+ligacao_ingredientes.relatorio(registros)

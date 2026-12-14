@@ -34,7 +34,8 @@ def inicio():
             "observacao": DADOS_FORM.get("observacao"),
         },
         "endpoints": ["/ingredientes", "/ingredientes/{id}", "/formulacoes",
-                      "/formulacoes/{id}", "/aditivos", "/fontes"],
+                      "/formulacoes/{id}", "/ingredientes/{id}/formulacoes", "/aditivos",
+                      "/fontes"],
     }
 
 

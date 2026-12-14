@@ -20,6 +20,7 @@ data/
   raw/                    saídas das extrações (fdc, off, foodb)
   artigos/                planilha de formulações extraídas de artigos
   funcionais/             fichas de ingredientes funcionais fora do FDC (polióis, edulcorantes, fibras, gomas)
+  ingredientes/           sinonimos.csv (liga textos das formulações aos ingredientes cadastrados) e relatório
   processed/              JSONs lidos pela API
 docs/                     materiais de apoio (lista de nutrientes para curadoria)
 tests/                    testes automáticos da API
@@ -57,7 +58,8 @@ Também dá para rodar com `python -m app.main`.
 | `GET /` | Resumo dos dados disponíveis |
 | `GET /ingredientes` | Ingredientes básicos, com filtros por nome, categoria e componente |
 | `GET /ingredientes/{id}` | Um ingrediente pelo código (ex.: `ING-0001`) |
-| `GET /formulacoes` | Formulações de produtos comerciais e de artigos, com filtros por origem, nível de detalhe, tipo de produto, aditivo, função e ingrediente |
+| `GET /ingredientes/{id}/formulacoes` | Formulações em que o ingrediente aparece (ex.: `FUN-014`, carragena) |
+| `GET /formulacoes` | Formulações de produtos comerciais e de artigos, com filtros por origem, nível de detalhe, tipo de produto, aditivo, função, ingrediente (texto) e `ingrediente_id` |
 | `GET /formulacoes/{id}` | Uma formulação pelo código |
 | `GET /aditivos` | Em quantas formulações aparece cada aditivo, por base |
 | `GET /fontes` | Fontes de todos os registros |
@@ -101,6 +103,28 @@ O arquivo `formulacoes.json` reúne três origens, diferenciadas por `tipo_fonte
 | Artigos científicos | quantitativo: quantidades, preparo e resultados |
 
 Cada ingrediente informa a origem da sua quantidade. Percentuais estimados pelo Open Food Facts são cálculos da plataforma e não contam como quantidade. As formulações de artigos são preenchidas na planilha `data/artigos/modelo_formulacoes_artigos.xlsx`, que deve ser salva como `data/artigos/formulacoes_artigos.xlsx`.
+
+## Ligação dos ingredientes das formulações ao cadastro
+
+Cada ingrediente de uma formulação (texto do rótulo ou do artigo) é ligado, quando possível, a um ingrediente cadastrado (FDC ou ficha funcional). Os campos `ingrediente_id` e `ligacao` do `formulacoes.json` dizem qual é e como a ligação foi feita.
+
+A ligação usa a lista `data/ingredientes/sinonimos.csv` (abre no Excel; separada por `;`):
+
+| Coluna | O que é |
+|---|---|
+| `ingrediente` | Nome exato do ingrediente no FDC (ex.: `Leite desnatado`) ou código da ficha (ex.: `FUN-010`). `-` quer dizer "não ligar" |
+| `termo` | Como o ingrediente aparece nas formulações (maiúsculas e acentos não importam) |
+| `modo` | `igual`: o texto inteiro é o termo. `contem`: o termo aparece no texto (fora de parênteses) |
+| `observacao` | Anotações |
+
+- Usa-se o **nome**, e não o código `ING-xxxx`, porque os códigos do FDC são numerados pela ordem e mudam quando a lista muda.
+- Termos mais longos têm preferência: "leite em pó desnatado" não vira "leite desnatado".
+- Termos genéricos (ex.: "leite", "cream", "whey") estão marcados com `-`: o cadastro tem uma versão específica (integral, desnatado…) e o rótulo não diz qual.
+- Um texto com mais de um ingrediente ("pectina cítrica e goma guar") ou uma mistura do artigo ("goma guar + goma xantana") é ligado a todos; nesse caso `ingrediente_id` fica vazio e a lista está em `ligacao`.
+
+**Ordem de geração:** `ingredientes_fdc.py` e `ingredientes_funcionais.py` antes de `formulacoes.py`.
+
+**Para ampliar a lista:** rode `python scripts/gerar_json/ligacao_ingredientes.py`. Ele mostra quanto foi ligado em cada base e grava `data/ingredientes/relatorio_ligacao.csv` com os textos sem ligação, do mais frequente para o menos. Acrescente os termos em `sinonimos.csv` e gere o `formulacoes.json` de novo. Muitos textos ficam sem ligação porque o ingrediente não está no cadastro (sal, água, aromas, vitaminas, outros aditivos).
 
 ## Ingredientes básicos
 

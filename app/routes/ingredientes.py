@@ -2,7 +2,8 @@
 
 from fastapi import APIRouter, HTTPException, Query
 
-from app.dados import INGREDIENTES, contem, simplificar
+from app.dados import FORMULACOES, INGREDIENTES, contem, simplificar
+from app.routes.formulacoes import usa_ingrediente
 
 router = APIRouter(prefix="/ingredientes", tags=["Ingredientes"])
 
@@ -46,3 +47,34 @@ def obter_ingrediente(id_ingrediente: str):
         if i["id"].lower() == id_ingrediente.lower():
             return i
     raise HTTPException(status_code=404, detail=f"Ingrediente {id_ingrediente} não encontrado")
+
+
+@router.get("/{id_ingrediente}/formulacoes", summary="Formulações que usam o ingrediente")
+def formulacoes_do_ingrediente(
+    id_ingrediente: str,
+    limite: int = Query(100, ge=1, le=10000, description="Máximo de formulações na resposta"),
+):
+    """Formulações (rótulos e artigos) em que algum ingrediente foi ligado a este ingrediente
+    cadastrado, com o texto original e o modo da ligação. Ex.: FUN-014 (carragena)"""
+    ingrediente = next((i for i in INGREDIENTES if i["id"].lower() == id_ingrediente.lower()), None)
+    if not ingrediente:
+        raise HTTPException(status_code=404, detail=f"Ingrediente {id_ingrediente} não encontrado")
+    achadas = []
+    for f in FORMULACOES:
+        if not usa_ingrediente(f, id_ingrediente):
+            continue
+        trechos = [{"texto": i.get("texto"), "quantidade": i.get("quantidade"),
+                    "unidade": i.get("unidade"), "ligacao": i["ligacao"]["metodo"]}
+                   for i in f["ingredientes"]
+                   if any(l["id"].lower() == id_ingrediente.lower()
+                          for l in (i.get("ligacao") or {}).get("ingredientes", []))]
+        achadas.append({"id": f["id"], "nome": f.get("nome"), "marca": f.get("marca"),
+                        "tipo_fonte": f.get("tipo_fonte"), "base": f.get("base"),
+                        "tipo_produto": f.get("tipo_produto"), "como_aparece": trechos})
+    por_origem = {}
+    for f in achadas:
+        chave = f["base"] or f["tipo_fonte"]
+        por_origem[chave] = por_origem.get(chave, 0) + 1
+    return {"ingrediente": {"id": ingrediente["id"], "nome": ingrediente["nome"]},
+            "total": len(achadas), "por_origem": por_origem,
+            "mostrando": min(limite, len(achadas)), "formulacoes": achadas[:limite]}

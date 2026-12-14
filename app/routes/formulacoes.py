@@ -9,6 +9,15 @@ from app.dados import FORMULACOES, contem, simplificar
 router = APIRouter(tags=["Formulações"])
 
 
+def usa_ingrediente(formulacao, id_ingrediente):
+    """True se algum ingrediente da formulação foi ligado ao ingrediente cadastrado
+    (inclusive em misturas, como "goma guar + goma xantana")."""
+    alvo = id_ingrediente.lower()
+    return any(alvo == ligado["id"].lower()
+               for i in formulacao["ingredientes"]
+               for ligado in (i.get("ligacao") or {}).get("ingredientes", []))
+
+
 @router.get("/formulacoes", summary="Listar formulações")
 def listar_formulacoes(
     tipo_fonte: str | None = Query(None, description="produto comercial ou artigo científico"),
@@ -23,6 +32,9 @@ def listar_formulacoes(
     funcao: str | None = Query(None, description="Função de algum aditivo ou ingrediente. "
                                                  "Ex.: espessante, edulcorante, prebiótico"),
     ingrediente: str | None = Query(None, description="Texto em algum ingrediente. Ex.: inulina"),
+    ingrediente_id: str | None = Query(None, description="Código do ingrediente cadastrado ligado "
+                                                         "a algum ingrediente da formulação. "
+                                                         "Ex.: FUN-010 (inulina), ING-0014"),
     limite: int = Query(50, ge=1, le=10000, description="Máximo de formulações na resposta"),
 ):
     """Lista as formulações das três origens, com filtros que podem ser combinados."""
@@ -46,6 +58,8 @@ def listar_formulacoes(
              or any(contem(funcao, i.get("funcao_no_produto")) for i in f["ingredientes"])]
     if ingrediente:
         r = [f for f in r if any(contem(ingrediente, i.get("texto")) for i in f["ingredientes"])]
+    if ingrediente_id:
+        r = [f for f in r if usa_ingrediente(f, ingrediente_id)]
     return {"total": len(r), "mostrando": min(limite, len(r)), "formulacoes": r[:limite]}
 
 
