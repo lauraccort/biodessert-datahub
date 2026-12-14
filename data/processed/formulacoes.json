@@ -16065,11 +16065,11 @@
           "unidade": null,
           "origem_quantidade": null,
           "percentual_estimado_off": null,
-          "ingrediente_id": "ING-0121",
+          "ingrediente_id": "ING-0120",
           "ligacao": {
             "ingredientes": [
               {
-                "id": "ING-0121",
+                "id": "ING-0120",
                 "nome": "Morango"
               }
             ],
@@ -48567,11 +48567,11 @@
           "unidade": null,
           "origem_quantidade": null,
           "percentual_estimado_off": null,
-          "ingrediente_id": "ING-0096",
+          "ingrediente_id": "ING-0095",
           "ligacao": {
             "ingredientes": [
               {
-                "id": "ING-0096",
+                "id": "ING-0095",
                 "nome": "Amora"
               }
             ],
@@ -56562,11 +56562,11 @@
           "unidade": null,
           "origem_quantidade": null,
           "percentual_estimado_off": null,
-          "ingrediente_id": "ING-0119",
+          "ingrediente_id": "ING-0118",
           "ligacao": {
             "ingredientes": [
               {
-                "id": "ING-0119",
+                "id": "ING-0118",
                 "nome": "Framboesa"
               }
             ],
@@ -56993,11 +56993,11 @@
           "unidade": null,
           "origem_quantidade": null,
           "percentual_estimado_off": null,
-          "ingrediente_id": "ING-0095",
+          "ingrediente_id": "ING-0094",
           "ligacao": {
             "ingredientes": [
               {
-                "id": "ING-0095",
+                "id": "ING-0094",
                 "nome": "Banana"
               }
             ],
@@ -58309,11 +58309,11 @@
           "unidade": null,
           "origem_quantidade": null,
           "percentual_estimado_off": null,
-          "ingrediente_id": "ING-0117",
+          "ingrediente_id": "ING-0116",
           "ligacao": {
             "ingredientes": [
               {
-                "id": "ING-0117",
+                "id": "ING-0116",
                 "nome": "Ameixa"
               }
             ],
@@ -67183,11 +67183,11 @@
           "unidade": null,
           "origem_quantidade": null,
           "percentual_estimado_off": null,
-          "ingrediente_id": "ING-0095",
+          "ingrediente_id": "ING-0094",
           "ligacao": {
             "ingredientes": [
               {
-                "id": "ING-0095",
+                "id": "ING-0094",
                 "nome": "Banana"
               }
             ],
@@ -72393,11 +72393,11 @@
           "unidade": null,
           "origem_quantidade": null,
           "percentual_estimado_off": null,
-          "ingrediente_id": "ING-0093",
+          "ingrediente_id": "ING-0092",
           "ligacao": {
             "ingredientes": [
               {
-                "id": "ING-0093",
+                "id": "ING-0092",
                 "nome": "Maçã"
               }
             ],
@@ -73447,11 +73447,11 @@
           "unidade": null,
           "origem_quantidade": null,
           "percentual_estimado_off": null,
-          "ingrediente_id": "ING-0119",
+          "ingrediente_id": "ING-0118",
           "ligacao": {
             "ingredientes": [
               {
-                "id": "ING-0119",
+                "id": "ING-0118",
                 "nome": "Framboesa"
               }
             ],
@@ -75869,11 +75869,11 @@
           "unidade": null,
           "origem_quantidade": null,
           "percentual_estimado_off": null,
-          "ingrediente_id": "ING-0121",
+          "ingrediente_id": "ING-0120",
           "ligacao": {
             "ingredientes": [
               {
-                "id": "ING-0121",
+                "id": "ING-0120",
                 "nome": "Morango"
               }
             ],
@@ -79106,11 +79106,11 @@
           "unidade": null,
           "origem_quantidade": null,
           "percentual_estimado_off": null,
-          "ingrediente_id": "ING-0121",
+          "ingrediente_id": "ING-0120",
           "ligacao": {
             "ingredientes": [
               {
-                "id": "ING-0121",
+                "id": "ING-0120",
                 "nome": "Morango"
               }
             ],
@@ -81318,11 +81318,11 @@
           "unidade": null,
           "origem_quantidade": null,
           "percentual_estimado_off": null,
-          "ingrediente_id": "ING-0097",
+          "ingrediente_id": "ING-0096",
           "ligacao": {
             "ingredientes": [
               {
-                "id": "ING-0097",
+                "id": "ING-0096",
                 "nome": "Mirtilo"
               }
             ],
@@ -82492,11 +82492,11 @@
           "unidade": null,
           "origem_quantidade": null,
           "percentual_estimado_off": null,
-          "ingrediente_id": "ING-0121",
+          "ingrediente_id": "ING-0120",
           "ligacao": {
             "ingredientes": [
               {
-                "id": "ING-0121",
+                "id": "ING-0120",
                 "nome": "Morango"
               }
             ],

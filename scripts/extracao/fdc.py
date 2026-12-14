@@ -220,8 +220,8 @@ INGREDIENTES_BASICOS = {
     "Sal": ("outro", "salt table", ["salt", "table"], []),
     "Xarope de milho rico em frutose": ("açúcar", "syrups corn high-fructose",
                                          ["high-fructose"], []),
-    "Óleo de girassol": ("gordura", "oil sunflower linoleic", ["oil", "sunflower"],
-                         ["hydrogenated", "seeds", "kernels"]),
+    "Óleo de girassol": ("gordura", "oil sunflower", ["oil", "sunflower"],
+                         ["hydrogenated", "seeds", "kernels", "oleic"]),
 
     # ---- ampliação de 11/12/2026 ----
     # Frutas. Frutas brasileiras como açaí, cupuaçu, caju, cajá, umbu e jabuticaba não existem no

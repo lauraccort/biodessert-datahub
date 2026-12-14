@@ -2,7 +2,7 @@
   "descricao": "Ingredientes básicos extraídos do FoodData Central",
   "regra_de_juncao": "Foundation e SR Legacy unidos pelo ndb_number; em caso de divergência prevalece o Foundation; componentes só do SR Legacy são acrescentados.",
   "gerado_em": "2026-12-14",
-  "total": 125,
+  "total": 124,
   "ingredientes": [
     {
       "id": "ING-0001",
@@ -63965,651 +63965,6 @@
     },
     {
       "id": "ING-0091",
-      "nome": "Óleo de girassol",
-      "categoria": "gordura",
-      "descricao_original": "Oil, sunflower, linoleic, (approx. 65%)",
-      "base_composicao": "100 g",
-      "composicao": [
-        {
-          "componente": "Folic acid",
-          "componente_original": "Folic acid",
-          "valor": 0.0,
-          "unidade": "UG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Vitamin A, RAE",
-          "componente_original": "Vitamin A, RAE",
-          "valor": 0.0,
-          "unidade": "UG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Vitamin K (phylloquinone)",
-          "componente_original": "Vitamin K (phylloquinone)",
-          "valor": 5.4,
-          "unidade": "UG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Vitamin D (D2 + D3), International Units",
-          "componente_original": "Vitamin D (D2 + D3), International Units",
-          "valor": 0.0,
-          "unidade": "IU",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Energy",
-          "componente_original": "Energy",
-          "valor": 3700.0,
-          "unidade": "kJ",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Copper, Cu",
-          "componente_original": "Copper, Cu",
-          "valor": 0.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Vitamin A, IU",
-          "componente_original": "Vitamin A, IU",
-          "valor": 0.0,
-          "unidade": "IU",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Tryptophan",
-          "componente_original": "Tryptophan",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Threonine",
-          "componente_original": "Threonine",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Methionine",
-          "componente_original": "Methionine",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Phenylalanine",
-          "componente_original": "Phenylalanine",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Tyrosine",
-          "componente_original": "Tyrosine",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Alanine",
-          "componente_original": "Alanine",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Glutamic acid",
-          "componente_original": "Glutamic acid",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Glycine",
-          "componente_original": "Glycine",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Proline",
-          "componente_original": "Proline",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Vitamin B-12",
-          "componente_original": "Vitamin B-12",
-          "valor": 0.0,
-          "unidade": "UG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Vitamin C, total ascorbic acid",
-          "componente_original": "Vitamin C, total ascorbic acid",
-          "valor": 0.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Thiamin",
-          "componente_original": "Thiamin",
-          "valor": 0.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Riboflavin",
-          "componente_original": "Riboflavin",
-          "valor": 0.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Cholesterol",
-          "componente_original": "Cholesterol",
-          "valor": 0.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Fatty acids, total saturated",
-          "componente_original": "Fatty acids, total saturated",
-          "valor": 10.3,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "SFA 8:0",
-          "componente_original": "SFA 8:0",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "SFA 12:0",
-          "componente_original": "SFA 12:0",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "SFA 14:0",
-          "componente_original": "SFA 14:0",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "PUFA 22:6 n-3 (DHA)",
-          "componente_original": "PUFA 22:6 n-3 (DHA)",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "MUFA 16:1",
-          "componente_original": "MUFA 16:1",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "PUFA 20:5 n-3 (EPA)",
-          "componente_original": "PUFA 20:5 n-3 (EPA)",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "PUFA 22:5 n-3 (DPA)",
-          "componente_original": "PUFA 22:5 n-3 (DPA)",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Phytosterols",
-          "componente_original": "Phytosterols",
-          "valor": 100.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Fiber, total dietary",
-          "componente_original": "Fiber, total dietary",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Iron, Fe",
-          "componente_original": "Iron, Fe",
-          "valor": 0.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Magnesium, Mg",
-          "componente_original": "Magnesium, Mg",
-          "valor": 0.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Phosphorus, P",
-          "componente_original": "Phosphorus, P",
-          "valor": 0.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Sodium, Na",
-          "componente_original": "Sodium, Na",
-          "valor": 0.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Protein",
-          "componente_original": "Protein",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Ash",
-          "componente_original": "Ash",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Total lipid (fat)",
-          "componente_original": "Total lipid (fat)",
-          "valor": 100.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Carbohydrate, by difference",
-          "componente_original": "Carbohydrate, by difference",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Energy",
-          "componente_original": "Energy",
-          "valor": 884.0,
-          "unidade": "KCAL",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Water",
-          "componente_original": "Water",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Calcium, Ca",
-          "componente_original": "Calcium, Ca",
-          "valor": 0.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Potassium, K",
-          "componente_original": "Potassium, K",
-          "valor": 0.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Zinc, Zn",
-          "componente_original": "Zinc, Zn",
-          "valor": 0.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Niacin",
-          "componente_original": "Niacin",
-          "valor": 0.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Pantothenic acid",
-          "componente_original": "Pantothenic acid",
-          "valor": 0.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Vitamin B-6",
-          "componente_original": "Vitamin B-6",
-          "valor": 0.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Isoleucine",
-          "componente_original": "Isoleucine",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Leucine",
-          "componente_original": "Leucine",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Lysine",
-          "componente_original": "Lysine",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Cystine",
-          "componente_original": "Cystine",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Valine",
-          "componente_original": "Valine",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Arginine",
-          "componente_original": "Arginine",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Histidine",
-          "componente_original": "Histidine",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Aspartic acid",
-          "componente_original": "Aspartic acid",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Serine",
-          "componente_original": "Serine",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "SFA 4:0",
-          "componente_original": "SFA 4:0",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "SFA 6:0",
-          "componente_original": "SFA 6:0",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "SFA 10:0",
-          "componente_original": "SFA 10:0",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "SFA 16:0",
-          "componente_original": "SFA 16:0",
-          "valor": 5.9,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "SFA 18:0",
-          "componente_original": "SFA 18:0",
-          "valor": 4.5,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "MUFA 18:1",
-          "componente_original": "MUFA 18:1",
-          "valor": 19.5,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "PUFA 18:2",
-          "componente_original": "PUFA 18:2",
-          "valor": 65.7,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "PUFA 18:3",
-          "componente_original": "PUFA 18:3",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "PUFA 20:4",
-          "componente_original": "PUFA 20:4",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "PUFA 18:4",
-          "componente_original": "PUFA 18:4",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "MUFA 20:1",
-          "componente_original": "MUFA 20:1",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "MUFA 22:1",
-          "componente_original": "MUFA 22:1",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Fatty acids, total monounsaturated",
-          "componente_original": "Fatty acids, total monounsaturated",
-          "valor": 19.5,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Fatty acids, total polyunsaturated",
-          "componente_original": "Fatty acids, total polyunsaturated",
-          "valor": 65.7,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Retinol",
-          "componente_original": "Retinol",
-          "valor": 0.0,
-          "unidade": "UG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Folate, DFE",
-          "componente_original": "Folate, DFE",
-          "valor": 0.0,
-          "unidade": "UG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Vitamin E, added",
-          "componente_original": "Vitamin E, added",
-          "valor": 0.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Vitamin B-12, added",
-          "componente_original": "Vitamin B-12, added",
-          "valor": 0.0,
-          "unidade": "UG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Cryptoxanthin, beta",
-          "componente_original": "Cryptoxanthin, beta",
-          "valor": 0.0,
-          "unidade": "UG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Lycopene",
-          "componente_original": "Lycopene",
-          "valor": 0.0,
-          "unidade": "UG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Carotene, beta",
-          "componente_original": "Carotene, beta",
-          "valor": 0.0,
-          "unidade": "UG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Carotene, alpha",
-          "componente_original": "Carotene, alpha",
-          "valor": 0.0,
-          "unidade": "UG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Folate, food",
-          "componente_original": "Folate, food",
-          "valor": 0.0,
-          "unidade": "UG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Folate, total",
-          "componente_original": "Folate, total",
-          "valor": 0.0,
-          "unidade": "UG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Alcohol, ethyl",
-          "componente_original": "Alcohol, ethyl",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Vitamin E (alpha-tocopherol)",
-          "componente_original": "Vitamin E (alpha-tocopherol)",
-          "valor": 41.1,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Lutein + zeaxanthin",
-          "componente_original": "Lutein + zeaxanthin",
-          "valor": 0.0,
-          "unidade": "UG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Caffeine",
-          "componente_original": "Caffeine",
-          "valor": 0.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Theobromine",
-          "componente_original": "Theobromine",
-          "valor": 0.0,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Sugars, Total",
-          "componente_original": "Total Sugars",
-          "valor": 0.0,
-          "unidade": "G",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Vitamin D (D2 + D3)",
-          "componente_original": "Vitamin D (D2 + D3)",
-          "valor": 0.0,
-          "unidade": "UG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Selenium, Se",
-          "componente_original": "Selenium, Se",
-          "valor": 0.0,
-          "unidade": "UG",
-          "fonte_fdc_id": 171025
-        },
-        {
-          "componente": "Choline, total",
-          "componente_original": "Choline, total",
-          "valor": 0.2,
-          "unidade": "MG",
-          "fonte_fdc_id": 171025
-        }
-      ],
-      "fontes": [
-        {
-          "base": "FoodData Central (USDA)",
-          "conjunto": "SR Legacy",
-          "papel": "principal",
-          "fdc_id": 171025,
-          "ndb_number": "4506",
-          "descricao_original": "Oil, sunflower, linoleic, (approx. 65%)",
-          "link": "https://fdc.nal.usda.gov/food-details/171025/nutrients",
-          "data_consulta": "2026-12-14",
-          "licenca": "Domínio público (USDA)"
-        }
-      ]
-    },
-    {
-      "id": "ING-0092",
       "nome": "Acerola",
       "categoria": "fruta",
       "descricao_original": "Acerola, (west indian cherry), raw",
@@ -65023,7 +64378,7 @@
       ]
     },
     {
-      "id": "ING-0093",
+      "id": "ING-0092",
       "nome": "Maçã",
       "categoria": "fruta",
       "descricao_original": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
@@ -65773,7 +65128,7 @@
       ]
     },
     {
-      "id": "ING-0094",
+      "id": "ING-0093",
       "nome": "Abacate",
       "categoria": "fruta",
       "descricao_original": "Avocados, raw, California",
@@ -66593,7 +65948,7 @@
       ]
     },
     {
-      "id": "ING-0095",
+      "id": "ING-0094",
       "nome": "Banana",
       "categoria": "fruta",
       "descricao_original": "Bananas, ripe and slightly ripe, raw",
@@ -67480,7 +66835,7 @@
       ]
     },
     {
-      "id": "ING-0096",
+      "id": "ING-0095",
       "nome": "Amora",
       "categoria": "fruta",
       "descricao_original": "Blackberries, raw",
@@ -68136,7 +67491,7 @@
       ]
     },
     {
-      "id": "ING-0097",
+      "id": "ING-0096",
       "nome": "Mirtilo",
       "categoria": "fruta",
       "descricao_original": "Blueberries, raw",
@@ -68939,7 +68294,7 @@
       ]
     },
     {
-      "id": "ING-0098",
+      "id": "ING-0097",
       "nome": "Carambola",
       "categoria": "fruta",
       "descricao_original": "Carambola, (starfruit), raw",
@@ -69584,7 +68939,7 @@
       ]
     },
     {
-      "id": "ING-0099",
+      "id": "ING-0098",
       "nome": "Cereja",
       "categoria": "fruta",
       "descricao_original": "Cherries, sweet, dark red, raw",
@@ -70429,7 +69784,7 @@
       ]
     },
     {
-      "id": "ING-0100",
+      "id": "ING-0099",
       "nome": "Figo",
       "categoria": "fruta",
       "descricao_original": "Figs, raw",
@@ -71088,7 +70443,7 @@
       ]
     },
     {
-      "id": "ING-0101",
+      "id": "ING-0100",
       "nome": "Uva",
       "categoria": "fruta",
       "descricao_original": "Grapes, red or green (European type, such as Thompson seedless), raw",
@@ -71908,7 +71263,7 @@
       ]
     },
     {
-      "id": "ING-0102",
+      "id": "ING-0101",
       "nome": "Goiaba",
       "categoria": "fruta",
       "descricao_original": "Guavas, common, raw",
@@ -72553,7 +71908,7 @@
       ]
     },
     {
-      "id": "ING-0103",
+      "id": "ING-0102",
       "nome": "Jaca",
       "categoria": "fruta",
       "descricao_original": "Jackfruit, raw",
@@ -73429,7 +72784,7 @@
       ]
     },
     {
-      "id": "ING-0104",
+      "id": "ING-0103",
       "nome": "Kiwi",
       "categoria": "fruta",
       "descricao_original": "Kiwifruit, green, raw",
@@ -74235,7 +73590,7 @@
       ]
     },
     {
-      "id": "ING-0105",
+      "id": "ING-0104",
       "nome": "Limão",
       "categoria": "fruta",
       "descricao_original": "Lemons, raw, without peel",
@@ -74761,7 +74116,7 @@
       ]
     },
     {
-      "id": "ING-0106",
+      "id": "ING-0105",
       "nome": "Raspas de limão",
       "categoria": "aroma/especiaria",
       "descricao_original": "Lemon peel, raw",
@@ -75287,7 +74642,7 @@
       ]
     },
     {
-      "id": "ING-0107",
+      "id": "ING-0106",
       "nome": "Manga",
       "categoria": "fruta",
       "descricao_original": "Mangos, raw",
@@ -76023,7 +75378,7 @@
       ]
     },
     {
-      "id": "ING-0108",
+      "id": "ING-0107",
       "nome": "Melão cantalupo",
       "categoria": "fruta",
       "descricao_original": "Melons, cantaloupe, raw",
@@ -76840,7 +76195,7 @@
       ]
     },
     {
-      "id": "ING-0109",
+      "id": "ING-0108",
       "nome": "Laranja",
       "categoria": "fruta",
       "descricao_original": "Oranges, raw, navels",
@@ -77517,7 +76872,7 @@
       ]
     },
     {
-      "id": "ING-0110",
+      "id": "ING-0109",
       "nome": "Raspas de laranja",
       "categoria": "aroma/especiaria",
       "descricao_original": "Orange peel, raw",
@@ -77959,7 +77314,7 @@
       ]
     },
     {
-      "id": "ING-0111",
+      "id": "ING-0110",
       "nome": "Mamão",
       "categoria": "fruta",
       "descricao_original": "Papayas, raw",
@@ -78702,7 +78057,7 @@
       ]
     },
     {
-      "id": "ING-0112",
+      "id": "ING-0111",
       "nome": "Maracujá",
       "categoria": "fruta",
       "descricao_original": "Passion-fruit, (granadilla), purple, raw",
@@ -79214,7 +78569,7 @@
       ]
     },
     {
-      "id": "ING-0113",
+      "id": "ING-0112",
       "nome": "Pêssego",
       "categoria": "fruta",
       "descricao_original": "Peaches, yellow, raw",
@@ -80031,7 +79386,7 @@
       ]
     },
     {
-      "id": "ING-0114",
+      "id": "ING-0113",
       "nome": "Pera",
       "categoria": "fruta",
       "descricao_original": "Pears, raw",
@@ -80802,7 +80157,7 @@
       ]
     },
     {
-      "id": "ING-0115",
+      "id": "ING-0114",
       "nome": "Abacaxi",
       "categoria": "fruta",
       "descricao_original": "Pineapple, raw",
@@ -81647,7 +81002,7 @@
       ]
     },
     {
-      "id": "ING-0116",
+      "id": "ING-0115",
       "nome": "Pitanga",
       "categoria": "fruta",
       "descricao_original": "Pitanga, (surinam-cherry), raw",
@@ -81830,7 +81185,7 @@
       ]
     },
     {
-      "id": "ING-0117",
+      "id": "ING-0116",
       "nome": "Ameixa",
       "categoria": "fruta",
       "descricao_original": "Plums, raw",
@@ -82601,7 +81956,7 @@
       ]
     },
     {
-      "id": "ING-0118",
+      "id": "ING-0117",
       "nome": "Uva-passa",
       "categoria": "fruta",
       "descricao_original": "Raisins, dark, seedless",
@@ -83376,7 +82731,7 @@
       ]
     },
     {
-      "id": "ING-0119",
+      "id": "ING-0118",
       "nome": "Framboesa",
       "categoria": "fruta",
       "descricao_original": "Raspberries, raw",
@@ -84088,7 +83443,7 @@
       ]
     },
     {
-      "id": "ING-0120",
+      "id": "ING-0119",
       "nome": "Graviola",
       "categoria": "fruta",
       "descricao_original": "Soursop, raw",
@@ -84628,7 +83983,7 @@
       ]
     },
     {
-      "id": "ING-0121",
+      "id": "ING-0120",
       "nome": "Morango",
       "categoria": "fruta",
       "descricao_original": "Strawberries, raw",
@@ -85480,7 +84835,7 @@
       ]
     },
     {
-      "id": "ING-0122",
+      "id": "ING-0121",
       "nome": "Tamarindo",
       "categoria": "fruta",
       "descricao_original": "Tamarinds, raw",
@@ -86020,7 +85375,7 @@
       ]
     },
     {
-      "id": "ING-0123",
+      "id": "ING-0122",
       "nome": "Melancia",
       "categoria": "fruta",
       "descricao_original": "Watermelon, raw",
@@ -86798,7 +86153,7 @@
       ]
     },
     {
-      "id": "ING-0124",
+      "id": "ING-0123",
       "nome": "Tâmara",
       "categoria": "fruta",
       "descricao_original": "Dates, medjool",
@@ -87282,7 +86637,7 @@
       ]
     },
     {
-      "id": "ING-0125",
+      "id": "ING-0124",
       "nome": "Maçã fuji",
       "categoria": "fruta",
       "descricao_original": "Apples, fuji, with skin, raw",
