@@ -1,11 +1,663 @@
 {
   "descricao": "Ingredientes básicos extraídos do FoodData Central",
   "regra_de_juncao": "Foundation e SR Legacy unidos pelo ndb_number; em caso de divergência prevalece o Foundation; componentes só do SR Legacy são acrescentados.",
-  "gerado_em": "2026-12-12",
-  "total": 120,
+  "gerado_em": "2026-12-14",
+  "total": 125,
   "ingredientes": [
     {
       "id": "ING-0001",
+      "nome": "Óleo de girassol",
+      "categoria": "gordura",
+      "descricao_original": "Oil, sunflower",
+      "base_composicao": "100 g",
+      "composicao": [
+        {
+          "componente": "PUFA 22:5 n-3 (DPA)",
+          "componente_original": "PUFA 22:5 n-3 (DPA)",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "TFA 14:1 t",
+          "componente_original": "TFA 14:1 t",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 22:4",
+          "componente_original": "PUFA 22:4",
+          "valor": 0.000625,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Delta-7-Stigmastenol",
+          "componente_original": "Delta-7-Stigmastenol",
+          "valor": 59.1,
+          "unidade": "MG",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Stigmasterol",
+          "componente_original": "Stigmasterol",
+          "valor": 29.2,
+          "unidade": "MG",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Stigmastadiene",
+          "componente_original": "Stigmastadiene",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Campesterol",
+          "componente_original": "Campesterol",
+          "valor": 33.9,
+          "unidade": "MG",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 20:3 n-9",
+          "componente_original": "PUFA 20:3 n-9",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Brassicasterol",
+          "componente_original": "Brassicasterol",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Beta-sitosterol",
+          "componente_original": "Beta-sitosterol",
+          "valor": 205.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Campestanol",
+          "componente_original": "Campestanol",
+          "valor": 0.0422,
+          "unidade": "MG",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Fatty acids, total monounsaturated",
+          "componente_original": "Fatty acids, total monounsaturated",
+          "valor": 63.4,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Fatty acids, total polyunsaturated",
+          "componente_original": "Fatty acids, total polyunsaturated",
+          "valor": 20.7,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Beta-sitostanol",
+          "componente_original": "Beta-sitostanol",
+          "valor": 3.36,
+          "unidade": "MG",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Delta-5-avenasterol",
+          "componente_original": "Delta-5-avenasterol",
+          "valor": 11.4,
+          "unidade": "MG",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "SFA 15:0",
+          "componente_original": "SFA 15:0",
+          "valor": 0.0182,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "SFA 17:0",
+          "componente_original": "SFA 17:0",
+          "valor": 0.0286,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "SFA 24:0",
+          "componente_original": "SFA 24:0",
+          "valor": 0.31,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "TFA 16:1 t",
+          "componente_original": "TFA 16:1 t",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "TFA 18:1 t",
+          "componente_original": "TFA 18:1 t",
+          "valor": 0.0349,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "TFA 22:1 t",
+          "componente_original": "TFA 22:1 t",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "TFA 18:2 t not further defined",
+          "componente_original": "TFA 18:2 t not further defined",
+          "valor": 0.0824,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Vitamin K (Menaquinone-4)",
+          "componente_original": "Vitamin K (Menaquinone-4)",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 18:2 CLAs",
+          "componente_original": "PUFA 18:2 CLAs",
+          "valor": 0.029,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "MUFA 24:1 c",
+          "componente_original": "MUFA 24:1 c",
+          "valor": 0.0116,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Vitamin K (Dihydrophylloquinone)",
+          "componente_original": "Vitamin K (Dihydrophylloquinone)",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 20:2 n-6 c,c",
+          "componente_original": "PUFA 20:2 n-6 c,c",
+          "valor": 0.00488,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "MUFA 16:1 c",
+          "componente_original": "MUFA 16:1 c",
+          "valor": 0.122,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "MUFA 18:1 c",
+          "componente_original": "MUFA 18:1 c",
+          "valor": 62.9,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 18:2 n-6 c,c",
+          "componente_original": "PUFA 18:2 n-6 c,c",
+          "valor": 20.5,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 18:3 n-6 c,c,c",
+          "componente_original": "PUFA 18:3 n-6 c,c,c",
+          "valor": 0.000125,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "MUFA 17:1",
+          "componente_original": "MUFA 17:1",
+          "valor": 0.0391,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "MUFA 15:1",
+          "componente_original": "MUFA 15:1",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 22:2",
+          "componente_original": "PUFA 22:2",
+          "valor": 0.000625,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "SFA 11:0",
+          "componente_original": "SFA 11:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "SFA 5:0",
+          "componente_original": "SFA 5:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "SFA 7:0",
+          "componente_original": "SFA 7:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "SFA 9:0",
+          "componente_original": "SFA 9:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Vitamin E (alpha-tocopherol)",
+          "componente_original": "Vitamin E (alpha-tocopherol)",
+          "valor": 68.5,
+          "unidade": "MG",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "SFA 21:0",
+          "componente_original": "SFA 21:0",
+          "valor": 0.0129,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "SFA 23:0",
+          "componente_original": "SFA 23:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "MUFA 12:1",
+          "componente_original": "MUFA 12:1",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "MUFA 14:1 c",
+          "componente_original": "MUFA 14:1 c",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "MUFA 20:1 c",
+          "componente_original": "MUFA 20:1 c",
+          "valor": 0.256,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "TFA 20:1 t",
+          "componente_original": "TFA 20:1 t",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "MUFA 22:1 n-9",
+          "componente_original": "MUFA 22:1 n-9",
+          "valor": 0.006,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "MUFA 22:1 n-11",
+          "componente_original": "MUFA 22:1 n-11",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "TFA 18:3 t",
+          "componente_original": "TFA 18:3 t",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Tocopherol, beta",
+          "componente_original": "Tocopherol, beta",
+          "valor": 2.54,
+          "unidade": "MG",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 22:3",
+          "componente_original": "PUFA 22:3",
+          "valor": 0.00419,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Tocopherol, gamma",
+          "componente_original": "Tocopherol, gamma",
+          "valor": 0.926,
+          "unidade": "MG",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Tocopherol, delta",
+          "componente_original": "Tocopherol, delta",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Tocotrienol, alpha",
+          "componente_original": "Tocotrienol, alpha",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Tocotrienol, beta",
+          "componente_original": "Tocotrienol, beta",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Fatty acids, total trans",
+          "componente_original": "Fatty acids, total trans",
+          "valor": 0.116,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Fatty acids, total saturated",
+          "componente_original": "Fatty acids, total saturated",
+          "valor": 8.99,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Tocotrienol, gamma",
+          "componente_original": "Tocotrienol, gamma",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "SFA 4:0",
+          "componente_original": "SFA 4:0",
+          "valor": 0.00425,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Tocotrienol, delta",
+          "componente_original": "Tocotrienol, delta",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "SFA 6:0",
+          "componente_original": "SFA 6:0",
+          "valor": 0.000125,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "SFA 8:0",
+          "componente_original": "SFA 8:0",
+          "valor": 0.00138,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "SFA 10:0",
+          "componente_original": "SFA 10:0",
+          "valor": 0.00544,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "SFA 12:0",
+          "componente_original": "SFA 12:0",
+          "valor": 0.0035,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "SFA 14:0",
+          "componente_original": "SFA 14:0",
+          "valor": 0.0489,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "SFA 16:0",
+          "componente_original": "SFA 16:0",
+          "valor": 4.48,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "SFA 18:0",
+          "componente_original": "SFA 18:0",
+          "valor": 2.99,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "SFA 20:0",
+          "componente_original": "SFA 20:0",
+          "valor": 0.274,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 20:4",
+          "componente_original": "PUFA 20:4",
+          "valor": 0.00238,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 22:6 n-3 (DHA)",
+          "componente_original": "PUFA 22:6 n-3 (DHA)",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "SFA 22:0",
+          "componente_original": "SFA 22:0",
+          "valor": 0.82,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 18:3 n-3 c,c,c (ALA)",
+          "componente_original": "PUFA 18:3 n-3 c,c,c (ALA)",
+          "valor": 0.163,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 18:4",
+          "componente_original": "PUFA 18:4",
+          "valor": 0.000125,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 20:3 n-3",
+          "componente_original": "PUFA 20:3 n-3",
+          "valor": 0.000125,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 20:5 n-3 (EPA)",
+          "componente_original": "PUFA 20:5 n-3 (EPA)",
+          "valor": 0.00238,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 20:3 n-6",
+          "componente_original": "PUFA 20:3 n-6",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Total fat (NLEA)",
+          "componente_original": "Total fat (NLEA)",
+          "valor": 93.2,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "MUFA 22:1 c",
+          "componente_original": "MUFA 22:1 c",
+          "valor": 0.006,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Fatty acids, total trans-monoenoic",
+          "componente_original": "Fatty acids, total trans-monoenoic",
+          "valor": 0.0349,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Fatty acids, total trans-polyenoic",
+          "componente_original": "Fatty acids, total trans-polyenoic",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "MUFA 17:1 c",
+          "componente_original": "MUFA 17:1 c",
+          "valor": 0.0391,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 18:2 c",
+          "componente_original": "PUFA 18:2 c",
+          "valor": 20.6,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "TFA 18:2 t",
+          "componente_original": "TFA 18:2 t",
+          "valor": 0.0824,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 18:3 c",
+          "componente_original": "PUFA 18:3 c",
+          "valor": 0.163,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 20:3 c",
+          "componente_original": "PUFA 20:3 c",
+          "valor": 0.000125,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 20:4c",
+          "componente_original": "PUFA 20:4c",
+          "valor": 0.00238,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 20:5c",
+          "componente_original": "PUFA 20:5c",
+          "valor": 0.00238,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 22:5 c",
+          "componente_original": "PUFA 22:5 c",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 22:6 c",
+          "componente_original": "PUFA 22:6 c",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "PUFA 20:2 c",
+          "componente_original": "PUFA 20:2 c",
+          "valor": 0.00488,
+          "unidade": "G",
+          "fonte_fdc_id": 1750349
+        },
+        {
+          "componente": "Vitamin K (phylloquinone)",
+          "componente_original": "Vitamin K (phylloquinone)",
+          "valor": 6.92,
+          "unidade": "UG",
+          "fonte_fdc_id": 1750349
+        }
+      ],
+      "fontes": [
+        {
+          "base": "FoodData Central (USDA)",
+          "conjunto": "Foundation",
+          "papel": "principal",
+          "fdc_id": 1750349,
+          "ndb_number": "100262",
+          "descricao_original": "Oil, sunflower",
+          "link": "https://fdc.nal.usda.gov/food-details/1750349/nutrients",
+          "data_consulta": "2026-12-14",
+          "licenca": "Domínio público (USDA)"
+        }
+      ]
+    },
+    {
+      "id": "ING-0002",
       "nome": "Aveia em flocos",
       "categoria": "amido/cereal",
       "descricao_original": "Oats, whole grain, steel cut",
@@ -224,13 +876,13 @@
           "ndb_number": "100282",
           "descricao_original": "Oats, whole grain, steel cut",
           "link": "https://fdc.nal.usda.gov/food-details/2346397/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0002",
+      "id": "ING-0003",
       "nome": "Castanha-do-pará",
       "categoria": "castanha/semente",
       "descricao_original": "Nuts, brazilnuts, raw",
@@ -379,13 +1031,13 @@
           "ndb_number": "100294",
           "descricao_original": "Nuts, brazilnuts, raw",
           "link": "https://fdc.nal.usda.gov/food-details/2515373/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0003",
+      "id": "ING-0004",
       "nome": "Manga Ataulfo",
       "categoria": "fruta",
       "descricao_original": "Mango, Ataulfo, peeled, raw",
@@ -590,13 +1242,13 @@
           "ndb_number": "100360",
           "descricao_original": "Mango, Ataulfo, peeled, raw",
           "link": "https://fdc.nal.usda.gov/food-details/2710834/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0004",
+      "id": "ING-0005",
       "nome": "Queijo cottage",
       "categoria": "base láctea",
       "descricao_original": "Cheese, cottage, creamed, large or small curd",
@@ -1382,13 +2034,13 @@
           "ndb_number": "1012",
           "descricao_original": "Cheese, cottage, creamed, large or small curd",
           "link": "https://fdc.nal.usda.gov/food-details/172179/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0005",
+      "id": "ING-0006",
       "nome": "Queijo cottage desnatado",
       "categoria": "base láctea",
       "descricao_original": "Cheese, cottage, nonfat, uncreamed, dry, large or small curd",
@@ -2209,13 +2861,13 @@
           "ndb_number": "1014",
           "descricao_original": "Cheese, cottage, nonfat, uncreamed, dry, large or small curd",
           "link": "https://fdc.nal.usda.gov/food-details/172181/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0006",
+      "id": "ING-0007",
       "nome": "Cream cheese",
       "categoria": "base láctea",
       "descricao_original": "Cream cheese, full fat, block",
@@ -3232,7 +3884,7 @@
           "ndb_number": "1017",
           "descricao_original": "Cream cheese, full fat, block",
           "link": "https://fdc.nal.usda.gov/food-details/2346385/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -3243,13 +3895,13 @@
           "ndb_number": "1017",
           "descricao_original": "Cheese, cream",
           "link": "https://fdc.nal.usda.gov/food-details/173418/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0007",
+      "id": "ING-0008",
       "nome": "Ricota",
       "categoria": "base láctea",
       "descricao_original": "Cheese, ricotta, whole milk",
@@ -4301,7 +4953,7 @@
           "ndb_number": "1036",
           "descricao_original": "Cheese, ricotta, whole milk",
           "link": "https://fdc.nal.usda.gov/food-details/746766/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -4312,13 +4964,13 @@
           "ndb_number": "1036",
           "descricao_original": "Cheese, ricotta, whole milk",
           "link": "https://fdc.nal.usda.gov/food-details/170851/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0008",
+      "id": "ING-0009",
       "nome": "Creme de leite leve",
       "categoria": "base láctea",
       "descricao_original": "Cream, fluid, light whipping",
@@ -4971,13 +5623,13 @@
           "ndb_number": "1052",
           "descricao_original": "Cream, fluid, light whipping",
           "link": "https://fdc.nal.usda.gov/food-details/170858/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0009",
+      "id": "ING-0010",
       "nome": "Creme de leite",
       "categoria": "base láctea",
       "descricao_original": "Cream, heavy",
@@ -5987,7 +6639,7 @@
           "ndb_number": "1053",
           "descricao_original": "Cream, heavy",
           "link": "https://fdc.nal.usda.gov/food-details/2346386/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -5998,13 +6650,13 @@
           "ndb_number": "1053",
           "descricao_original": "Cream, fluid, heavy whipping",
           "link": "https://fdc.nal.usda.gov/food-details/170859/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0010",
+      "id": "ING-0011",
       "nome": "Chantilly (creme batido)",
       "categoria": "base láctea",
       "descricao_original": "Cream, whipped, cream topping, pressurized",
@@ -6657,13 +7309,13 @@
           "ndb_number": "1054",
           "descricao_original": "Cream, whipped, cream topping, pressurized",
           "link": "https://fdc.nal.usda.gov/food-details/170860/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0011",
+      "id": "ING-0012",
       "nome": "Creme azedo (sour cream)",
       "categoria": "base láctea",
       "descricao_original": "Cream, sour, full fat",
@@ -7659,7 +8311,7 @@
           "ndb_number": "1056",
           "descricao_original": "Cream, sour, full fat",
           "link": "https://fdc.nal.usda.gov/food-details/2346387/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -7670,13 +8322,13 @@
           "ndb_number": "1056",
           "descricao_original": "Cream, sour, cultured",
           "link": "https://fdc.nal.usda.gov/food-details/171257/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0012",
+      "id": "ING-0013",
       "nome": "Leite integral",
       "categoria": "base láctea",
       "descricao_original": "Milk, whole, 3.25% milkfat, with added vitamin D",
@@ -8959,7 +9611,7 @@
           "ndb_number": "1077",
           "descricao_original": "Milk, whole, 3.25% milkfat, with added vitamin D",
           "link": "https://fdc.nal.usda.gov/food-details/746782/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -8970,13 +9622,13 @@
           "ndb_number": "1077",
           "descricao_original": "Milk, whole, 3.25% milkfat, with added vitamin D",
           "link": "https://fdc.nal.usda.gov/food-details/171265/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0013",
+      "id": "ING-0014",
       "nome": "Leite semidesnatado",
       "categoria": "base láctea",
       "descricao_original": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
@@ -10294,7 +10946,7 @@
           "ndb_number": "1079",
           "descricao_original": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
           "link": "https://fdc.nal.usda.gov/food-details/746778/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -10305,13 +10957,13 @@
           "ndb_number": "1079",
           "descricao_original": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
           "link": "https://fdc.nal.usda.gov/food-details/171267/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0014",
+      "id": "ING-0015",
       "nome": "Leite desnatado",
       "categoria": "base láctea",
       "descricao_original": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
@@ -11580,7 +12232,7 @@
           "ndb_number": "1085",
           "descricao_original": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
           "link": "https://fdc.nal.usda.gov/food-details/746776/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -11591,13 +12243,13 @@
           "ndb_number": "1085",
           "descricao_original": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
           "link": "https://fdc.nal.usda.gov/food-details/171269/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0015",
+      "id": "ING-0016",
       "nome": "Leitelho (buttermilk)",
       "categoria": "base láctea",
       "descricao_original": "Milk, buttermilk, fluid, cultured, lowfat",
@@ -12299,13 +12951,13 @@
           "ndb_number": "1088",
           "descricao_original": "Milk, buttermilk, fluid, cultured, lowfat",
           "link": "https://fdc.nal.usda.gov/food-details/170874/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0016",
+      "id": "ING-0017",
       "nome": "Leite em pó integral",
       "categoria": "base láctea",
       "descricao_original": "Milk, dry, whole, with added vitamin D",
@@ -12951,13 +13603,13 @@
           "ndb_number": "1090",
           "descricao_original": "Milk, dry, whole, with added vitamin D",
           "link": "https://fdc.nal.usda.gov/food-details/170876/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0017",
+      "id": "ING-0018",
       "nome": "Leite em pó desnatado",
       "categoria": "base láctea",
       "descricao_original": "Milk, dry, nonfat, instant, with added vitamin A and vitamin D",
@@ -13603,13 +14255,13 @@
           "ndb_number": "1092",
           "descricao_original": "Milk, dry, nonfat, instant, with added vitamin A and vitamin D",
           "link": "https://fdc.nal.usda.gov/food-details/171272/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0018",
+      "id": "ING-0019",
       "nome": "Leite condensado",
       "categoria": "base láctea",
       "descricao_original": "Sweetened condensed milk",
@@ -14661,7 +15313,7 @@
           "ndb_number": "1095",
           "descricao_original": "Sweetened condensed milk",
           "link": "https://fdc.nal.usda.gov/food-details/2758990/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -14672,13 +15324,13 @@
           "ndb_number": "1095",
           "descricao_original": "Milk, canned, condensed, sweetened",
           "link": "https://fdc.nal.usda.gov/food-details/171275/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0019",
+      "id": "ING-0020",
       "nome": "Leite evaporado",
       "categoria": "base láctea",
       "descricao_original": "Milk, canned, evaporated, with added vitamin D and without added vitamin A",
@@ -15373,13 +16025,13 @@
           "ndb_number": "1096",
           "descricao_original": "Milk, canned, evaporated, with added vitamin D and without added vitamin A",
           "link": "https://fdc.nal.usda.gov/food-details/171276/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0020",
+      "id": "ING-0021",
       "nome": "Leite de cabra",
       "categoria": "base láctea",
       "descricao_original": "Milk, goat, fluid, with added vitamin D",
@@ -16025,13 +16677,13 @@
           "ndb_number": "1106",
           "descricao_original": "Milk, goat, fluid, with added vitamin D",
           "link": "https://fdc.nal.usda.gov/food-details/171278/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0021",
+      "id": "ING-0022",
       "nome": "Soro de leite em pó",
       "categoria": "base láctea",
       "descricao_original": "Whey, sweet, dried",
@@ -16670,13 +17322,13 @@
           "ndb_number": "1115",
           "descricao_original": "Whey, sweet, dried",
           "link": "https://fdc.nal.usda.gov/food-details/171283/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0022",
+      "id": "ING-0023",
       "nome": "Raiz de chicória",
       "categoria": "fibra",
       "descricao_original": "Chicory roots, raw",
@@ -17014,13 +17666,13 @@
           "ndb_number": "11154",
           "descricao_original": "Chicory roots, raw",
           "link": "https://fdc.nal.usda.gov/food-details/169993/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0023",
+      "id": "ING-0024",
       "nome": "Iogurte natural integral",
       "categoria": "base láctea",
       "descricao_original": "Yogurt, plain, whole milk",
@@ -17792,7 +18444,7 @@
           "ndb_number": "1116",
           "descricao_original": "Yogurt, plain, whole milk",
           "link": "https://fdc.nal.usda.gov/food-details/2259793/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -17803,13 +18455,13 @@
           "ndb_number": "1116",
           "descricao_original": "Yogurt, plain, whole milk",
           "link": "https://fdc.nal.usda.gov/food-details/171284/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0024",
+      "id": "ING-0025",
       "nome": "Iogurte natural desnatado",
       "categoria": "base láctea",
       "descricao_original": "Yogurt, plain, skim milk",
@@ -18455,13 +19107,13 @@
           "ndb_number": "1118",
           "descricao_original": "Yogurt, plain, skim milk",
           "link": "https://fdc.nal.usda.gov/food-details/170887/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0025",
+      "id": "ING-0026",
       "nome": "Gengibre fresco",
       "categoria": "aroma/especiaria",
       "descricao_original": "Ginger root, raw",
@@ -19114,13 +19766,13 @@
           "ndb_number": "11216",
           "descricao_original": "Ginger root, raw",
           "link": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0026",
+      "id": "ING-0027",
       "nome": "Tupinambo (alcachofra-de-jerusalém)",
       "categoria": "fibra",
       "descricao_original": "Jerusalem-artichokes, raw",
@@ -19640,13 +20292,13 @@
           "ndb_number": "11226",
           "descricao_original": "Jerusalem-artichokes, raw",
           "link": "https://fdc.nal.usda.gov/food-details/169236/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0027",
+      "id": "ING-0028",
       "nome": "Ovo inteiro",
       "categoria": "ovo",
       "descricao_original": "Egg, whole, raw, fresh",
@@ -20600,13 +21252,13 @@
           "ndb_number": "1123",
           "descricao_original": "Egg, whole, raw, fresh",
           "link": "https://fdc.nal.usda.gov/food-details/171287/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0028",
+      "id": "ING-0029",
       "nome": "Clara de ovo",
       "categoria": "ovo",
       "descricao_original": "Egg, white, raw, fresh",
@@ -21301,13 +21953,13 @@
           "ndb_number": "1124",
           "descricao_original": "Egg, white, raw, fresh",
           "link": "https://fdc.nal.usda.gov/food-details/172183/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0029",
+      "id": "ING-0030",
       "nome": "Gema de ovo",
       "categoria": "ovo",
       "descricao_original": "Egg, yolk, raw, fresh",
@@ -22100,13 +22752,13 @@
           "ndb_number": "1125",
           "descricao_original": "Egg, yolk, raw, fresh",
           "link": "https://fdc.nal.usda.gov/food-details/172184/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0030",
+      "id": "ING-0031",
       "nome": "Manteiga",
       "categoria": "base láctea",
       "descricao_original": "Butter, stick, unsalted",
@@ -22906,7 +23558,7 @@
           "ndb_number": "1145",
           "descricao_original": "Butter, stick, unsalted",
           "link": "https://fdc.nal.usda.gov/food-details/789828/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -22917,13 +23569,13 @@
           "ndb_number": "1145",
           "descricao_original": "Butter, without salt",
           "link": "https://fdc.nal.usda.gov/food-details/173430/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0031",
+      "id": "ING-0032",
       "nome": "Ágar",
       "categoria": "agente tecnológico",
       "descricao_original": "Seaweed, agar, dried",
@@ -23443,13 +24095,13 @@
           "ndb_number": "11663",
           "descricao_original": "Seaweed, agar, dried",
           "link": "https://fdc.nal.usda.gov/food-details/170090/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0032",
+      "id": "ING-0033",
       "nome": "Clara de ovo em pó",
       "categoria": "ovo",
       "descricao_original": "Egg, white, dried",
@@ -24123,7 +24775,7 @@
           "ndb_number": "1173",
           "descricao_original": "Egg, white, dried",
           "link": "https://fdc.nal.usda.gov/food-details/323793/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -24134,13 +24786,13 @@
           "ndb_number": "1173",
           "descricao_original": "Egg, white, dried",
           "link": "https://fdc.nal.usda.gov/food-details/172204/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0033",
+      "id": "ING-0034",
       "nome": "Chia",
       "categoria": "fibra",
       "descricao_original": "Chia seeds, dry, raw",
@@ -24660,7 +25312,7 @@
           "ndb_number": "12006",
           "descricao_original": "Chia seeds, dry, raw",
           "link": "https://fdc.nal.usda.gov/food-details/2710819/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -24671,13 +25323,13 @@
           "ndb_number": "12006",
           "descricao_original": "Seeds, chia seeds, dried",
           "link": "https://fdc.nal.usda.gov/food-details/170554/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0034",
+      "id": "ING-0035",
       "nome": "Semente de abóbora",
       "categoria": "castanha/semente",
       "descricao_original": "Seeds, pumpkin and squash seed kernels, dried",
@@ -25624,13 +26276,13 @@
           "ndb_number": "12014",
           "descricao_original": "Seeds, pumpkin and squash seed kernels, dried",
           "link": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0035",
+      "id": "ING-0036",
       "nome": "Gergelim",
       "categoria": "castanha/semente",
       "descricao_original": "Seeds, sesame seeds, whole, dried",
@@ -26276,13 +26928,13 @@
           "ndb_number": "12023",
           "descricao_original": "Seeds, sesame seeds, whole, dried",
           "link": "https://fdc.nal.usda.gov/food-details/170150/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0036",
+      "id": "ING-0037",
       "nome": "Semente de girassol",
       "categoria": "castanha/semente",
       "descricao_original": "Seeds, sunflower seed kernels, dried",
@@ -27075,13 +27727,13 @@
           "ndb_number": "12036",
           "descricao_original": "Seeds, sunflower seed kernels, dried",
           "link": "https://fdc.nal.usda.gov/food-details/170562/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0037",
+      "id": "ING-0038",
       "nome": "Amêndoa",
       "categoria": "castanha/semente",
       "descricao_original": "Nuts, almonds, whole, raw",
@@ -28049,7 +28701,7 @@
           "ndb_number": "12061",
           "descricao_original": "Nuts, almonds, whole, raw",
           "link": "https://fdc.nal.usda.gov/food-details/2346393/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -28060,13 +28712,13 @@
           "ndb_number": "12061",
           "descricao_original": "Nuts, almonds",
           "link": "https://fdc.nal.usda.gov/food-details/170567/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0038",
+      "id": "ING-0039",
       "nome": "Castanha de caju",
       "categoria": "castanha/semente",
       "descricao_original": "Nuts, cashew nuts, raw",
@@ -28873,7 +29525,7 @@
           "ndb_number": "12087",
           "descricao_original": "Nuts, cashew nuts, raw",
           "link": "https://fdc.nal.usda.gov/food-details/2515374/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -28884,13 +29536,13 @@
           "ndb_number": "12087",
           "descricao_original": "Nuts, cashew nuts, raw",
           "link": "https://fdc.nal.usda.gov/food-details/170162/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0039",
+      "id": "ING-0040",
       "nome": "Coco (polpa)",
       "categoria": "fruta",
       "descricao_original": "Nuts, coconut meat, raw",
@@ -29571,13 +30223,13 @@
           "ndb_number": "12104",
           "descricao_original": "Nuts, coconut meat, raw",
           "link": "https://fdc.nal.usda.gov/food-details/170169/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0040",
+      "id": "ING-0041",
       "nome": "Coco ralado",
       "categoria": "fruta",
       "descricao_original": "Nuts, coconut meat, dried (desiccated), not sweetened",
@@ -30216,13 +30868,13 @@
           "ndb_number": "12108",
           "descricao_original": "Nuts, coconut meat, dried (desiccated), not sweetened",
           "link": "https://fdc.nal.usda.gov/food-details/170170/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0041",
+      "id": "ING-0042",
       "nome": "Leite de coco",
       "categoria": "fruta",
       "descricao_original": "Nuts, coconut milk, raw (liquid expressed from grated meat and water)",
@@ -30868,13 +31520,13 @@
           "ndb_number": "12117",
           "descricao_original": "Nuts, coconut milk, raw (liquid expressed from grated meat and water)",
           "link": "https://fdc.nal.usda.gov/food-details/170172/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0042",
+      "id": "ING-0043",
       "nome": "Avelã",
       "categoria": "castanha/semente",
       "descricao_original": "Nuts, hazelnuts or filberts, raw",
@@ -31702,7 +32354,7 @@
           "ndb_number": "12120",
           "descricao_original": "Nuts, hazelnuts or filberts, raw",
           "link": "https://fdc.nal.usda.gov/food-details/2515375/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -31713,13 +32365,13 @@
           "ndb_number": "12120",
           "descricao_original": "Nuts, hazelnuts or filberts",
           "link": "https://fdc.nal.usda.gov/food-details/170581/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0043",
+      "id": "ING-0044",
       "nome": "Macadâmia",
       "categoria": "castanha/semente",
       "descricao_original": "Nuts, macadamia nuts, raw",
@@ -32477,7 +33129,7 @@
           "ndb_number": "12131",
           "descricao_original": "Nuts, macadamia nuts, raw",
           "link": "https://fdc.nal.usda.gov/food-details/2515378/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -32488,13 +33140,13 @@
           "ndb_number": "12131",
           "descricao_original": "Nuts, macadamia nuts, raw",
           "link": "https://fdc.nal.usda.gov/food-details/170178/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0044",
+      "id": "ING-0045",
       "nome": "Pistache",
       "categoria": "castanha/semente",
       "descricao_original": "Nuts, pistachio nuts, raw",
@@ -33308,7 +33960,7 @@
           "ndb_number": "12151",
           "descricao_original": "Nuts, pistachio nuts, raw",
           "link": "https://fdc.nal.usda.gov/food-details/2515379/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -33319,13 +33971,13 @@
           "ndb_number": "12151",
           "descricao_original": "Nuts, pistachio nuts, raw",
           "link": "https://fdc.nal.usda.gov/food-details/170184/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0045",
+      "id": "ING-0046",
       "nome": "Nozes",
       "categoria": "castanha/semente",
       "descricao_original": "Nuts, walnuts, English, halves, raw",
@@ -34188,7 +34840,7 @@
           "ndb_number": "12155",
           "descricao_original": "Nuts, walnuts, English, halves, raw",
           "link": "https://fdc.nal.usda.gov/food-details/2346394/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -34199,13 +34851,13 @@
           "ndb_number": "12155",
           "descricao_original": "Nuts, walnuts, english",
           "link": "https://fdc.nal.usda.gov/food-details/170187/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0046",
+      "id": "ING-0047",
       "nome": "Linhaça",
       "categoria": "fibra",
       "descricao_original": "Flaxseed, ground",
@@ -35124,7 +35776,7 @@
           "ndb_number": "12220",
           "descricao_original": "Flaxseed, ground",
           "link": "https://fdc.nal.usda.gov/food-details/2262075/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -35135,13 +35787,13 @@
           "ndb_number": "12220",
           "descricao_original": "Seeds, flaxseed",
           "link": "https://fdc.nal.usda.gov/food-details/169414/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0047",
+      "id": "ING-0048",
       "nome": "Doce de leite",
       "categoria": "açúcar",
       "descricao_original": "Dulce de Leche",
@@ -35962,13 +36614,13 @@
           "ndb_number": "1225",
           "descricao_original": "Dulce de Leche",
           "link": "https://fdc.nal.usda.gov/food-details/173461/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0048",
+      "id": "ING-0049",
       "nome": "Iogurte grego natural desnatado",
       "categoria": "base láctea",
       "descricao_original": "Yogurt, Greek, plain, nonfat",
@@ -36922,13 +37574,13 @@
           "ndb_number": "1256",
           "descricao_original": "Yogurt, Greek, plain, nonfat",
           "link": "https://fdc.nal.usda.gov/food-details/330137/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0049",
+      "id": "ING-0050",
       "nome": "Kefir",
       "categoria": "base láctea",
       "descricao_original": "Kefir, lowfat, plain, LIFEWAY",
@@ -37700,13 +38352,13 @@
           "ndb_number": "1289",
           "descricao_original": "Kefir, lowfat, plain, LIFEWAY",
           "link": "https://fdc.nal.usda.gov/food-details/170904/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0050",
+      "id": "ING-0051",
       "nome": "Whey protein isolado",
       "categoria": "proteína",
       "descricao_original": "Beverages, Whey protein powder isolate",
@@ -38226,13 +38878,13 @@
           "ndb_number": "14058",
           "descricao_original": "Beverages, Whey protein powder isolate",
           "link": "https://fdc.nal.usda.gov/food-details/173177/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0051",
+      "id": "ING-0052",
       "nome": "Café coado",
       "categoria": "aroma/especiaria",
       "descricao_original": "Beverages, coffee, brewed, prepared with tap water",
@@ -39088,13 +39740,13 @@
           "ndb_number": "14209",
           "descricao_original": "Beverages, coffee, brewed, prepared with tap water",
           "link": "https://fdc.nal.usda.gov/food-details/171890/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0052",
+      "id": "ING-0053",
       "nome": "Café solúvel",
       "categoria": "aroma/especiaria",
       "descricao_original": "Beverages, coffee, instant, regular, powder",
@@ -39740,13 +40392,546 @@
           "ndb_number": "14214",
           "descricao_original": "Beverages, coffee, instant, regular, powder",
           "link": "https://fdc.nal.usda.gov/food-details/171893/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0053",
+      "id": "ING-0054",
+      "nome": "Água",
+      "categoria": "outro",
+      "descricao_original": "Beverages, water, tap, drinking",
+      "base_composicao": "100 g",
+      "composicao": [
+        {
+          "componente": "Vitamin D (D2 + D3), International Units",
+          "componente_original": "Vitamin D (D2 + D3), International Units",
+          "valor": 0.0,
+          "unidade": "IU",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Folate, DFE",
+          "componente_original": "Folate, DFE",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Vitamin D (D2 + D3)",
+          "componente_original": "Vitamin D (D2 + D3)",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Total lipid (fat)",
+          "componente_original": "Total lipid (fat)",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Carbohydrate, by difference",
+          "componente_original": "Carbohydrate, by difference",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Energy",
+          "componente_original": "Energy",
+          "valor": 0.0,
+          "unidade": "KCAL",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Water",
+          "componente_original": "Water",
+          "valor": 99.9,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Calcium, Ca",
+          "componente_original": "Calcium, Ca",
+          "valor": 3.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Potassium, K",
+          "componente_original": "Potassium, K",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Zinc, Zn",
+          "componente_original": "Zinc, Zn",
+          "valor": 0.01,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Fluoride, F",
+          "componente_original": "Fluoride, F",
+          "valor": 71.2,
+          "unidade": "UG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Protein",
+          "componente_original": "Protein",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Ash",
+          "componente_original": "Ash",
+          "valor": 0.1,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Energy",
+          "componente_original": "Energy",
+          "valor": 0.0,
+          "unidade": "kJ",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Fiber, total dietary",
+          "componente_original": "Fiber, total dietary",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Iron, Fe",
+          "componente_original": "Iron, Fe",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Magnesium, Mg",
+          "componente_original": "Magnesium, Mg",
+          "valor": 1.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Phosphorus, P",
+          "componente_original": "Phosphorus, P",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Sodium, Na",
+          "componente_original": "Sodium, Na",
+          "valor": 4.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Copper, Cu",
+          "componente_original": "Copper, Cu",
+          "valor": 0.01,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Manganese, Mn",
+          "componente_original": "Manganese, Mn",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Sugars, Total",
+          "componente_original": "Total Sugars",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Vitamin A, RAE",
+          "componente_original": "Vitamin A, RAE",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Fatty acids, total trans",
+          "componente_original": "Fatty acids, total trans",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Fatty acids, total saturated",
+          "componente_original": "Fatty acids, total saturated",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "SFA 8:0",
+          "componente_original": "SFA 8:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "SFA 12:0",
+          "componente_original": "SFA 12:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "SFA 14:0",
+          "componente_original": "SFA 14:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "PUFA 22:6 n-3 (DHA)",
+          "componente_original": "PUFA 22:6 n-3 (DHA)",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "MUFA 16:1",
+          "componente_original": "MUFA 16:1",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "PUFA 20:5 n-3 (EPA)",
+          "componente_original": "PUFA 20:5 n-3 (EPA)",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "PUFA 22:5 n-3 (DPA)",
+          "componente_original": "PUFA 22:5 n-3 (DPA)",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Carotene, beta",
+          "componente_original": "Carotene, beta",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Carotene, alpha",
+          "componente_original": "Carotene, alpha",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Retinol",
+          "componente_original": "Retinol",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Cryptoxanthin, beta",
+          "componente_original": "Cryptoxanthin, beta",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Lycopene",
+          "componente_original": "Lycopene",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Vitamin C, total ascorbic acid",
+          "componente_original": "Vitamin C, total ascorbic acid",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Thiamin",
+          "componente_original": "Thiamin",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Riboflavin",
+          "componente_original": "Riboflavin",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Folate, total",
+          "componente_original": "Folate, total",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Vitamin B-12",
+          "componente_original": "Vitamin B-12",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Vitamin K (phylloquinone)",
+          "componente_original": "Vitamin K (phylloquinone)",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Folate, food",
+          "componente_original": "Folate, food",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Vitamin B-12, added",
+          "componente_original": "Vitamin B-12, added",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Cholesterol",
+          "componente_original": "Cholesterol",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Alcohol, ethyl",
+          "componente_original": "Alcohol, ethyl",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Vitamin A, IU",
+          "componente_original": "Vitamin A, IU",
+          "valor": 0.0,
+          "unidade": "IU",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Lutein + zeaxanthin",
+          "componente_original": "Lutein + zeaxanthin",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Niacin",
+          "componente_original": "Niacin",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Pantothenic acid",
+          "componente_original": "Pantothenic acid",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Vitamin B-6",
+          "componente_original": "Vitamin B-6",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Choline, total",
+          "componente_original": "Choline, total",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Folic acid",
+          "componente_original": "Folic acid",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Selenium, Se",
+          "componente_original": "Selenium, Se",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Vitamin E (alpha-tocopherol)",
+          "componente_original": "Vitamin E (alpha-tocopherol)",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Caffeine",
+          "componente_original": "Caffeine",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Theobromine",
+          "componente_original": "Theobromine",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Vitamin E, added",
+          "componente_original": "Vitamin E, added",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "SFA 4:0",
+          "componente_original": "SFA 4:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "SFA 6:0",
+          "componente_original": "SFA 6:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "SFA 10:0",
+          "componente_original": "SFA 10:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "SFA 16:0",
+          "componente_original": "SFA 16:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "SFA 18:0",
+          "componente_original": "SFA 18:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "MUFA 18:1",
+          "componente_original": "MUFA 18:1",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "PUFA 18:2",
+          "componente_original": "PUFA 18:2",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "PUFA 18:3",
+          "componente_original": "PUFA 18:3",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "PUFA 20:4",
+          "componente_original": "PUFA 20:4",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "PUFA 18:4",
+          "componente_original": "PUFA 18:4",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "MUFA 20:1",
+          "componente_original": "MUFA 20:1",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "MUFA 22:1",
+          "componente_original": "MUFA 22:1",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Fatty acids, total monounsaturated",
+          "componente_original": "Fatty acids, total monounsaturated",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        },
+        {
+          "componente": "Fatty acids, total polyunsaturated",
+          "componente_original": "Fatty acids, total polyunsaturated",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173647
+        }
+      ],
+      "fontes": [
+        {
+          "base": "FoodData Central (USDA)",
+          "conjunto": "SR Legacy",
+          "papel": "principal",
+          "fdc_id": 173647,
+          "ndb_number": "14411",
+          "descricao_original": "Beverages, water, tap, drinking",
+          "link": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+          "data_consulta": "2026-12-14",
+          "licenca": "Domínio público (USDA)"
+        }
+      ]
+    },
+    {
+      "id": "ING-0055",
       "nome": "Amendoim",
       "categoria": "castanha/semente",
       "descricao_original": "Peanuts, raw",
@@ -40420,7 +41605,7 @@
           "ndb_number": "16087",
           "descricao_original": "Peanuts, raw",
           "link": "https://fdc.nal.usda.gov/food-details/2515376/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -40431,13 +41616,13 @@
           "ndb_number": "16087",
           "descricao_original": "Peanuts, all types, raw",
           "link": "https://fdc.nal.usda.gov/food-details/172430/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0054",
+      "id": "ING-0056",
       "nome": "Pasta de amendoim",
       "categoria": "castanha/semente",
       "descricao_original": "Peanut butter, smooth style, without salt",
@@ -41384,13 +42569,13 @@
           "ndb_number": "16398",
           "descricao_original": "Peanut butter, smooth style, without salt",
           "link": "https://fdc.nal.usda.gov/food-details/172470/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0055",
+      "id": "ING-0057",
       "nome": "Caramelo",
       "categoria": "açúcar",
       "descricao_original": "Candies, caramels",
@@ -42036,13 +43221,13 @@
           "ndb_number": "19074",
           "descricao_original": "Candies, caramels",
           "link": "https://fdc.nal.usda.gov/food-details/167974/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0056",
+      "id": "ING-0058",
       "nome": "Chocolate meio amargo (gotas)",
       "categoria": "cacau/chocolate",
       "descricao_original": "Candies, semisweet chocolate",
@@ -42765,13 +43950,13 @@
           "ndb_number": "19080",
           "descricao_original": "Candies, semisweet chocolate",
           "link": "https://fdc.nal.usda.gov/food-details/167976/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0057",
+      "id": "ING-0059",
       "nome": "Chocolate branco",
       "categoria": "cacau/chocolate",
       "descricao_original": "Candies, white chocolate",
@@ -43298,13 +44483,13 @@
           "ndb_number": "19087",
           "descricao_original": "Candies, white chocolate",
           "link": "https://fdc.nal.usda.gov/food-details/167571/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0058",
+      "id": "ING-0060",
       "nome": "Chocolate ao leite",
       "categoria": "cacau/chocolate",
       "descricao_original": "Candies, milk chocolate",
@@ -43985,13 +45170,13 @@
           "ndb_number": "19120",
           "descricao_original": "Candies, milk chocolate",
           "link": "https://fdc.nal.usda.gov/food-details/167587/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0059",
+      "id": "ING-0061",
       "nome": "Cacau em pó",
       "categoria": "cacau/chocolate",
       "descricao_original": "Cocoa, dry powder, unsweetened",
@@ -44630,13 +45815,13 @@
           "ndb_number": "19165",
           "descricao_original": "Cocoa, dry powder, unsweetened",
           "link": "https://fdc.nal.usda.gov/food-details/169593/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0060",
+      "id": "ING-0062",
       "nome": "Gelatina em pó",
       "categoria": "agente tecnológico",
       "descricao_original": "Gelatins, dry powder, unsweetened",
@@ -45275,13 +46460,13 @@
           "ndb_number": "19177",
           "descricao_original": "Gelatins, dry powder, unsweetened",
           "link": "https://fdc.nal.usda.gov/food-details/169599/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0061",
+      "id": "ING-0063",
       "nome": "Mel",
       "categoria": "açúcar",
       "descricao_original": "Honey",
@@ -45969,13 +47154,13 @@
           "ndb_number": "19296",
           "descricao_original": "Honey",
           "link": "https://fdc.nal.usda.gov/food-details/169640/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0062",
+      "id": "ING-0064",
       "nome": "Geleia",
       "categoria": "açúcar",
       "descricao_original": "Jams and preserves",
@@ -46670,13 +47855,13 @@
           "ndb_number": "19297",
           "descricao_original": "Jams and preserves",
           "link": "https://fdc.nal.usda.gov/food-details/169641/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0063",
+      "id": "ING-0065",
       "nome": "Melaço",
       "categoria": "açúcar",
       "descricao_original": "Molasses",
@@ -47252,13 +48437,13 @@
           "ndb_number": "19304",
           "descricao_original": "Molasses",
           "link": "https://fdc.nal.usda.gov/food-details/168820/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0064",
+      "id": "ING-0066",
       "nome": "Açúcar mascavo",
       "categoria": "açúcar",
       "descricao_original": "Sugars, brown",
@@ -47820,13 +49005,13 @@
           "ndb_number": "19334",
           "descricao_original": "Sugars, brown",
           "link": "https://fdc.nal.usda.gov/food-details/168833/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0065",
+      "id": "ING-0067",
       "nome": "Açúcar refinado",
       "categoria": "açúcar",
       "descricao_original": "Sugars, granulated",
@@ -48395,7 +49580,7 @@
           "ndb_number": "19335",
           "descricao_original": "Sugars, granulated",
           "link": "https://fdc.nal.usda.gov/food-details/746784/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -48406,13 +49591,13 @@
           "ndb_number": "19335",
           "descricao_original": "Sugars, granulated",
           "link": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0066",
+      "id": "ING-0068",
       "nome": "Açúcar de confeiteiro",
       "categoria": "açúcar",
       "descricao_original": "Sugars, powdered",
@@ -48967,13 +50152,13 @@
           "ndb_number": "19336",
           "descricao_original": "Sugars, powdered",
           "link": "https://fdc.nal.usda.gov/food-details/169656/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0067",
+      "id": "ING-0069",
       "nome": "Calda de chocolate",
       "categoria": "cacau/chocolate",
       "descricao_original": "Syrups, chocolate, fudge-type",
@@ -49486,13 +50671,13 @@
           "ndb_number": "19348",
           "descricao_original": "Syrups, chocolate, fudge-type",
           "link": "https://fdc.nal.usda.gov/food-details/168835/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0068",
+      "id": "ING-0070",
       "nome": "Xarope de glicose (milho)",
       "categoria": "açúcar",
       "descricao_original": "Syrups, corn, light",
@@ -50005,13 +51190,532 @@
           "ndb_number": "19350",
           "descricao_original": "Syrups, corn, light",
           "link": "https://fdc.nal.usda.gov/food-details/168837/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0069",
+      "id": "ING-0071",
+      "nome": "Xarope de milho rico em frutose",
+      "categoria": "açúcar",
+      "descricao_original": "Syrups, corn, high-fructose",
+      "base_composicao": "100 g",
+      "composicao": [
+        {
+          "componente": "Folic acid",
+          "componente_original": "Folic acid",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "SFA 4:0",
+          "componente_original": "SFA 4:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "SFA 6:0",
+          "componente_original": "SFA 6:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "SFA 10:0",
+          "componente_original": "SFA 10:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "SFA 16:0",
+          "componente_original": "SFA 16:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "SFA 18:0",
+          "componente_original": "SFA 18:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "MUFA 18:1",
+          "componente_original": "MUFA 18:1",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "PUFA 18:2",
+          "componente_original": "PUFA 18:2",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "PUFA 18:3",
+          "componente_original": "PUFA 18:3",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "PUFA 20:4",
+          "componente_original": "PUFA 20:4",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "PUFA 18:4",
+          "componente_original": "PUFA 18:4",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "MUFA 20:1",
+          "componente_original": "MUFA 20:1",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "MUFA 22:1",
+          "componente_original": "MUFA 22:1",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "SFA 8:0",
+          "componente_original": "SFA 8:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "SFA 12:0",
+          "componente_original": "SFA 12:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "SFA 14:0",
+          "componente_original": "SFA 14:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "PUFA 22:6 n-3 (DHA)",
+          "componente_original": "PUFA 22:6 n-3 (DHA)",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "MUFA 16:1",
+          "componente_original": "MUFA 16:1",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "PUFA 20:5 n-3 (EPA)",
+          "componente_original": "PUFA 20:5 n-3 (EPA)",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "PUFA 22:5 n-3 (DPA)",
+          "componente_original": "PUFA 22:5 n-3 (DPA)",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Vitamin D (D2 + D3), International Units",
+          "componente_original": "Vitamin D (D2 + D3), International Units",
+          "valor": 0.0,
+          "unidade": "IU",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Alcohol, ethyl",
+          "componente_original": "Alcohol, ethyl",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Fatty acids, total saturated",
+          "componente_original": "Fatty acids, total saturated",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Fatty acids, total monounsaturated",
+          "componente_original": "Fatty acids, total monounsaturated",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Fatty acids, total polyunsaturated",
+          "componente_original": "Fatty acids, total polyunsaturated",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Retinol",
+          "componente_original": "Retinol",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Protein",
+          "componente_original": "Protein",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Ash",
+          "componente_original": "Ash",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Fiber, total dietary",
+          "componente_original": "Fiber, total dietary",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Iron, Fe",
+          "componente_original": "Iron, Fe",
+          "valor": 0.03,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Magnesium, Mg",
+          "componente_original": "Magnesium, Mg",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Phosphorus, P",
+          "componente_original": "Phosphorus, P",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Sodium, Na",
+          "componente_original": "Sodium, Na",
+          "valor": 2.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Copper, Cu",
+          "componente_original": "Copper, Cu",
+          "valor": 0.029,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Manganese, Mn",
+          "componente_original": "Manganese, Mn",
+          "valor": 0.094,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Vitamin A, IU",
+          "componente_original": "Vitamin A, IU",
+          "valor": 0.0,
+          "unidade": "IU",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Vitamin C, total ascorbic acid",
+          "componente_original": "Vitamin C, total ascorbic acid",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Thiamin",
+          "componente_original": "Thiamin",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Riboflavin",
+          "componente_original": "Riboflavin",
+          "valor": 0.019,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Folate, total",
+          "componente_original": "Folate, total",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Vitamin B-12",
+          "componente_original": "Vitamin B-12",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Cholesterol",
+          "componente_original": "Cholesterol",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Total lipid (fat)",
+          "componente_original": "Total lipid (fat)",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Carbohydrate, by difference",
+          "componente_original": "Carbohydrate, by difference",
+          "valor": 76.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Energy",
+          "componente_original": "Energy",
+          "valor": 281.0,
+          "unidade": "KCAL",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Water",
+          "componente_original": "Water",
+          "valor": 24.0,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Calcium, Ca",
+          "componente_original": "Calcium, Ca",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Potassium, K",
+          "componente_original": "Potassium, K",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Zinc, Zn",
+          "componente_original": "Zinc, Zn",
+          "valor": 0.02,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Niacin",
+          "componente_original": "Niacin",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Pantothenic acid",
+          "componente_original": "Pantothenic acid",
+          "valor": 0.011,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Vitamin B-6",
+          "componente_original": "Vitamin B-6",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Vitamin E, added",
+          "componente_original": "Vitamin E, added",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Vitamin B-12, added",
+          "componente_original": "Vitamin B-12, added",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Sugars, Total",
+          "componente_original": "Total Sugars",
+          "valor": 75.6,
+          "unidade": "G",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Caffeine",
+          "componente_original": "Caffeine",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Theobromine",
+          "componente_original": "Theobromine",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Vitamin E (alpha-tocopherol)",
+          "componente_original": "Vitamin E (alpha-tocopherol)",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Lutein + zeaxanthin",
+          "componente_original": "Lutein + zeaxanthin",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Cryptoxanthin, beta",
+          "componente_original": "Cryptoxanthin, beta",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Lycopene",
+          "componente_original": "Lycopene",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Vitamin K (phylloquinone)",
+          "componente_original": "Vitamin K (phylloquinone)",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Carotene, beta",
+          "componente_original": "Carotene, beta",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Carotene, alpha",
+          "componente_original": "Carotene, alpha",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Choline, total",
+          "componente_original": "Choline, total",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Folate, DFE",
+          "componente_original": "Folate, DFE",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Vitamin D (D2 + D3)",
+          "componente_original": "Vitamin D (D2 + D3)",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Selenium, Se",
+          "componente_original": "Selenium, Se",
+          "valor": 0.7,
+          "unidade": "UG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Vitamin A, RAE",
+          "componente_original": "Vitamin A, RAE",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Energy",
+          "componente_original": "Energy",
+          "valor": 1180.0,
+          "unidade": "kJ",
+          "fonte_fdc_id": 169659
+        },
+        {
+          "componente": "Folate, food",
+          "componente_original": "Folate, food",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 169659
+        }
+      ],
+      "fontes": [
+        {
+          "base": "FoodData Central (USDA)",
+          "conjunto": "SR Legacy",
+          "papel": "principal",
+          "fdc_id": 169659,
+          "ndb_number": "19351",
+          "descricao_original": "Syrups, corn, high-fructose",
+          "link": "https://fdc.nal.usda.gov/food-details/169659/nutrients",
+          "data_consulta": "2026-12-14",
+          "licenca": "Domínio público (USDA)"
+        }
+      ]
+    },
+    {
+      "id": "ING-0072",
       "nome": "Xarope de bordo",
       "categoria": "açúcar",
       "descricao_original": "Syrups, maple",
@@ -50608,13 +52312,13 @@
           "ndb_number": "19353",
           "descricao_original": "Syrups, maple",
           "link": "https://fdc.nal.usda.gov/food-details/169661/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0070",
+      "id": "ING-0073",
       "nome": "Chocolate amargo",
       "categoria": "cacau/chocolate",
       "descricao_original": "Chocolate, dark, 70-85% cacao solids",
@@ -51365,13 +53069,13 @@
           "ndb_number": "19904",
           "descricao_original": "Chocolate, dark, 70-85% cacao solids",
           "link": "https://fdc.nal.usda.gov/food-details/170273/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0071",
+      "id": "ING-0074",
       "nome": "Açúcar turbinado",
       "categoria": "açúcar",
       "descricao_original": "Sugar, turbinado",
@@ -51569,13 +53273,13 @@
           "ndb_number": "19908",
           "descricao_original": "Sugar, turbinado",
           "link": "https://fdc.nal.usda.gov/food-details/170674/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0072",
+      "id": "ING-0075",
       "nome": "Cevada em grão",
       "categoria": "fibra",
       "descricao_original": "Barley, pearled, raw",
@@ -52214,13 +53918,13 @@
           "ndb_number": "20005",
           "descricao_original": "Barley, pearled, raw",
           "link": "https://fdc.nal.usda.gov/food-details/170284/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0073",
+      "id": "ING-0076",
       "nome": "Erva-doce (anis)",
       "categoria": "aroma/especiaria",
       "descricao_original": "Spices, anise seed",
@@ -52656,13 +54360,13 @@
           "ndb_number": "2002",
           "descricao_original": "Spices, anise seed",
           "link": "https://fdc.nal.usda.gov/food-details/171316/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0074",
+      "id": "ING-0077",
       "nome": "Amido de milho",
       "categoria": "amido/cereal",
       "descricao_original": "Cornstarch",
@@ -53350,13 +55054,13 @@
           "ndb_number": "20027",
           "descricao_original": "Cornstarch",
           "link": "https://fdc.nal.usda.gov/food-details/169698/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0075",
+      "id": "ING-0078",
       "nome": "Farelo de aveia",
       "categoria": "fibra",
       "descricao_original": "Oat bran, raw",
@@ -54044,13 +55748,13 @@
           "ndb_number": "20033",
           "descricao_original": "Oat bran, raw",
           "link": "https://fdc.nal.usda.gov/food-details/168872/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0076",
+      "id": "ING-0079",
       "nome": "Cardamomo",
       "categoria": "aroma/especiaria",
       "descricao_original": "Spices, cardamom",
@@ -54367,13 +56071,13 @@
           "ndb_number": "2006",
           "descricao_original": "Spices, cardamom",
           "link": "https://fdc.nal.usda.gov/food-details/170919/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0077",
+      "id": "ING-0080",
       "nome": "Farinha de arroz",
       "categoria": "amido/cereal",
       "descricao_original": "Rice flour, white, unenriched",
@@ -55012,13 +56716,13 @@
           "ndb_number": "20061",
           "descricao_original": "Rice flour, white, unenriched",
           "link": "https://fdc.nal.usda.gov/food-details/169714/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0078",
+      "id": "ING-0081",
       "nome": "Tapioca",
       "categoria": "amido/cereal",
       "descricao_original": "Tapioca, pearl, dry",
@@ -55657,13 +57361,13 @@
           "ndb_number": "20068",
           "descricao_original": "Tapioca, pearl, dry",
           "link": "https://fdc.nal.usda.gov/food-details/169717/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0079",
+      "id": "ING-0082",
       "nome": "Farelo de trigo",
       "categoria": "fibra",
       "descricao_original": "Wheat bran, crude",
@@ -56302,13 +58006,13 @@
           "ndb_number": "20077",
           "descricao_original": "Wheat bran, crude",
           "link": "https://fdc.nal.usda.gov/food-details/169722/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0080",
+      "id": "ING-0083",
       "nome": "Canela em pó",
       "categoria": "aroma/especiaria",
       "descricao_original": "Spices, cinnamon, ground",
@@ -57192,13 +58896,13 @@
           "ndb_number": "2010",
           "descricao_original": "Spices, cinnamon, ground",
           "link": "https://fdc.nal.usda.gov/food-details/171320/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0081",
+      "id": "ING-0084",
       "nome": "Cravo",
       "categoria": "aroma/especiaria",
       "descricao_original": "Spices, cloves, ground",
@@ -58103,13 +59807,13 @@
           "ndb_number": "2011",
           "descricao_original": "Spices, cloves, ground",
           "link": "https://fdc.nal.usda.gov/food-details/171321/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0082",
+      "id": "ING-0085",
       "nome": "Gengibre em pó",
       "categoria": "aroma/especiaria",
       "descricao_original": "Spices, ginger, ground",
@@ -58993,13 +60697,13 @@
           "ndb_number": "2021",
           "descricao_original": "Spices, ginger, ground",
           "link": "https://fdc.nal.usda.gov/food-details/170926/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0083",
+      "id": "ING-0086",
       "nome": "Noz-moscada",
       "categoria": "aroma/especiaria",
       "descricao_original": "Spices, nutmeg, ground",
@@ -59533,13 +61237,697 @@
           "ndb_number": "2025",
           "descricao_original": "Spices, nutmeg, ground",
           "link": "https://fdc.nal.usda.gov/food-details/171326/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0084",
+      "id": "ING-0087",
+      "nome": "Sal",
+      "categoria": "outro",
+      "descricao_original": "Salt, table, iodized",
+      "base_composicao": "100 g",
+      "composicao": [
+        {
+          "componente": "Iron, Fe",
+          "componente_original": "Iron, Fe",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 746775
+        },
+        {
+          "componente": "Magnesium, Mg",
+          "componente_original": "Magnesium, Mg",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 746775
+        },
+        {
+          "componente": "Phosphorus, P",
+          "componente_original": "Phosphorus, P",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 746775
+        },
+        {
+          "componente": "Sodium, Na",
+          "componente_original": "Sodium, Na",
+          "valor": 38700.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 746775
+        },
+        {
+          "componente": "Copper, Cu",
+          "componente_original": "Copper, Cu",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 746775
+        },
+        {
+          "componente": "Manganese, Mn",
+          "componente_original": "Manganese, Mn",
+          "valor": 0.032,
+          "unidade": "MG",
+          "fonte_fdc_id": 746775
+        },
+        {
+          "componente": "Ash",
+          "componente_original": "Ash",
+          "valor": 99.0,
+          "unidade": "G",
+          "fonte_fdc_id": 746775
+        },
+        {
+          "componente": "Water",
+          "componente_original": "Water",
+          "valor": 0.42,
+          "unidade": "G",
+          "fonte_fdc_id": 746775
+        },
+        {
+          "componente": "Calcium, Ca",
+          "componente_original": "Calcium, Ca",
+          "valor": 50.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 746775
+        },
+        {
+          "componente": "Potassium, K",
+          "componente_original": "Potassium, K",
+          "valor": 2.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 746775
+        },
+        {
+          "componente": "Zinc, Zn",
+          "componente_original": "Zinc, Zn",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 746775
+        },
+        {
+          "componente": "Iodine, I",
+          "componente_original": "Iodine, I",
+          "valor": 5080.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 746775
+        },
+        {
+          "componente": "Fiber, total dietary",
+          "componente_original": "Fiber, total dietary",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Vitamin A, IU",
+          "componente_original": "Vitamin A, IU",
+          "valor": 0.0,
+          "unidade": "IU",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Fatty acids, total saturated",
+          "componente_original": "Fatty acids, total saturated",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "SFA 12:0",
+          "componente_original": "SFA 12:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "SFA 14:0",
+          "componente_original": "SFA 14:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "MUFA 16:1",
+          "componente_original": "MUFA 16:1",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Phytosterols",
+          "componente_original": "Phytosterols",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Tryptophan",
+          "componente_original": "Tryptophan",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Threonine",
+          "componente_original": "Threonine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Methionine",
+          "componente_original": "Methionine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Phenylalanine",
+          "componente_original": "Phenylalanine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Tyrosine",
+          "componente_original": "Tyrosine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Alanine",
+          "componente_original": "Alanine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Glutamic acid",
+          "componente_original": "Glutamic acid",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Glycine",
+          "componente_original": "Glycine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Proline",
+          "componente_original": "Proline",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Vitamin C, total ascorbic acid",
+          "componente_original": "Vitamin C, total ascorbic acid",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Thiamin",
+          "componente_original": "Thiamin",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Riboflavin",
+          "componente_original": "Riboflavin",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Folate, total",
+          "componente_original": "Folate, total",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Vitamin B-12",
+          "componente_original": "Vitamin B-12",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Cholesterol",
+          "componente_original": "Cholesterol",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Protein",
+          "componente_original": "Protein",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Alcohol, ethyl",
+          "componente_original": "Alcohol, ethyl",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Total lipid (fat)",
+          "componente_original": "Total lipid (fat)",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Carbohydrate, by difference",
+          "componente_original": "Carbohydrate, by difference",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Energy",
+          "componente_original": "Energy",
+          "valor": 0.0,
+          "unidade": "KCAL",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Niacin",
+          "componente_original": "Niacin",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Isoleucine",
+          "componente_original": "Isoleucine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Leucine",
+          "componente_original": "Leucine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Lysine",
+          "componente_original": "Lysine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Cystine",
+          "componente_original": "Cystine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Valine",
+          "componente_original": "Valine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Arginine",
+          "componente_original": "Arginine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Histidine",
+          "componente_original": "Histidine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Aspartic acid",
+          "componente_original": "Aspartic acid",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Serine",
+          "componente_original": "Serine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "SFA 10:0",
+          "componente_original": "SFA 10:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "SFA 16:0",
+          "componente_original": "SFA 16:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "SFA 18:0",
+          "componente_original": "SFA 18:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "MUFA 18:1",
+          "componente_original": "MUFA 18:1",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "PUFA 18:2",
+          "componente_original": "PUFA 18:2",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "PUFA 18:3",
+          "componente_original": "PUFA 18:3",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "PUFA 20:4",
+          "componente_original": "PUFA 20:4",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Vitamin B-6",
+          "componente_original": "Vitamin B-6",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "MUFA 20:1",
+          "componente_original": "MUFA 20:1",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Fatty acids, total monounsaturated",
+          "componente_original": "Fatty acids, total monounsaturated",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Fatty acids, total polyunsaturated",
+          "componente_original": "Fatty acids, total polyunsaturated",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Folic acid",
+          "componente_original": "Folic acid",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Folate, food",
+          "componente_original": "Folate, food",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Vitamin A, RAE",
+          "componente_original": "Vitamin A, RAE",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Energy",
+          "componente_original": "Energy",
+          "valor": 0.0,
+          "unidade": "kJ",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Fluoride, F",
+          "componente_original": "Fluoride, F",
+          "valor": 2.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Vitamin D (D2 + D3), International Units",
+          "componente_original": "Vitamin D (D2 + D3), International Units",
+          "valor": 0.0,
+          "unidade": "IU",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "PUFA 20:5 n-3 (EPA)",
+          "componente_original": "PUFA 20:5 n-3 (EPA)",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "PUFA 22:5 n-3 (DPA)",
+          "componente_original": "PUFA 22:5 n-3 (DPA)",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "PUFA 22:6 n-3 (DHA)",
+          "componente_original": "PUFA 22:6 n-3 (DHA)",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "SFA 8:0",
+          "componente_original": "SFA 8:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "MUFA 22:1",
+          "componente_original": "MUFA 22:1",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "SFA 4:0",
+          "componente_original": "SFA 4:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "SFA 6:0",
+          "componente_original": "SFA 6:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "PUFA 18:4",
+          "componente_original": "PUFA 18:4",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Retinol",
+          "componente_original": "Retinol",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Fatty acids, total trans",
+          "componente_original": "Fatty acids, total trans",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Vitamin B-12, added",
+          "componente_original": "Vitamin B-12, added",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Vitamin E, added",
+          "componente_original": "Vitamin E, added",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Caffeine",
+          "componente_original": "Caffeine",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Theobromine",
+          "componente_original": "Theobromine",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Sugars, Total",
+          "componente_original": "Total Sugars",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Lutein + zeaxanthin",
+          "componente_original": "Lutein + zeaxanthin",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Vitamin E (alpha-tocopherol)",
+          "componente_original": "Vitamin E (alpha-tocopherol)",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Cryptoxanthin, beta",
+          "componente_original": "Cryptoxanthin, beta",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Lycopene",
+          "componente_original": "Lycopene",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Vitamin K (phylloquinone)",
+          "componente_original": "Vitamin K (phylloquinone)",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Carotene, beta",
+          "componente_original": "Carotene, beta",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Carotene, alpha",
+          "componente_original": "Carotene, alpha",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Pantothenic acid",
+          "componente_original": "Pantothenic acid",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Folate, DFE",
+          "componente_original": "Folate, DFE",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Choline, total",
+          "componente_original": "Choline, total",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Vitamin D (D2 + D3)",
+          "componente_original": "Vitamin D (D2 + D3)",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 173468
+        },
+        {
+          "componente": "Selenium, Se",
+          "componente_original": "Selenium, Se",
+          "valor": 0.1,
+          "unidade": "UG",
+          "fonte_fdc_id": 173468
+        }
+      ],
+      "fontes": [
+        {
+          "base": "FoodData Central (USDA)",
+          "conjunto": "Foundation",
+          "papel": "principal",
+          "fdc_id": 746775,
+          "ndb_number": "2047",
+          "descricao_original": "Salt, table, iodized",
+          "link": "https://fdc.nal.usda.gov/food-details/746775/nutrients",
+          "data_consulta": "2026-12-14",
+          "licenca": "Domínio público (USDA)"
+        },
+        {
+          "base": "FoodData Central (USDA)",
+          "conjunto": "SR Legacy",
+          "papel": "complementar",
+          "fdc_id": 173468,
+          "ndb_number": "2047",
+          "descricao_original": "Salt, table",
+          "link": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+          "data_consulta": "2026-12-14",
+          "licenca": "Domínio público (USDA)"
+        }
+      ]
+    },
+    {
+      "id": "ING-0088",
       "nome": "Extrato de baunilha",
       "categoria": "aroma/especiaria",
       "descricao_original": "Vanilla extract",
@@ -60052,13 +62440,13 @@
           "ndb_number": "2050",
           "descricao_original": "Vanilla extract",
           "link": "https://fdc.nal.usda.gov/food-details/173471/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0085",
+      "id": "ING-0089",
       "nome": "Hortelã",
       "categoria": "aroma/especiaria",
       "descricao_original": "Spearmint, fresh",
@@ -60522,13 +62910,13 @@
           "ndb_number": "2065",
           "descricao_original": "Spearmint, fresh",
           "link": "https://fdc.nal.usda.gov/food-details/173475/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0086",
+      "id": "ING-0090",
       "nome": "Óleo de coco",
       "categoria": "gordura",
       "descricao_original": "Oil, coconut",
@@ -61559,7 +63947,7 @@
           "ndb_number": "4047",
           "descricao_original": "Oil, coconut",
           "link": "https://fdc.nal.usda.gov/food-details/330458/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -61570,13 +63958,658 @@
           "ndb_number": "4047",
           "descricao_original": "Oil, coconut",
           "link": "https://fdc.nal.usda.gov/food-details/171412/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0087",
+      "id": "ING-0091",
+      "nome": "Óleo de girassol",
+      "categoria": "gordura",
+      "descricao_original": "Oil, sunflower, linoleic, (approx. 65%)",
+      "base_composicao": "100 g",
+      "composicao": [
+        {
+          "componente": "Folic acid",
+          "componente_original": "Folic acid",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Vitamin A, RAE",
+          "componente_original": "Vitamin A, RAE",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Vitamin K (phylloquinone)",
+          "componente_original": "Vitamin K (phylloquinone)",
+          "valor": 5.4,
+          "unidade": "UG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Vitamin D (D2 + D3), International Units",
+          "componente_original": "Vitamin D (D2 + D3), International Units",
+          "valor": 0.0,
+          "unidade": "IU",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Energy",
+          "componente_original": "Energy",
+          "valor": 3700.0,
+          "unidade": "kJ",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Copper, Cu",
+          "componente_original": "Copper, Cu",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Vitamin A, IU",
+          "componente_original": "Vitamin A, IU",
+          "valor": 0.0,
+          "unidade": "IU",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Tryptophan",
+          "componente_original": "Tryptophan",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Threonine",
+          "componente_original": "Threonine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Methionine",
+          "componente_original": "Methionine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Phenylalanine",
+          "componente_original": "Phenylalanine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Tyrosine",
+          "componente_original": "Tyrosine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Alanine",
+          "componente_original": "Alanine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Glutamic acid",
+          "componente_original": "Glutamic acid",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Glycine",
+          "componente_original": "Glycine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Proline",
+          "componente_original": "Proline",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Vitamin B-12",
+          "componente_original": "Vitamin B-12",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Vitamin C, total ascorbic acid",
+          "componente_original": "Vitamin C, total ascorbic acid",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Thiamin",
+          "componente_original": "Thiamin",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Riboflavin",
+          "componente_original": "Riboflavin",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Cholesterol",
+          "componente_original": "Cholesterol",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Fatty acids, total saturated",
+          "componente_original": "Fatty acids, total saturated",
+          "valor": 10.3,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "SFA 8:0",
+          "componente_original": "SFA 8:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "SFA 12:0",
+          "componente_original": "SFA 12:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "SFA 14:0",
+          "componente_original": "SFA 14:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "PUFA 22:6 n-3 (DHA)",
+          "componente_original": "PUFA 22:6 n-3 (DHA)",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "MUFA 16:1",
+          "componente_original": "MUFA 16:1",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "PUFA 20:5 n-3 (EPA)",
+          "componente_original": "PUFA 20:5 n-3 (EPA)",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "PUFA 22:5 n-3 (DPA)",
+          "componente_original": "PUFA 22:5 n-3 (DPA)",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Phytosterols",
+          "componente_original": "Phytosterols",
+          "valor": 100.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Fiber, total dietary",
+          "componente_original": "Fiber, total dietary",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Iron, Fe",
+          "componente_original": "Iron, Fe",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Magnesium, Mg",
+          "componente_original": "Magnesium, Mg",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Phosphorus, P",
+          "componente_original": "Phosphorus, P",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Sodium, Na",
+          "componente_original": "Sodium, Na",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Protein",
+          "componente_original": "Protein",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Ash",
+          "componente_original": "Ash",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Total lipid (fat)",
+          "componente_original": "Total lipid (fat)",
+          "valor": 100.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Carbohydrate, by difference",
+          "componente_original": "Carbohydrate, by difference",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Energy",
+          "componente_original": "Energy",
+          "valor": 884.0,
+          "unidade": "KCAL",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Water",
+          "componente_original": "Water",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Calcium, Ca",
+          "componente_original": "Calcium, Ca",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Potassium, K",
+          "componente_original": "Potassium, K",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Zinc, Zn",
+          "componente_original": "Zinc, Zn",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Niacin",
+          "componente_original": "Niacin",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Pantothenic acid",
+          "componente_original": "Pantothenic acid",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Vitamin B-6",
+          "componente_original": "Vitamin B-6",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Isoleucine",
+          "componente_original": "Isoleucine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Leucine",
+          "componente_original": "Leucine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Lysine",
+          "componente_original": "Lysine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Cystine",
+          "componente_original": "Cystine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Valine",
+          "componente_original": "Valine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Arginine",
+          "componente_original": "Arginine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Histidine",
+          "componente_original": "Histidine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Aspartic acid",
+          "componente_original": "Aspartic acid",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Serine",
+          "componente_original": "Serine",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "SFA 4:0",
+          "componente_original": "SFA 4:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "SFA 6:0",
+          "componente_original": "SFA 6:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "SFA 10:0",
+          "componente_original": "SFA 10:0",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "SFA 16:0",
+          "componente_original": "SFA 16:0",
+          "valor": 5.9,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "SFA 18:0",
+          "componente_original": "SFA 18:0",
+          "valor": 4.5,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "MUFA 18:1",
+          "componente_original": "MUFA 18:1",
+          "valor": 19.5,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "PUFA 18:2",
+          "componente_original": "PUFA 18:2",
+          "valor": 65.7,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "PUFA 18:3",
+          "componente_original": "PUFA 18:3",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "PUFA 20:4",
+          "componente_original": "PUFA 20:4",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "PUFA 18:4",
+          "componente_original": "PUFA 18:4",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "MUFA 20:1",
+          "componente_original": "MUFA 20:1",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "MUFA 22:1",
+          "componente_original": "MUFA 22:1",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Fatty acids, total monounsaturated",
+          "componente_original": "Fatty acids, total monounsaturated",
+          "valor": 19.5,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Fatty acids, total polyunsaturated",
+          "componente_original": "Fatty acids, total polyunsaturated",
+          "valor": 65.7,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Retinol",
+          "componente_original": "Retinol",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Folate, DFE",
+          "componente_original": "Folate, DFE",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Vitamin E, added",
+          "componente_original": "Vitamin E, added",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Vitamin B-12, added",
+          "componente_original": "Vitamin B-12, added",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Cryptoxanthin, beta",
+          "componente_original": "Cryptoxanthin, beta",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Lycopene",
+          "componente_original": "Lycopene",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Carotene, beta",
+          "componente_original": "Carotene, beta",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Carotene, alpha",
+          "componente_original": "Carotene, alpha",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Folate, food",
+          "componente_original": "Folate, food",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Folate, total",
+          "componente_original": "Folate, total",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Alcohol, ethyl",
+          "componente_original": "Alcohol, ethyl",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Vitamin E (alpha-tocopherol)",
+          "componente_original": "Vitamin E (alpha-tocopherol)",
+          "valor": 41.1,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Lutein + zeaxanthin",
+          "componente_original": "Lutein + zeaxanthin",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Caffeine",
+          "componente_original": "Caffeine",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Theobromine",
+          "componente_original": "Theobromine",
+          "valor": 0.0,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Sugars, Total",
+          "componente_original": "Total Sugars",
+          "valor": 0.0,
+          "unidade": "G",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Vitamin D (D2 + D3)",
+          "componente_original": "Vitamin D (D2 + D3)",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Selenium, Se",
+          "componente_original": "Selenium, Se",
+          "valor": 0.0,
+          "unidade": "UG",
+          "fonte_fdc_id": 171025
+        },
+        {
+          "componente": "Choline, total",
+          "componente_original": "Choline, total",
+          "valor": 0.2,
+          "unidade": "MG",
+          "fonte_fdc_id": 171025
+        }
+      ],
+      "fontes": [
+        {
+          "base": "FoodData Central (USDA)",
+          "conjunto": "SR Legacy",
+          "papel": "principal",
+          "fdc_id": 171025,
+          "ndb_number": "4506",
+          "descricao_original": "Oil, sunflower, linoleic, (approx. 65%)",
+          "link": "https://fdc.nal.usda.gov/food-details/171025/nutrients",
+          "data_consulta": "2026-12-14",
+          "licenca": "Domínio público (USDA)"
+        }
+      ]
+    },
+    {
+      "id": "ING-0092",
       "nome": "Acerola",
       "categoria": "fruta",
       "descricao_original": "Acerola, (west indian cherry), raw",
@@ -61984,13 +65017,13 @@
           "ndb_number": "9001",
           "descricao_original": "Acerola, (west indian cherry), raw",
           "link": "https://fdc.nal.usda.gov/food-details/171686/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0088",
+      "id": "ING-0093",
       "nome": "Maçã",
       "categoria": "fruta",
       "descricao_original": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
@@ -62734,13 +65767,13 @@
           "ndb_number": "9003",
           "descricao_original": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
           "link": "https://fdc.nal.usda.gov/food-details/171688/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0089",
+      "id": "ING-0094",
       "nome": "Abacate",
       "categoria": "fruta",
       "descricao_original": "Avocados, raw, California",
@@ -63554,13 +66587,13 @@
           "ndb_number": "9038",
           "descricao_original": "Avocados, raw, California",
           "link": "https://fdc.nal.usda.gov/food-details/171706/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0090",
+      "id": "ING-0095",
       "nome": "Banana",
       "categoria": "fruta",
       "descricao_original": "Bananas, ripe and slightly ripe, raw",
@@ -64430,7 +67463,7 @@
           "ndb_number": "9040",
           "descricao_original": "Bananas, ripe and slightly ripe, raw",
           "link": "https://fdc.nal.usda.gov/food-details/1105314/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -64441,13 +67474,13 @@
           "ndb_number": "9040",
           "descricao_original": "Bananas, raw",
           "link": "https://fdc.nal.usda.gov/food-details/173944/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0091",
+      "id": "ING-0096",
       "nome": "Amora",
       "categoria": "fruta",
       "descricao_original": "Blackberries, raw",
@@ -65086,7 +68119,7 @@
           "ndb_number": "9042",
           "descricao_original": "Blackberries, raw",
           "link": "https://fdc.nal.usda.gov/food-details/2727581/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -65097,13 +68130,13 @@
           "ndb_number": "9042",
           "descricao_original": "Blackberries, raw",
           "link": "https://fdc.nal.usda.gov/food-details/173946/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0092",
+      "id": "ING-0097",
       "nome": "Mirtilo",
       "categoria": "fruta",
       "descricao_original": "Blueberries, raw",
@@ -65889,7 +68922,7 @@
           "ndb_number": "9050",
           "descricao_original": "Blueberries, raw",
           "link": "https://fdc.nal.usda.gov/food-details/2346411/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -65900,13 +68933,13 @@
           "ndb_number": "9050",
           "descricao_original": "Blueberries, raw",
           "link": "https://fdc.nal.usda.gov/food-details/171711/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0093",
+      "id": "ING-0098",
       "nome": "Carambola",
       "categoria": "fruta",
       "descricao_original": "Carambola, (starfruit), raw",
@@ -66545,13 +69578,13 @@
           "ndb_number": "9060",
           "descricao_original": "Carambola, (starfruit), raw",
           "link": "https://fdc.nal.usda.gov/food-details/171715/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0094",
+      "id": "ING-0099",
       "nome": "Cereja",
       "categoria": "fruta",
       "descricao_original": "Cherries, sweet, dark red, raw",
@@ -67379,7 +70412,7 @@
           "ndb_number": "9070",
           "descricao_original": "Cherries, sweet, dark red, raw",
           "link": "https://fdc.nal.usda.gov/food-details/2346399/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -67390,13 +70423,13 @@
           "ndb_number": "9070",
           "descricao_original": "Cherries, sweet, raw",
           "link": "https://fdc.nal.usda.gov/food-details/171719/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0095",
+      "id": "ING-0100",
       "nome": "Figo",
       "categoria": "fruta",
       "descricao_original": "Figs, raw",
@@ -68049,13 +71082,13 @@
           "ndb_number": "9089",
           "descricao_original": "Figs, raw",
           "link": "https://fdc.nal.usda.gov/food-details/173021/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0096",
+      "id": "ING-0101",
       "nome": "Uva",
       "categoria": "fruta",
       "descricao_original": "Grapes, red or green (European type, such as Thompson seedless), raw",
@@ -68869,13 +71902,13 @@
           "ndb_number": "9132",
           "descricao_original": "Grapes, red or green (European type, such as Thompson seedless), raw",
           "link": "https://fdc.nal.usda.gov/food-details/174683/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0097",
+      "id": "ING-0102",
       "nome": "Goiaba",
       "categoria": "fruta",
       "descricao_original": "Guavas, common, raw",
@@ -69514,13 +72547,13 @@
           "ndb_number": "9139",
           "descricao_original": "Guavas, common, raw",
           "link": "https://fdc.nal.usda.gov/food-details/173044/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0098",
+      "id": "ING-0103",
       "nome": "Jaca",
       "categoria": "fruta",
       "descricao_original": "Jackfruit, raw",
@@ -70390,13 +73423,13 @@
           "ndb_number": "9144",
           "descricao_original": "Jackfruit, raw",
           "link": "https://fdc.nal.usda.gov/food-details/174687/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0099",
+      "id": "ING-0104",
       "nome": "Kiwi",
       "categoria": "fruta",
       "descricao_original": "Kiwifruit, green, raw",
@@ -71196,13 +74229,13 @@
           "ndb_number": "9148",
           "descricao_original": "Kiwifruit, green, raw",
           "link": "https://fdc.nal.usda.gov/food-details/168153/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0100",
+      "id": "ING-0105",
       "nome": "Limão",
       "categoria": "fruta",
       "descricao_original": "Lemons, raw, without peel",
@@ -71722,13 +74755,13 @@
           "ndb_number": "9150",
           "descricao_original": "Lemons, raw, without peel",
           "link": "https://fdc.nal.usda.gov/food-details/167746/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0101",
+      "id": "ING-0106",
       "nome": "Raspas de limão",
       "categoria": "aroma/especiaria",
       "descricao_original": "Lemon peel, raw",
@@ -72248,13 +75281,13 @@
           "ndb_number": "9156",
           "descricao_original": "Lemon peel, raw",
           "link": "https://fdc.nal.usda.gov/food-details/167749/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0102",
+      "id": "ING-0107",
       "nome": "Manga",
       "categoria": "fruta",
       "descricao_original": "Mangos, raw",
@@ -72984,13 +76017,13 @@
           "ndb_number": "9176",
           "descricao_original": "Mangos, raw",
           "link": "https://fdc.nal.usda.gov/food-details/169910/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0103",
+      "id": "ING-0108",
       "nome": "Melão cantalupo",
       "categoria": "fruta",
       "descricao_original": "Melons, cantaloupe, raw",
@@ -73790,7 +76823,7 @@
           "ndb_number": "9181",
           "descricao_original": "Melons, cantaloupe, raw",
           "link": "https://fdc.nal.usda.gov/food-details/746770/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -73801,13 +76834,13 @@
           "ndb_number": "9181",
           "descricao_original": "Melons, cantaloupe, raw",
           "link": "https://fdc.nal.usda.gov/food-details/169092/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0104",
+      "id": "ING-0109",
       "nome": "Laranja",
       "categoria": "fruta",
       "descricao_original": "Oranges, raw, navels",
@@ -74467,7 +77500,7 @@
           "ndb_number": "9202",
           "descricao_original": "Oranges, raw, navels",
           "link": "https://fdc.nal.usda.gov/food-details/746771/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -74478,13 +77511,13 @@
           "ndb_number": "9202",
           "descricao_original": "Oranges, raw, navels (Includes foods for USDA's Food Distribution Program)",
           "link": "https://fdc.nal.usda.gov/food-details/169917/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0105",
+      "id": "ING-0110",
       "nome": "Raspas de laranja",
       "categoria": "aroma/especiaria",
       "descricao_original": "Orange peel, raw",
@@ -74920,13 +77953,13 @@
           "ndb_number": "9216",
           "descricao_original": "Orange peel, raw",
           "link": "https://fdc.nal.usda.gov/food-details/169103/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0106",
+      "id": "ING-0111",
       "nome": "Mamão",
       "categoria": "fruta",
       "descricao_original": "Papayas, raw",
@@ -75663,13 +78696,13 @@
           "ndb_number": "9226",
           "descricao_original": "Papayas, raw",
           "link": "https://fdc.nal.usda.gov/food-details/169926/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0107",
+      "id": "ING-0112",
       "nome": "Maracujá",
       "categoria": "fruta",
       "descricao_original": "Passion-fruit, (granadilla), purple, raw",
@@ -76175,13 +79208,13 @@
           "ndb_number": "9231",
           "descricao_original": "Passion-fruit, (granadilla), purple, raw",
           "link": "https://fdc.nal.usda.gov/food-details/169108/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0108",
+      "id": "ING-0113",
       "nome": "Pêssego",
       "categoria": "fruta",
       "descricao_original": "Peaches, yellow, raw",
@@ -76981,7 +80014,7 @@
           "ndb_number": "9236",
           "descricao_original": "Peaches, yellow, raw",
           "link": "https://fdc.nal.usda.gov/food-details/325430/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -76992,13 +80025,13 @@
           "ndb_number": "9236",
           "descricao_original": "Peaches, yellow, raw",
           "link": "https://fdc.nal.usda.gov/food-details/169928/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0109",
+      "id": "ING-0114",
       "nome": "Pera",
       "categoria": "fruta",
       "descricao_original": "Pears, raw",
@@ -77763,13 +80796,13 @@
           "ndb_number": "9252",
           "descricao_original": "Pears, raw",
           "link": "https://fdc.nal.usda.gov/food-details/169118/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0110",
+      "id": "ING-0115",
       "nome": "Abacaxi",
       "categoria": "fruta",
       "descricao_original": "Pineapple, raw",
@@ -78597,7 +81630,7 @@
           "ndb_number": "9266",
           "descricao_original": "Pineapple, raw",
           "link": "https://fdc.nal.usda.gov/food-details/2346398/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -78608,13 +81641,13 @@
           "ndb_number": "9266",
           "descricao_original": "Pineapple, raw, all varieties",
           "link": "https://fdc.nal.usda.gov/food-details/169124/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0111",
+      "id": "ING-0116",
       "nome": "Pitanga",
       "categoria": "fruta",
       "descricao_original": "Pitanga, (surinam-cherry), raw",
@@ -78791,13 +81824,13 @@
           "ndb_number": "9276",
           "descricao_original": "Pitanga, (surinam-cherry), raw",
           "link": "https://fdc.nal.usda.gov/food-details/169129/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0112",
+      "id": "ING-0117",
       "nome": "Ameixa",
       "categoria": "fruta",
       "descricao_original": "Plums, raw",
@@ -79562,13 +82595,13 @@
           "ndb_number": "9279",
           "descricao_original": "Plums, raw",
           "link": "https://fdc.nal.usda.gov/food-details/169949/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0113",
+      "id": "ING-0118",
       "nome": "Uva-passa",
       "categoria": "fruta",
       "descricao_original": "Raisins, dark, seedless",
@@ -80326,7 +83359,7 @@
           "ndb_number": "9298",
           "descricao_original": "Raisins, dark, seedless",
           "link": "https://fdc.nal.usda.gov/food-details/2758980/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -80337,13 +83370,13 @@
           "ndb_number": "9298",
           "descricao_original": "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)",
           "link": "https://fdc.nal.usda.gov/food-details/168165/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0114",
+      "id": "ING-0119",
       "nome": "Framboesa",
       "categoria": "fruta",
       "descricao_original": "Raspberries, raw",
@@ -81038,7 +84071,7 @@
           "ndb_number": "9302",
           "descricao_original": "Raspberries, raw",
           "link": "https://fdc.nal.usda.gov/food-details/2346410/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -81049,13 +84082,13 @@
           "ndb_number": "9302",
           "descricao_original": "Raspberries, raw",
           "link": "https://fdc.nal.usda.gov/food-details/167755/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0115",
+      "id": "ING-0120",
       "nome": "Graviola",
       "categoria": "fruta",
       "descricao_original": "Soursop, raw",
@@ -81589,13 +84622,13 @@
           "ndb_number": "9315",
           "descricao_original": "Soursop, raw",
           "link": "https://fdc.nal.usda.gov/food-details/167761/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0116",
+      "id": "ING-0121",
       "nome": "Morango",
       "categoria": "fruta",
       "descricao_original": "Strawberries, raw",
@@ -82430,7 +85463,7 @@
           "ndb_number": "9316",
           "descricao_original": "Strawberries, raw",
           "link": "https://fdc.nal.usda.gov/food-details/2346409/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -82441,13 +85474,13 @@
           "ndb_number": "9316",
           "descricao_original": "Strawberries, raw",
           "link": "https://fdc.nal.usda.gov/food-details/167762/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0117",
+      "id": "ING-0122",
       "nome": "Tamarindo",
       "categoria": "fruta",
       "descricao_original": "Tamarinds, raw",
@@ -82981,13 +86014,13 @@
           "ndb_number": "9322",
           "descricao_original": "Tamarinds, raw",
           "link": "https://fdc.nal.usda.gov/food-details/167763/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0118",
+      "id": "ING-0123",
       "nome": "Melancia",
       "categoria": "fruta",
       "descricao_original": "Watermelon, raw",
@@ -83759,13 +86792,13 @@
           "ndb_number": "9326",
           "descricao_original": "Watermelon, raw",
           "link": "https://fdc.nal.usda.gov/food-details/167765/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0119",
+      "id": "ING-0124",
       "nome": "Tâmara",
       "categoria": "fruta",
       "descricao_original": "Dates, medjool",
@@ -84243,13 +87276,13 @@
           "ndb_number": "9421",
           "descricao_original": "Dates, medjool",
           "link": "https://fdc.nal.usda.gov/food-details/168191/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]
     },
     {
-      "id": "ING-0120",
+      "id": "ING-0125",
       "nome": "Maçã fuji",
       "categoria": "fruta",
       "descricao_original": "Apples, fuji, with skin, raw",
@@ -84608,7 +87641,7 @@
           "ndb_number": "9504",
           "descricao_original": "Apples, fuji, with skin, raw",
           "link": "https://fdc.nal.usda.gov/food-details/1750340/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         },
         {
@@ -84619,7 +87652,7 @@
           "ndb_number": "9504",
           "descricao_original": "Apples, raw, fuji, with skin (Includes foods for USDA's Food Distribution Program)",
           "link": "https://fdc.nal.usda.gov/food-details/167793/nutrients",
-          "data_consulta": "2026-12-12",
+          "data_consulta": "2026-12-14",
           "licenca": "Domínio público (USDA)"
         }
       ]

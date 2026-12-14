@@ -1,0 +1,805 @@
+{
+  "descricao": "Aditivos identificados pelo número INS, com as classes funcionais do Codex Alimentarius (CXG 36-1989).",
+  "observacao": "Classe funcional é o uso possível do aditivo, não o uso num produto específico. A permissão de uso no Brasil depende da categoria do alimento (IN Anvisa 211/2023, Anexo III) e não foi conferida aqui.",
+  "gerado_em": "2026-12-14",
+  "fonte": {
+    "id_fonte": "CODEX-INS",
+    "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
+    "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
+    "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
+    "data_consulta": "2026-12-14"
+  },
+  "total": 18,
+  "aditivos": [
+    {
+      "id": "ADI-129",
+      "nome": "Vermelho allura AC",
+      "categoria": "aditivo",
+      "sinonimos": [
+        "red 40",
+        "fd&c red 40",
+        "allura red",
+        "vermelho allura",
+        "vermelho 40"
+      ],
+      "ins": "129",
+      "classes_funcionais_codex": [
+        "corante"
+      ],
+      "nome_no_codex": "Rojo allura AC",
+      "pagina_codex": "5",
+      "observacao": null,
+      "fontes": [
+        {
+          "id_fonte": "CODEX-INS",
+          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
+          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
+          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
+          "data_consulta": "2026-12-14",
+          "pagina": "CXG 36-1989, p. 5"
+        }
+      ],
+      "curadoria": {
+        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+      }
+    },
+    {
+      "id": "ADI-150D",
+      "nome": "Caramelo IV (processo sulfito-amônia)",
+      "categoria": "aditivo",
+      "sinonimos": [
+        "caramelo iv"
+      ],
+      "ins": "150d",
+      "classes_funcionais_codex": [
+        "corante"
+      ],
+      "nome_no_codex": "Caramelo IV - caramelo al sulfito amónico",
+      "pagina_codex": "6",
+      "observacao": "Só o caramelo IV. \"Caramel color\" sem número pode ser I, II, III ou IV: não ligar.",
+      "fontes": [
+        {
+          "id_fonte": "CODEX-INS",
+          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
+          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
+          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
+          "data_consulta": "2026-12-14",
+          "pagina": "CXG 36-1989, p. 6"
+        }
+      ],
+      "curadoria": {
+        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+      }
+    },
+    {
+      "id": "ADI-202",
+      "nome": "Sorbato de potássio",
+      "categoria": "aditivo",
+      "sinonimos": [
+        "potassium sorbate",
+        "sorbato de potassio"
+      ],
+      "ins": "202",
+      "classes_funcionais_codex": [
+        "conservador"
+      ],
+      "nome_no_codex": "Sorbato de potasio",
+      "pagina_codex": "8",
+      "observacao": null,
+      "fontes": [
+        {
+          "id_fonte": "CODEX-INS",
+          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
+          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
+          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
+          "data_consulta": "2026-12-14",
+          "pagina": "CXG 36-1989, p. 8"
+        }
+      ],
+      "curadoria": {
+        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+      }
+    },
+    {
+      "id": "ADI-270",
+      "nome": "Ácido lático",
+      "categoria": "aditivo",
+      "sinonimos": [
+        "lactic acid",
+        "acido latico",
+        "acido lactico"
+      ],
+      "ins": "270",
+      "classes_funcionais_codex": [
+        "regulador de acidez"
+      ],
+      "nome_no_codex": "Ácido láctico, L-, D-, y DL-",
+      "pagina_codex": "12",
+      "observacao": null,
+      "fontes": [
+        {
+          "id_fonte": "CODEX-INS",
+          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
+          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
+          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
+          "data_consulta": "2026-12-14",
+          "pagina": "CXG 36-1989, p. 12"
+        }
+      ],
+      "curadoria": {
+        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+      }
+    },
+    {
+      "id": "ADI-330",
+      "nome": "Ácido cítrico",
+      "categoria": "aditivo",
+      "sinonimos": [
+        "citric acid",
+        "acido citrico"
+      ],
+      "ins": "330",
+      "classes_funcionais_codex": [
+        "retentor de cor",
+        "antioxidante",
+        "regulador de acidez",
+        "sequestrante"
+      ],
+      "nome_no_codex": "Ácido cítrico",
+      "pagina_codex": "14",
+      "observacao": null,
+      "fontes": [
+        {
+          "id_fonte": "CODEX-INS",
+          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
+          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
+          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
+          "data_consulta": "2026-12-14",
+          "pagina": "CXG 36-1989, p. 14"
+        }
+      ],
+      "curadoria": {
+        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+      }
+    },
+    {
+      "id": "ADI-331",
+      "nome": "Citratos de sódio",
+      "categoria": "aditivo",
+      "sinonimos": [
+        "sodium citrate",
+        "citrato de sodio",
+        "citratos de sodio",
+        "trisodium citrate",
+        "citrato trissodico"
+      ],
+      "ins": "331",
+      "classes_funcionais_codex": [
+        "emulsificante",
+        "estabilizante",
+        "regulador de acidez",
+        "sal emulsificante",
+        "sequestrante"
+      ],
+      "nome_no_codex": "331(i) Citrato diácido sódico e 331(iii) Citrato trisódico",
+      "pagina_codex": "14-15",
+      "observacao": "Classes comuns a 331(i) e 331(iii), conferidas (331(ii) não conferido). Rótulos não dizem qual dos citratos é.",
+      "fontes": [
+        {
+          "id_fonte": "CODEX-INS",
+          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
+          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
+          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
+          "data_consulta": "2026-12-14",
+          "pagina": "CXG 36-1989, p. 14-15"
+        }
+      ],
+      "curadoria": {
+        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+      }
+    },
+    {
+      "id": "ADI-339II",
+      "nome": "Fosfato dissódico",
+      "categoria": "aditivo",
+      "sinonimos": [
+        "disodium phosphate",
+        "fosfato dissodico",
+        "fosfato de sodio dibasico"
+      ],
+      "ins": "339ii",
+      "classes_funcionais_codex": [
+        "emulsificante",
+        "espessante",
+        "estabilizante",
+        "umectante",
+        "regulador de acidez",
+        "sal emulsificante",
+        "sequestrante"
+      ],
+      "nome_no_codex": "Hidrogenofosfato disódico",
+      "pagina_codex": "17",
+      "observacao": null,
+      "fontes": [
+        {
+          "id_fonte": "CODEX-INS",
+          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
+          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
+          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
+          "data_consulta": "2026-12-14",
+          "pagina": "CXG 36-1989, p. 17"
+        }
+      ],
+      "curadoria": {
+        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+      }
+    },
+    {
+      "id": "ADI-340II",
+      "nome": "Fosfato dipotássico",
+      "categoria": "aditivo",
+      "sinonimos": [
+        "dipotassium phosphate",
+        "fosfato dipotassico"
+      ],
+      "ins": "340ii",
+      "classes_funcionais_codex": [
+        "emulsificante",
+        "espessante",
+        "estabilizante",
+        "umectante",
+        "regulador de acidez",
+        "sal emulsificante",
+        "sequestrante"
+      ],
+      "nome_no_codex": "Hidrogenofosfato dipotásico",
+      "pagina_codex": "18",
+      "observacao": null,
+      "fontes": [
+        {
+          "id_fonte": "CODEX-INS",
+          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
+          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
+          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
+          "data_consulta": "2026-12-14",
+          "pagina": "CXG 36-1989, p. 18"
+        }
+      ],
+      "curadoria": {
+        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+      }
+    },
+    {
+      "id": "ADI-401",
+      "nome": "Alginato de sódio",
+      "categoria": "aditivo",
+      "sinonimos": [
+        "sodium alginate",
+        "alginato de sodio"
+      ],
+      "ins": "401",
+      "classes_funcionais_codex": [
+        "gelificante",
+        "glaceante",
+        "emulsificante",
+        "espessante",
+        "espumante",
+        "estabilizante",
+        "umectante",
+        "agente de corpo",
+        "sequestrante",
+        "veículo"
+      ],
+      "nome_no_codex": "Alginato de sodio",
+      "pagina_codex": "23",
+      "observacao": null,
+      "fontes": [
+        {
+          "id_fonte": "CODEX-INS",
+          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
+          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
+          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
+          "data_consulta": "2026-12-14",
+          "pagina": "CXG 36-1989, p. 23"
+        }
+      ],
+      "curadoria": {
+        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+      }
+    },
+    {
+      "id": "ADI-418",
+      "nome": "Goma gelana",
+      "categoria": "aditivo",
+      "sinonimos": [
+        "gellan gum",
+        "goma gelana",
+        "gelana"
+      ],
+      "ins": "418",
+      "classes_funcionais_codex": [
+        "gelificante",
+        "espessante",
+        "estabilizante"
+      ],
+      "nome_no_codex": "Gelán",
+      "pagina_codex": "27",
+      "observacao": null,
+      "fontes": [
+        {
+          "id_fonte": "CODEX-INS",
+          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
+          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
+          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
+          "data_consulta": "2026-12-14",
+          "pagina": "CXG 36-1989, p. 27"
+        }
+      ],
+      "curadoria": {
+        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+      }
+    },
+    {
+      "id": "ADI-433",
+      "nome": "Polissorbato 80",
+      "categoria": "aditivo",
+      "sinonimos": [
+        "polysorbate 80",
+        "polissorbato 80"
+      ],
+      "ins": "433",
+      "classes_funcionais_codex": [
+        "emulsificante"
+      ],
+      "nome_no_codex": "Polioxietileno (20), monooleato de sorbitán",
+      "pagina_codex": "29",
+      "observacao": null,
+      "fontes": [
+        {
+          "id_fonte": "CODEX-INS",
+          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
+          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
+          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
+          "data_consulta": "2026-12-14",
+          "pagina": "CXG 36-1989, p. 29"
+        }
+      ],
+      "curadoria": {
+        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+      }
+    },
+    {
+      "id": "ADI-460I",
+      "nome": "Celulose microcristalina",
+      "categoria": "aditivo",
+      "sinonimos": [
+        "microcrystalline cellulose",
+        "cellulose gel",
+        "celulose microcristalina"
+      ],
+      "ins": "460i",
+      "classes_funcionais_codex": [
+        "glaceante",
+        "antiumectante",
+        "emulsificante",
+        "espessante",
+        "espumante",
+        "estabilizante",
+        "agente de corpo",
+        "veículo"
+      ],
+      "nome_no_codex": "Celulosa microcristalina",
+      "pagina_codex": "35",
+      "observacao": null,
+      "fontes": [
+        {
+          "id_fonte": "CODEX-INS",
+          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
+          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
+          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
+          "data_consulta": "2026-12-14",
+          "pagina": "CXG 36-1989, p. 35"
+        }
+      ],
+      "curadoria": {
+        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+      }
+    },
+    {
+      "id": "ADI-466",
+      "nome": "Carboximetilcelulose sódica (CMC)",
+      "categoria": "aditivo",
+      "sinonimos": [
+        "cellulose gum",
+        "carboxymethylcellulose",
+        "sodium carboxymethylcellulose",
+        "carboximetilcelulose",
+        "carboximetilcelulose sodica",
+        "cmc"
+      ],
+      "ins": "466",
+      "classes_funcionais_codex": [
+        "glaceante",
+        "agente de firmeza",
+        "gelificante",
+        "emulsificante",
+        "estabilizante",
+        "espessante",
+        "umectante",
+        "agente de corpo"
+      ],
+      "nome_no_codex": "Carboximetilcelulosa sódica",
+      "pagina_codex": "37",
+      "observacao": null,
+      "fontes": [
+        {
+          "id_fonte": "CODEX-INS",
+          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
+          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
+          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
+          "data_consulta": "2026-12-14",
+          "pagina": "CXG 36-1989, p. 37"
+        }
+      ],
+      "curadoria": {
+        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+      }
+    },
+    {
+      "id": "ADI-471",
+      "nome": "Mono e diglicerídeos de ácidos graxos",
+      "categoria": "aditivo",
+      "sinonimos": [
+        "mono and diglycerides",
+        "mono e diglycerides",
+        "mono e diglicerideos",
+        "monoglicerideos e diglicerideos de acidos graxos",
+        "mono e diglicerideos de acidos graxos"
+      ],
+      "ins": "471",
+      "classes_funcionais_codex": [
+        "antiespumante",
+        "emulsificante",
+        "glaceante",
+        "estabilizante"
+      ],
+      "nome_no_codex": "Mono- y di-glicéridos de ácidos grasos",
+      "pagina_codex": "37",
+      "observacao": null,
+      "fontes": [
+        {
+          "id_fonte": "CODEX-INS",
+          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
+          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
+          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
+          "data_consulta": "2026-12-14",
+          "pagina": "CXG 36-1989, p. 37"
+        }
+      ],
+      "curadoria": {
+        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+      }
+    },
+    {
+      "id": "ADI-516",
+      "nome": "Sulfato de cálcio",
+      "categoria": "aditivo",
+      "sinonimos": [
+        "calcium sulfate",
+        "sulfato de calcio"
+      ],
+      "ins": "516",
+      "classes_funcionais_codex": [
+        "melhorador de farinha",
+        "agente de firmeza",
+        "corante",
+        "estabilizante",
+        "regulador de acidez",
+        "sequestrante"
+      ],
+      "nome_no_codex": "Sulfato de calcio",
+      "pagina_codex": "42",
+      "observacao": null,
+      "fontes": [
+        {
+          "id_fonte": "CODEX-INS",
+          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
+          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
+          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
+          "data_consulta": "2026-12-14",
+          "pagina": "CXG 36-1989, p. 42"
+        }
+      ],
+      "curadoria": {
+        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+      }
+    },
+    {
+      "id": "ADI-950",
+      "nome": "Acessulfame de potássio",
+      "categoria": "aditivo",
+      "sinonimos": [
+        "acesulfame potassium",
+        "acesulfame k",
+        "acessulfame k",
+        "acessulfame de potassio",
+        "acesulfame de potassio"
+      ],
+      "ins": "950",
+      "classes_funcionais_codex": [
+        "realçador de sabor",
+        "edulcorante"
+      ],
+      "nome_no_codex": "Acesulfame potásico",
+      "pagina_codex": "50",
+      "observacao": null,
+      "fontes": [
+        {
+          "id_fonte": "CODEX-INS",
+          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
+          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
+          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
+          "data_consulta": "2026-12-14",
+          "pagina": "CXG 36-1989, p. 50"
+        }
+      ],
+      "curadoria": {
+        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+      }
+    },
+    {
+      "id": "ADI-951",
+      "nome": "Aspartame",
+      "categoria": "aditivo",
+      "sinonimos": [
+        "aspartame"
+      ],
+      "ins": "951",
+      "classes_funcionais_codex": [
+        "realçador de sabor",
+        "edulcorante"
+      ],
+      "nome_no_codex": "Aspartamo",
+      "pagina_codex": "50",
+      "observacao": null,
+      "fontes": [
+        {
+          "id_fonte": "CODEX-INS",
+          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
+          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
+          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
+          "data_consulta": "2026-12-14",
+          "pagina": "CXG 36-1989, p. 50"
+        }
+      ],
+      "curadoria": {
+        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+      }
+    },
+    {
+      "id": "ADI-14XX",
+      "nome": "Amidos modificados",
+      "categoria": "aditivo",
+      "sinonimos": [
+        "modified corn starch",
+        "modified food starch",
+        "modified starch",
+        "modified tapioca starch",
+        "amido modificado",
+        "amidos modificados",
+        "amido de milho modificado",
+        "amido de tapioca modificado"
+      ],
+      "ins": "14xx",
+      "classes_funcionais_codex": [
+        "emulsificante",
+        "espessante",
+        "estabilizante"
+      ],
+      "nome_no_codex": "Lista complementaria - Almidones modificados (1400-1452)",
+      "pagina_codex": "56-58",
+      "observacao": "Classes comuns aos amidos conferidos (1404, 1412, 1414, 1420, 1422, 1440, 1442, 1450). Rótulos raramente dizem qual amido modificado é.",
+      "fontes": [
+        {
+          "id_fonte": "CODEX-INS",
+          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
+          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
+          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
+          "data_consulta": "2026-12-14",
+          "pagina": "CXG 36-1989, p. 56-58"
+        }
+      ],
+      "curadoria": {
+        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+      }
+    }
+  ],
+  "classes_para_ingredientes_ja_cadastrados": [
+    {
+      "ingrediente_cadastro": "FUN-014",
+      "ins": "407",
+      "classes_funcionais_codex": [
+        "glaceante",
+        "gelificante",
+        "emulsificante",
+        "espessante",
+        "estabilizante",
+        "umectante",
+        "agente de corpo",
+        "veículo"
+      ],
+      "nome_no_codex": "Carragenina",
+      "pagina_codex": "25",
+      "observacao": null
+    },
+    {
+      "ingrediente_cadastro": "FUN-017",
+      "ins": "410",
+      "classes_funcionais_codex": [
+        "gelificante",
+        "emulsificante",
+        "espessante",
+        "estabilizante"
+      ],
+      "nome_no_codex": "Goma de semillas de algarrobo",
+      "pagina_codex": "26",
+      "observacao": null
+    },
+    {
+      "ingrediente_cadastro": "FUN-015",
+      "ins": "412",
+      "classes_funcionais_codex": [
+        "emulsificante",
+        "espessante",
+        "estabilizante"
+      ],
+      "nome_no_codex": "Goma guar",
+      "pagina_codex": "26",
+      "observacao": null
+    },
+    {
+      "ingrediente_cadastro": "FUN-016",
+      "ins": "415",
+      "classes_funcionais_codex": [
+        "emulsificante",
+        "espessante",
+        "espumante",
+        "estabilizante"
+      ],
+      "nome_no_codex": "Goma xantán",
+      "pagina_codex": "26",
+      "observacao": null
+    },
+    {
+      "ingrediente_cadastro": "FUN-004",
+      "ins": "420",
+      "classes_funcionais_codex": [
+        "edulcorante",
+        "espessante",
+        "estabilizante",
+        "umectante",
+        "agente de corpo",
+        "sequestrante"
+      ],
+      "nome_no_codex": "420(i) Sorbitol",
+      "pagina_codex": "27",
+      "observacao": null
+    },
+    {
+      "ingrediente_cadastro": "Gelatina em pó",
+      "ins": "428",
+      "classes_funcionais_codex": [
+        "gelificante",
+        "emulsificante",
+        "espessante",
+        "estabilizante",
+        "veículo"
+      ],
+      "nome_no_codex": "Gelatina",
+      "pagina_codex": "29",
+      "observacao": null
+    },
+    {
+      "ingrediente_cadastro": "FUN-013",
+      "ins": "440",
+      "classes_funcionais_codex": [
+        "glaceante",
+        "gelificante",
+        "emulsificante",
+        "espessante",
+        "estabilizante"
+      ],
+      "nome_no_codex": "Pectinas",
+      "pagina_codex": "29",
+      "observacao": null
+    },
+    {
+      "ingrediente_cadastro": "FUN-007",
+      "ins": "955",
+      "classes_funcionais_codex": [
+        "realçador de sabor",
+        "edulcorante"
+      ],
+      "nome_no_codex": "Sucralosa",
+      "pagina_codex": "50",
+      "observacao": null
+    },
+    {
+      "ingrediente_cadastro": "FUN-008",
+      "ins": "960a",
+      "classes_funcionais_codex": [
+        "edulcorante"
+      ],
+      "nome_no_codex": "Glicósidos de esteviol de Stevia rebaudiana Bertoni",
+      "pagina_codex": "51",
+      "observacao": "A ficha FUN-008 traz INS 960, e no Codex o número é 960a."
+    },
+    {
+      "ingrediente_cadastro": "FUN-003",
+      "ins": "965",
+      "classes_funcionais_codex": [
+        "edulcorante",
+        "emulsificante",
+        "espessante",
+        "estabilizante",
+        "umectante",
+        "agente de corpo"
+      ],
+      "nome_no_codex": "Maltitoles",
+      "pagina_codex": "51",
+      "observacao": null
+    },
+    {
+      "ingrediente_cadastro": "FUN-005",
+      "ins": "966",
+      "classes_funcionais_codex": [
+        "edulcorante",
+        "emulsificante",
+        "espessante"
+      ],
+      "nome_no_codex": "Lactitol",
+      "pagina_codex": "51",
+      "observacao": null
+    },
+    {
+      "ingrediente_cadastro": "FUN-002",
+      "ins": "967",
+      "classes_funcionais_codex": [
+        "edulcorante",
+        "emulsificante",
+        "espessante",
+        "estabilizante",
+        "umectante"
+      ],
+      "nome_no_codex": "Xilitol",
+      "pagina_codex": "51",
+      "observacao": null
+    },
+    {
+      "ingrediente_cadastro": "FUN-001",
+      "ins": "968",
+      "classes_funcionais_codex": [
+        "realçador de sabor",
+        "edulcorante",
+        "umectante"
+      ],
+      "nome_no_codex": "Eritritol",
+      "pagina_codex": "52",
+      "observacao": null
+    },
+    {
+      "ingrediente_cadastro": "FUN-009",
+      "ins": "1200",
+      "classes_funcionais_codex": [
+        "glaceante",
+        "espessante",
+        "estabilizante",
+        "umectante",
+        "agente de corpo"
+      ],
+      "nome_no_codex": "Polidextrosas",
+      "pagina_codex": "53",
+      "observacao": null
+    }
+  ]
+}

@@ -471,6 +471,15 @@
 2257045;Whey protein isolado (Foundation);Almond milk, unsweetened, plain, refrigerated;faltam as palavras: whey, isolate
 1999631;Whey protein isolado (Foundation);Almond milk, unsweetened, plain, shelf stable;faltam as palavras: whey, isolate
 2257046;Whey protein isolado (Foundation);Oat milk, unsweetened, plain, refrigerated;faltam as palavras: whey, isolate
+334194;Água (Foundation);Fish, tuna, light, canned in water, drained solids;faltam as palavras: tap
+332397;Água (Foundation);Ham, sliced, pre-packaged, deli meat (96%fat free, water added);faltam as palavras: tap
+748323;Xarope de milho rico em frutose (Foundation);Oil, corn;faltam as palavras: high-fructose
+2779266;Xarope de milho rico em frutose (Foundation);Corn, flour, pre-gelatinized;faltam as palavras: high-fructose
+2779242;Xarope de milho rico em frutose (Foundation);Mushroom corn, puffed, organic;faltam as palavras: high-fructose
+2758997;Xarope de milho rico em frutose (Foundation);Tortilla, corn, shelf stable;faltam as palavras: high-fructose
+790276;Xarope de milho rico em frutose (Foundation);Flour, corn, yellow, fine meal, enriched;faltam as palavras: high-fructose
+2710826;Xarope de milho rico em frutose (Foundation);Corn, sweet, yellow and white kernels,  fresh, raw;faltam as palavras: high-fructose
+2710835;Xarope de milho rico em frutose (Foundation);Corn flour, masa harina, white or yellow, dry, raw;faltam as palavras: high-fructose
 2685576;Graviola (Foundation);Beets, raw;faltam as palavras: soursop
 747447;Graviola (Foundation);Broccoli, raw;faltam as palavras: soursop
 2685573;Graviola (Foundation);Cauliflower, raw;faltam as palavras: soursop
@@ -535,6 +544,14 @@
 2346405;Ameixa (Foundation);Celery, raw;faltam as palavras: plums
 2685574;Ameixa (Foundation);Collards, raw;faltam as palavras: plums
 2685577;Ameixa (Foundation);Eggplant, raw;faltam as palavras: plums
+746773;Pera (Foundation);Pears, raw, bartlett;palavra proibida: bartlett
+2710836;Pera (Foundation);Pear, Anjou, green, with skin, raw;faltam as palavras: pears
+2685576;Pera (Foundation);Beets, raw;faltam as palavras: pears
+747447;Pera (Foundation);Broccoli, raw;faltam as palavras: pears
+2685573;Pera (Foundation);Cauliflower, raw;faltam as palavras: pears
+2346405;Pera (Foundation);Celery, raw;faltam as palavras: pears
+2685574;Pera (Foundation);Collards, raw;faltam as palavras: pears
+2685577;Pera (Foundation);Eggplant, raw;faltam as palavras: pears
 168164;Uva-passa (SR Legacy);Raisins, golden, seedless;palavra proibida: golden
 2758976;Coco ralado (Foundation);Cranberries, dried, sweetened;faltam as palavras: coconut
 2515374;Coco ralado (Foundation);Nuts, cashew nuts, raw;faltam as palavras: coconut, dried
@@ -659,6 +676,15 @@
 174288;Banana verde (farinha) (SR Legacy);Chickpea flour (besan);faltam as palavras: banana
 174267;Banana verde (farinha) (SR Legacy);Peanut flour, defatted;faltam as palavras: banana
 168898;Banana verde (farinha) (SR Legacy);Rice flour, brown;faltam as palavras: banana
+170569;Castanha-do-pará (SR Legacy);Nuts, brazilnuts, dried, unblanched;faltam as palavras: raw
+170162;Castanha-do-pará (SR Legacy);Nuts, cashew nuts, raw;faltam as palavras: brazilnuts
+170584;Castanha-do-pará (SR Legacy);Nuts, ginkgo nuts, raw;faltam as palavras: brazilnuts
+170178;Castanha-do-pará (SR Legacy);Nuts, macadamia nuts, raw;faltam as palavras: brazilnuts
+170184;Castanha-do-pará (SR Legacy);Nuts, pistachio nuts, raw;faltam as palavras: brazilnuts
+170157;Castanha-do-pará (SR Legacy);Nuts, acorns, raw;faltam as palavras: brazilnuts
+170164;Castanha-do-pará (SR Legacy);Nuts, chestnuts, chinese, raw;faltam as palavras: brazilnuts
+169413;Castanha-do-pará (SR Legacy);Nuts, chestnuts, japanese, raw;faltam as palavras: brazilnuts
+170575;Castanha-do-pará (SR Legacy);Nuts, chestnuts, european, raw, peeled;faltam as palavras: brazilnuts
 2685580;Pasta de amendoim (Foundation);Tomato, paste, canned, without salt added;faltam as palavras: peanut butter, smooth
 326196;Pasta de amendoim (Foundation);Kale, frozen, cooked, boiled, drained, without salt;faltam as palavras: peanut butter, smooth
 2262072;Pasta de amendoim (Foundation);Peanut butter, creamy;faltam as palavras: smooth, without salt
@@ -729,7 +755,6 @@
 2779261;Noz-moscada (Foundation);Brown rice, flour, coarse ground, pre-gelatinized, organic;faltam as palavras: nutmeg
 746781;Noz-moscada (Foundation);Sausage, pork, chorizo, link or ground, cooked, pan-fried;faltam as palavras: nutmeg
 326698;Cardamomo (Foundation);Mustard, prepared, yellow;faltam as palavras: cardamom
-746775;Cardamomo (Foundation);Salt, table, iodized;faltam as palavras: cardamom
 2515380;Erva-doce (anis) (Foundation);Seeds, pumpkin seeds (pepitas), raw;faltam as palavras: anise
 2515381;Erva-doce (anis) (Foundation);Seeds, sunflower seed, kernel, raw;faltam as palavras: anise
 325524;Erva-doce (anis) (Foundation);Seeds, sunflower seed kernels, dry roasted, with salt added;faltam as palavras: anise
@@ -792,127 +817,3 @@
 2646173;Chantilly (creme batido) (Foundation);Beef, round, top round, boneless, choice, raw;faltam as palavras: whipped, topping, pressurized
 746761;Chantilly (creme batido) (Foundation);"Beef, round, top round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw";faltam as palavras: whipped, topping, pressurized
 746759;Chantilly (creme batido) (Foundation);"Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw";faltam as palavras: whipped, topping, pressurized
-746773;Pera (Foundation);Pears, raw, bartlett;palavra proibida: bartlett
-2710836;Pera (Foundation);Pear, Anjou, green, with skin, raw;faltam as palavras: pears
-2685576;Pera (Foundation);Beets, raw;faltam as palavras: pears
-747447;Pera (Foundation);Broccoli, raw;faltam as palavras: pears
-2685573;Pera (Foundation);Cauliflower, raw;faltam as palavras: pears
-2346405;Pera (Foundation);Celery, raw;faltam as palavras: pears
-2685574;Pera (Foundation);Collards, raw;faltam as palavras: pears
-2685577;Pera (Foundation);Eggplant, raw;faltam as palavras: pears
-2257045;Leite sem lactose (Foundation);Almond milk, unsweetened, plain, refrigerated;faltam as palavras: lactose
-2259796;Leite sem lactose (Foundation);Cheese, feta, whole milk, crumbled;faltam as palavras: lactose
-2257046;Leite sem lactose (Foundation);Oat milk, unsweetened, plain, refrigerated;faltam as palavras: lactose
-2257044;Leite sem lactose (Foundation);Soy milk, sweetened, plain, refrigerated;faltam as palavras: lactose
-2259794;Leite sem lactose (Foundation);Yogurt, Greek, plain, whole milk;faltam as palavras: lactose
-1999631;Leite sem lactose (Foundation);Almond milk, unsweetened, plain, shelf stable;faltam as palavras: lactose
-173559;Leite sem lactose (SR Legacy);Infant formula, ABBOTT NUTRITION, SIMILAC, SENSITIVE, (LACTOSE FREE), powder, with ARA and DHA;faltam as palavras: milk
-167686;Leite sem lactose (SR Legacy);Milk dessert, frozen, milk-fat free, chocolate;faltam as palavras: lactose
-172325;Leite sem lactose (SR Legacy);Infant formula, ABBOTT NUTRITION, SIMILAC, SENSITIVE (LACTOSE FREE) ready-to-feed, with ARA and DHA;faltam as palavras: milk
-173558;Leite sem lactose (SR Legacy);Infant formula, ABBOTT NUTRITION, SIMILAC, SENSITIVE, (LACTOSE FREE), liquid concentrate, with ARA and DHA;faltam as palavras: milk
-168003;Leite sem lactose (SR Legacy);Glutino, Gluten Free Wafers, Milk Chocolate;faltam as palavras: lactose
-167703;Leite sem lactose (SR Legacy);Cheese, cottage, lowfat, 1% milkfat, lactose reduced;palavra proibida: cheese
-173184;Leite sem lactose (SR Legacy);Beverages, chocolate malt, powder, prepared with fat free milk;faltam as palavras: lactose
-171303;Leite sem lactose (SR Legacy);Milk, chocolate, fat free, with added vitamin A and vitamin D;faltam as palavras: lactose
-169868;Leite sem lactose (SR Legacy);Milk, fluid, nonfat, calcium fortified (fat free or skim);faltam as palavras: lactose
-171270;Leite sem lactose (SR Legacy);Milk, nonfat, fluid, with added nonfat milk solids, vitamin A and vitamin D (fat free or skim);faltam as palavras: lactose
-328637;Mascarpone (Foundation);Cheese, cheddar;faltam as palavras: mascarpone
-746767;Mascarpone (Foundation);Cheese, swiss;faltam as palavras: mascarpone
-747429;Mascarpone (Foundation);Cheese, American, restaurant;faltam as palavras: mascarpone
-2647443;Mascarpone (Foundation);Cheese, cotija, solid;faltam as palavras: mascarpone
-2647441;Mascarpone (Foundation);Cheese, oaxaca, solid;faltam as palavras: mascarpone
-325036;Mascarpone (Foundation);Cheese, parmesan, grated;faltam as palavras: mascarpone
-2647440;Mascarpone (Foundation);Cheese, provolone, sliced;faltam as palavras: mascarpone
-2647439;Mascarpone (Foundation);Cheese, pasteurized process cheese food or product, American, singles;faltam as palavras: mascarpone
-2647438;Mascarpone (Foundation);Cheese, monterey jack, solid;faltam as palavras: mascarpone
-2259795;Mascarpone (Foundation);Cheese, parmesan, grated, refrigerated;faltam as palavras: mascarpone
-169081;Mascarpone (SR Legacy);Cheese spread, cream cheese base;faltam as palavras: mascarpone
-167944;Mascarpone (SR Legacy);Bread, cheese;faltam as palavras: mascarpone
-172175;Mascarpone (SR Legacy);Cheese, blue;faltam as palavras: mascarpone
-172176;Mascarpone (SR Legacy);Cheese, brick;faltam as palavras: mascarpone
-172177;Mascarpone (SR Legacy);Cheese, brie;faltam as palavras: mascarpone
-172178;Mascarpone (SR Legacy);Cheese, camembert;faltam as palavras: mascarpone
-173413;Mascarpone (SR Legacy);Cheese, caraway;faltam as palavras: mascarpone
-173415;Mascarpone (SR Legacy);Cheese, cheshire;faltam as palavras: mascarpone
-173416;Mascarpone (SR Legacy);Cheese, colby;faltam as palavras: mascarpone
-2003586;Banana verde (farinha) (Foundation);Flour, 00;faltam as palavras: banana
-2261420;Banana verde (farinha) (Foundation);Flour, almond;faltam as palavras: banana
-2512371;Banana verde (farinha) (Foundation);Flour, amaranth;faltam as palavras: banana
-2512376;Banana verde (farinha) (Foundation);Flour, barley;faltam as palavras: banana
-2512374;Banana verde (farinha) (Foundation);Flour, buckwheat;faltam as palavras: banana
-2512377;Banana verde (farinha) (Foundation);Flour, cassava;faltam as palavras: banana
-2515377;Banana verde (farinha) (Foundation);Flour, chestnut;faltam as palavras: banana
-2515382;Banana verde (farinha) (Foundation);Flour, coconut;faltam as palavras: banana
-2261422;Banana verde (farinha) (Foundation);Flour, potato;faltam as palavras: banana
-2512372;Banana verde (farinha) (Foundation);Flour, quinoa;faltam as palavras: banana
-173945;Banana verde (farinha) (SR Legacy);Bananas, dehydrated, or banana powder;faltam as palavras: flour
-170684;Banana verde (farinha) (SR Legacy);Arrowroot flour;faltam as palavras: banana
-173755;Banana verde (farinha) (SR Legacy);Carob flour;faltam as palavras: banana
-172023;Banana verde (farinha) (SR Legacy);Millet flour;faltam as palavras: banana
-168446;Banana verde (farinha) (SR Legacy);Potato flour;faltam as palavras: banana
-169739;Banana verde (farinha) (SR Legacy);Barley flour or meal;faltam as palavras: banana
-169740;Banana verde (farinha) (SR Legacy);Barley malt flour;faltam as palavras: banana
-174288;Banana verde (farinha) (SR Legacy);Chickpea flour (besan);faltam as palavras: banana
-174267;Banana verde (farinha) (SR Legacy);Peanut flour, defatted;faltam as palavras: banana
-168898;Banana verde (farinha) (SR Legacy);Rice flour, brown;faltam as palavras: banana
-170569;Castanha-do-pará (SR Legacy);Nuts, brazilnuts, dried, unblanched;faltam as palavras: raw
-170584;Castanha-do-pará (SR Legacy);Nuts, ginkgo nuts, raw;faltam as palavras: brazilnuts
-170157;Castanha-do-pará (SR Legacy);Nuts, acorns, raw;faltam as palavras: brazilnuts
-170164;Castanha-do-pará (SR Legacy);Nuts, chestnuts, chinese, raw;faltam as palavras: brazilnuts
-169413;Castanha-do-pará (SR Legacy);Nuts, chestnuts, japanese, raw;faltam as palavras: brazilnuts
-170575;Castanha-do-pará (SR Legacy);Nuts, chestnuts, european, raw, peeled;faltam as palavras: brazilnuts
-2257045;Leite sem lactose (Foundation);Almond milk, unsweetened, plain, refrigerated;faltam as palavras: lactose
-2259796;Leite sem lactose (Foundation);Cheese, feta, whole milk, crumbled;faltam as palavras: lactose
-2257046;Leite sem lactose (Foundation);Oat milk, unsweetened, plain, refrigerated;faltam as palavras: lactose
-2257044;Leite sem lactose (Foundation);Soy milk, sweetened, plain, refrigerated;faltam as palavras: lactose
-2259794;Leite sem lactose (Foundation);Yogurt, Greek, plain, whole milk;faltam as palavras: lactose
-1999631;Leite sem lactose (Foundation);Almond milk, unsweetened, plain, shelf stable;faltam as palavras: lactose
-173559;Leite sem lactose (SR Legacy);Infant formula, ABBOTT NUTRITION, SIMILAC, SENSITIVE, (LACTOSE FREE), powder, with ARA and DHA;faltam as palavras: milk
-167686;Leite sem lactose (SR Legacy);Milk dessert, frozen, milk-fat free, chocolate;faltam as palavras: lactose
-172325;Leite sem lactose (SR Legacy);Infant formula, ABBOTT NUTRITION, SIMILAC, SENSITIVE (LACTOSE FREE) ready-to-feed, with ARA and DHA;faltam as palavras: milk
-173558;Leite sem lactose (SR Legacy);Infant formula, ABBOTT NUTRITION, SIMILAC, SENSITIVE, (LACTOSE FREE), liquid concentrate, with ARA and DHA;faltam as palavras: milk
-168003;Leite sem lactose (SR Legacy);Glutino, Gluten Free Wafers, Milk Chocolate;faltam as palavras: lactose
-167703;Leite sem lactose (SR Legacy);Cheese, cottage, lowfat, 1% milkfat, lactose reduced;palavra proibida: cheese
-173184;Leite sem lactose (SR Legacy);Beverages, chocolate malt, powder, prepared with fat free milk;faltam as palavras: lactose
-171303;Leite sem lactose (SR Legacy);Milk, chocolate, fat free, with added vitamin A and vitamin D;faltam as palavras: lactose
-169868;Leite sem lactose (SR Legacy);Milk, fluid, nonfat, calcium fortified (fat free or skim);faltam as palavras: lactose
-171270;Leite sem lactose (SR Legacy);Milk, nonfat, fluid, with added nonfat milk solids, vitamin A and vitamin D (fat free or skim);faltam as palavras: lactose
-328637;Mascarpone (Foundation);Cheese, cheddar;faltam as palavras: mascarpone
-746767;Mascarpone (Foundation);Cheese, swiss;faltam as palavras: mascarpone
-747429;Mascarpone (Foundation);Cheese, American, restaurant;faltam as palavras: mascarpone
-2647443;Mascarpone (Foundation);Cheese, cotija, solid;faltam as palavras: mascarpone
-2647441;Mascarpone (Foundation);Cheese, oaxaca, solid;faltam as palavras: mascarpone
-325036;Mascarpone (Foundation);Cheese, parmesan, grated;faltam as palavras: mascarpone
-2647440;Mascarpone (Foundation);Cheese, provolone, sliced;faltam as palavras: mascarpone
-2647439;Mascarpone (Foundation);Cheese, pasteurized process cheese food or product, American, singles;faltam as palavras: mascarpone
-2647438;Mascarpone (Foundation);Cheese, monterey jack, solid;faltam as palavras: mascarpone
-2259795;Mascarpone (Foundation);Cheese, parmesan, grated, refrigerated;faltam as palavras: mascarpone
-169081;Mascarpone (SR Legacy);Cheese spread, cream cheese base;faltam as palavras: mascarpone
-167944;Mascarpone (SR Legacy);Bread, cheese;faltam as palavras: mascarpone
-172175;Mascarpone (SR Legacy);Cheese, blue;faltam as palavras: mascarpone
-172176;Mascarpone (SR Legacy);Cheese, brick;faltam as palavras: mascarpone
-172177;Mascarpone (SR Legacy);Cheese, brie;faltam as palavras: mascarpone
-172178;Mascarpone (SR Legacy);Cheese, camembert;faltam as palavras: mascarpone
-173413;Mascarpone (SR Legacy);Cheese, caraway;faltam as palavras: mascarpone
-173415;Mascarpone (SR Legacy);Cheese, cheshire;faltam as palavras: mascarpone
-173416;Mascarpone (SR Legacy);Cheese, colby;faltam as palavras: mascarpone
-2003586;Banana verde (farinha) (Foundation);Flour, 00;faltam as palavras: banana
-2261420;Banana verde (farinha) (Foundation);Flour, almond;faltam as palavras: banana
-2512371;Banana verde (farinha) (Foundation);Flour, amaranth;faltam as palavras: banana
-2512376;Banana verde (farinha) (Foundation);Flour, barley;faltam as palavras: banana
-2512374;Banana verde (farinha) (Foundation);Flour, buckwheat;faltam as palavras: banana
-2512377;Banana verde (farinha) (Foundation);Flour, cassava;faltam as palavras: banana
-2515377;Banana verde (farinha) (Foundation);Flour, chestnut;faltam as palavras: banana
-2515382;Banana verde (farinha) (Foundation);Flour, coconut;faltam as palavras: banana
-2261422;Banana verde (farinha) (Foundation);Flour, potato;faltam as palavras: banana
-2512372;Banana verde (farinha) (Foundation);Flour, quinoa;faltam as palavras: banana
-173945;Banana verde (farinha) (SR Legacy);Bananas, dehydrated, or banana powder;faltam as palavras: flour
-170684;Banana verde (farinha) (SR Legacy);Arrowroot flour;faltam as palavras: banana
-173755;Banana verde (farinha) (SR Legacy);Carob flour;faltam as palavras: banana
-172023;Banana verde (farinha) (SR Legacy);Millet flour;faltam as palavras: banana
-168446;Banana verde (farinha) (SR Legacy);Potato flour;faltam as palavras: banana
-169739;Banana verde (farinha) (SR Legacy);Barley flour or meal;faltam as palavras: banana
-169740;Banana verde (farinha) (SR Legacy);Barley malt flour;faltam as palavras: banana
-174288;Banana verde (farinha) (SR Legacy);Chickpea flour (besan);faltam as palavras: banana
-174267;Banana verde (farinha) (SR Legacy);Peanut flour, defatted;faltam as palavras: banana
-168898;Banana verde (farinha) (SR Legacy);Rice flour, brown;faltam as palavras: banana

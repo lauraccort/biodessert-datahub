@@ -215,6 +215,13 @@ INGREDIENTES_BASICOS = {
     "Canela em pó": ("aroma/especiaria", "spices cinnamon ground", ["cinnamon", "ground"], []),
     "Whey protein isolado": ("proteína", "beverages whey protein powder isolate",
                              ["whey", "isolate"], []),
+    "Água": ("outro", "water tap drinking", ["water", "tap"],
+             ["bottled", "mineral", "coconut", "flavored", "carbonated", "tonic"]),
+    "Sal": ("outro", "salt table", ["salt", "table"], []),
+    "Xarope de milho rico em frutose": ("açúcar", "syrups corn high-fructose",
+                                         ["high-fructose"], []),
+    "Óleo de girassol": ("gordura", "oil sunflower linoleic", ["oil", "sunflower"],
+                         ["hydrogenated", "seeds", "kernels"]),
 
     # ---- ampliação de 11/12/2026 ----
     # Frutas. Frutas brasileiras como açaí, cupuaçu, caju, cajá, umbu e jabuticaba não existem no

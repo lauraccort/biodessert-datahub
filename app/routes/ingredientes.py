@@ -3,6 +3,7 @@
 from fastapi import APIRouter, HTTPException, Query
 
 from app.dados import FORMULACOES, INGREDIENTES, contem, simplificar
+from app.funcoes import achar_funcao
 from app.routes.formulacoes import usa_ingrediente
 
 router = APIRouter(prefix="/ingredientes", tags=["Ingredientes"])
@@ -14,13 +15,17 @@ def listar_ingredientes(
                                                "ou código INS. Ex.: morango, estévia, 407"),
     categoria: str | None = Query(None, description="Ex.: fruta, base láctea, poliol, edulcorante, "
                                                     "gelificante"),
-    origem: str | None = Query(None, description="FoodData Central ou ficha de ingrediente "
-                                                 "funcional (basta parte: fdc, ficha, funcional)"),
+    origem: str | None = Query(None, description="FoodData Central, ficha de ingrediente "
+                                                 "funcional ou aditivo (basta parte: fdc, ficha, "
+                                                 "aditivo)"),
+    funcao: str | None = Query(None, description="Função em alguma fonte (ficha, Codex ou "
+                                                 "artigo). Ex.: espessante, adoçante, prebiótico"),
     componente: str | None = Query(None, description="Mostrar só os componentes que contêm "
                                                      "este texto. Ex.: calcium, vitamin c"),
 ):
-    """Lista os ingredientes do FoodData Central e as fichas de ingredientes funcionais
-    (polióis, edulcorantes, fibras e gomas), com filtros opcionais."""
+    """Lista os ingredientes do FoodData Central, as fichas de ingredientes funcionais
+    (polióis, edulcorantes, fibras e gomas) e os aditivos identificados pelo INS, com filtros
+    opcionais. O campo "funcoes" reúne as funções de cada ingrediente e a fonte de cada uma."""
     resultado = INGREDIENTES
     if origem:
         alvo = "FoodData Central" if simplificar(origem) in ("fdc", "usda") else origem
@@ -31,6 +36,9 @@ def listar_ingredientes(
                                *i.get("sinonimos", []))]
     if categoria:
         resultado = [i for i in resultado if contem(categoria, i.get("categoria"))]
+    if funcao:
+        padrao = achar_funcao(funcao)
+        resultado = [i for i in resultado if any(f["funcao"] == padrao for f in i["funcoes"])]
     if componente:
         # só os ingredientes do FDC têm composição; as fichas passam sem alteração
         resultado = [dict(i, composicao=[c for c in i["composicao"]
@@ -42,7 +50,8 @@ def listar_ingredientes(
 
 @router.get("/{id_ingrediente}", summary="Obter ingrediente")
 def obter_ingrediente(id_ingrediente: str):
-    """Um ingrediente pelo código do DataHub. Ex.: ING-0001 (FDC) ou FUN-001 (ficha)"""
+    """Um ingrediente pelo código do DataHub. Ex.: ING-0001 (FDC), FUN-001 (ficha) ou
+    ADI-202 (aditivo pelo INS)"""
     for i in INGREDIENTES:
         if i["id"].lower() == id_ingrediente.lower():
             return i

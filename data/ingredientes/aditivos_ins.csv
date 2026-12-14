@@ -1,0 +1,33 @@
+ins;nome;nome_no_codex;classes_funcionais;pagina;ingrediente_cadastro;sinonimos;observacao
+129;Vermelho allura AC;Rojo allura AC;corante;5;;red 40|fd&c red 40|allura red|vermelho allura|vermelho 40;
+150d;Caramelo IV (processo sulfito-amônia);Caramelo IV - caramelo al sulfito amónico;corante;6;;caramelo iv;"Só o caramelo IV. ""Caramel color"" sem número pode ser I, II, III ou IV: não ligar."
+202;Sorbato de potássio;Sorbato de potasio;conservador;8;;potassium sorbate|sorbato de potassio;
+270;Ácido lático;Ácido láctico, L-, D-, y DL-;regulador de acidez;12;;lactic acid|acido latico|acido lactico;
+330;Ácido cítrico;Ácido cítrico;retentor de cor|antioxidante|regulador de acidez|sequestrante;14;;citric acid|acido citrico;
+331;Citratos de sódio;331(i) Citrato diácido sódico e 331(iii) Citrato trisódico;emulsificante|estabilizante|regulador de acidez|sal emulsificante|sequestrante;14-15;;sodium citrate|citrato de sodio|citratos de sodio|trisodium citrate|citrato trissodico;Classes comuns a 331(i) e 331(iii), conferidas (331(ii) não conferido). Rótulos não dizem qual dos citratos é.
+339ii;Fosfato dissódico;Hidrogenofosfato disódico;emulsificante|espessante|estabilizante|umectante|regulador de acidez|sal emulsificante|sequestrante;17;;disodium phosphate|fosfato dissodico|fosfato de sodio dibasico;
+340ii;Fosfato dipotássico;Hidrogenofosfato dipotásico;emulsificante|espessante|estabilizante|umectante|regulador de acidez|sal emulsificante|sequestrante;18;;dipotassium phosphate|fosfato dipotassico;
+401;Alginato de sódio;Alginato de sodio;gelificante|glaceante|emulsificante|espessante|espumante|estabilizante|umectante|agente de corpo|sequestrante|veículo;23;;sodium alginate|alginato de sodio;
+407;Carragena;Carragenina;glaceante|gelificante|emulsificante|espessante|estabilizante|umectante|agente de corpo|veículo;25;FUN-014;;
+410;Goma jataí (alfarroba);Goma de semillas de algarrobo;gelificante|emulsificante|espessante|estabilizante;26;FUN-017;;
+412;Goma guar;Goma guar;emulsificante|espessante|estabilizante;26;FUN-015;;
+415;Goma xantana;Goma xantán;emulsificante|espessante|espumante|estabilizante;26;FUN-016;;
+418;Goma gelana;Gelán;gelificante|espessante|estabilizante;27;;gellan gum|goma gelana|gelana;
+420;Sorbitol;420(i) Sorbitol;edulcorante|espessante|estabilizante|umectante|agente de corpo|sequestrante;27;FUN-004;;
+428;Gelatina;Gelatina;gelificante|emulsificante|espessante|estabilizante|veículo;29;Gelatina em pó;;
+433;Polissorbato 80;Polioxietileno (20), monooleato de sorbitán;emulsificante;29;;polysorbate 80|polissorbato 80;
+440;Pectina;Pectinas;glaceante|gelificante|emulsificante|espessante|estabilizante;29;FUN-013;;
+460i;Celulose microcristalina;Celulosa microcristalina;glaceante|antiumectante|emulsificante|espessante|espumante|estabilizante|agente de corpo|veículo;35;;microcrystalline cellulose|cellulose gel|celulose microcristalina;
+466;Carboximetilcelulose sódica (CMC);Carboximetilcelulosa sódica;glaceante|agente de firmeza|gelificante|emulsificante|estabilizante|espessante|umectante|agente de corpo;37;;cellulose gum|carboxymethylcellulose|sodium carboxymethylcellulose|carboximetilcelulose|carboximetilcelulose sodica|cmc;
+471;Mono e diglicerídeos de ácidos graxos;Mono- y di-glicéridos de ácidos grasos;antiespumante|emulsificante|glaceante|estabilizante;37;;mono and diglycerides|mono e diglycerides|mono e diglicerideos|monoglicerideos e diglicerideos de acidos graxos|mono e diglicerideos de acidos graxos;
+516;Sulfato de cálcio;Sulfato de calcio;melhorador de farinha|agente de firmeza|corante|estabilizante|regulador de acidez|sequestrante;42;;calcium sulfate|sulfato de calcio;
+950;Acessulfame de potássio;Acesulfame potásico;realçador de sabor|edulcorante;50;;acesulfame potassium|acesulfame k|acessulfame k|acessulfame de potassio|acesulfame de potassio;
+951;Aspartame;Aspartamo;realçador de sabor|edulcorante;50;;aspartame;
+955;Sucralose;Sucralosa;realçador de sabor|edulcorante;50;FUN-007;;
+960a;Glicosídeos de esteviol;Glicósidos de esteviol de Stevia rebaudiana Bertoni;edulcorante;51;FUN-008;;A ficha FUN-008 traz INS 960, e no Codex o número é 960a.
+965;Maltitol;Maltitoles;edulcorante|emulsificante|espessante|estabilizante|umectante|agente de corpo;51;FUN-003;;
+966;Lactitol;Lactitol;edulcorante|emulsificante|espessante;51;FUN-005;;
+967;Xilitol;Xilitol;edulcorante|emulsificante|espessante|estabilizante|umectante;51;FUN-002;;
+968;Eritritol;Eritritol;realçador de sabor|edulcorante|umectante;52;FUN-001;;
+1200;Polidextrose;Polidextrosas;glaceante|espessante|estabilizante|umectante|agente de corpo;53;FUN-009;;
+14xx;Amidos modificados;Lista complementaria - Almidones modificados (1400-1452);emulsificante|espessante|estabilizante;56-58;;modified corn starch|modified food starch|modified starch|modified tapioca starch|amido modificado|amidos modificados|amido de milho modificado|amido de tapioca modificado;Classes comuns aos amidos conferidos (1404, 1412, 1414, 1420, 1422, 1440, 1442, 1450). Rótulos raramente dizem qual amido modificado é.

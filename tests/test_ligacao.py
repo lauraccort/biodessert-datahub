@@ -103,5 +103,23 @@ class TestRotas(unittest.TestCase):
             self.assertEqual(cliente.get("/ingredientes/ING-9/formulacoes").status_code, 404)
 
 
+class TestAditivos(unittest.TestCase):
+    def test_sinonimos_dos_aditivos_viram_regras(self):
+        import json
+        import tempfile
+        dados = {"aditivos": [{"id": "ADI-202", "nome": "Sorbato de potássio", "ins": "202",
+                               "sinonimos": ["potassium sorbate"]}]}
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
+            json.dump(dados, f)
+        with mock.patch.object(lig, "ARQ_ADITIVOS", f.name):
+            cadastro = {"adi 202": ("ADI-202", "Sorbato de potássio")}
+            regras = lig.regras_dos_aditivos(cadastro, {"sorbato de potassio"})
+        # o nome já estava em sinonimos.csv: só o sinônimo em inglês entra
+        self.assertEqual([r[0] for r in regras], ["potassium sorbate"])
+        texto = "POTASSIUM SORBATE (TO MAINTAIN FRESHNESS)"
+        self.assertEqual([i["id"] for i in lig.ligar(texto, None, regras)["ingredientes"]],
+                         ["ADI-202"])
+
+
 if __name__ == "__main__":
     unittest.main()

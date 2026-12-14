@@ -52,6 +52,14 @@ FUNCIONAIS = {
         "energia_kcal_por_g": {"valor": "não aplicável", "fonte": None},
         "fontes": [{"id_fonte": "F03", "referencia": "WHO/JECFA. Steviol glycosides"}]}],
 }
+ADITIVOS = {
+    "gerado_em": "2026-01-01", "aditivos": [],
+    "classes_para_ingredientes_ja_cadastrados": [{
+        "ingrediente_cadastro": "FUN-001", "ins": "960a", "pagina_codex": "51",
+        "classes_funcionais_codex": ["edulcorante"]}],
+}
+(PASTA / "aditivos.json").write_text(json.dumps(ADITIVOS), encoding="utf-8")
+os.environ["BIODESSERT_B_ADITIVOS"] = str(PASTA / "aditivos.json")
 (PASTA / "ingredientes.json").write_text(json.dumps(INGREDIENTES), encoding="utf-8")
 (PASTA / "funcionais.json").write_text(json.dumps(FUNCIONAIS), encoding="utf-8")
 os.environ["BIODESSERT_B_FUNCIONAIS"] = str(PASTA / "funcionais.json")
@@ -132,6 +140,33 @@ class TestAPI(unittest.TestCase):
     def test_fontes_filtradas(self):
         r = cliente.get("/fontes", params={"base": "artigo"})
         self.assertEqual(r.json()["total"], 1)
+
+    # ------------------------------------------------------------ funções e qualidade
+    def test_funcoes(self):
+        nomes = [f["funcao"] for f in cliente.get("/funcoes").json()["funcoes"]]
+        self.assertIn("adoçante", nomes)   # classe do Codex anexada à ficha FUN-001
+        self.assertIn("prebiótico", nomes)  # descrita no artigo FORM-ART-X
+        j = cliente.get("/funcoes/dulçor").json()  # termo da fonte vira a função padrão
+        self.assertEqual(j["funcao"], "adoçante")
+        self.assertEqual([i["id"] for i in j["ingredientes"]], ["FUN-001"])
+        j = cliente.get("/funcoes/fibra").json()
+        self.assertEqual(j["formulacoes"]["lista"][0]["id"], "FORM-ART-X")
+        self.assertEqual(j["formulacoes"]["lista"][0]["como_se_sabe"], ["descrita no artigo"])
+        self.assertEqual(cliente.get("/funcoes/voar").status_code, 404)
+
+    def test_ingredientes_por_funcao(self):
+        r = cliente.get("/ingredientes", params={"funcao": "edulcorante"}).json()
+        self.assertEqual([i["id"] for i in r["ingredientes"]], ["FUN-001"])
+        fontes = r["ingredientes"][0]["funcoes"][0]["fontes"]
+        self.assertIn("INS 960a", fontes[0]["referencia"])
+
+    def test_qualidade(self):
+        j = cliente.get("/qualidade").json()
+        self.assertIn("artigo científico", j["por_origem"])
+        j = cliente.get("/qualidade/artigos").json()
+        tipos = {p["tipo"] for p in j["formulacoes"][0]["pendencias"]}
+        self.assertIn("campo vazio", tipos)
+        self.assertEqual(cliente.get("/qualidade/ingredientes-faltantes").status_code, 200)
 
 
 if __name__ == "__main__":

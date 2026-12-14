@@ -2,8 +2,8 @@
 
 from fastapi import APIRouter, Query
 
-from app.dados import (DADOS_FORM, DADOS_FUN, DADOS_ING, FORMULACOES, FUNCIONAIS, INGREDIENTES,
-                       INGREDIENTES_FDC, contem)
+from app.dados import (ADITIVOS_INS, DADOS_ADI, DADOS_FORM, DADOS_FUN, DADOS_ING, FORMULACOES,
+                       FUNCIONAIS, INGREDIENTES, INGREDIENTES_FDC, contem)
 
 router = APIRouter(tags=["Geral"])
 
@@ -25,6 +25,12 @@ def inicio():
                 "gerado_em": DADOS_FUN.get("gerado_em"),
                 "observacao": DADOS_FUN.get("observacao"),
             },
+            "aditivos_ins": {
+                "fonte": "Codex Alimentarius, CXG 36-1989 (classes funcionais pelo número INS)",
+                "total": len(ADITIVOS_INS),
+                "gerado_em": DADOS_ADI.get("gerado_em"),
+                "observacao": DADOS_ADI.get("observacao"),
+            },
         },
         "formulacoes": {
             "total": len(FORMULACOES),
@@ -35,7 +41,8 @@ def inicio():
         },
         "endpoints": ["/ingredientes", "/ingredientes/{id}", "/formulacoes",
                       "/formulacoes/{id}", "/ingredientes/{id}/formulacoes", "/aditivos",
-                      "/fontes"],
+                      "/funcoes", "/funcoes/{funcao}", "/qualidade", "/qualidade/artigos",
+                      "/qualidade/ingredientes-faltantes", "/fontes"],
     }
 
 

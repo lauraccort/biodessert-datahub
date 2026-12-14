@@ -11,19 +11,22 @@ from pathlib import Path
 from fastapi import FastAPI
 from fastapi.responses import FileResponse
 
-from app.routes import formulacoes, geral, ingredientes
+from app.routes import formulacoes, funcoes, geral, ingredientes, qualidade
 
 app = FastAPI(
     title="BioDessert DataHub – Frente B (protótipo)",
     description="Ingredientes básicos (FoodData Central) e formulações de produtos comerciais "
                 "(Open Food Facts e FDC Branded) e de artigos científicos, com a fonte e o nível "
-                "de detalhe da composição de cada registro.",
-    version="0.4",
+                "de detalhe da composição de cada registro. Funções dos ingredientes (fichas, "
+                "Codex e artigos) e relatório de qualidade dos dados.",
+    version="0.5",
 )
 
 app.include_router(geral.router)
 app.include_router(ingredientes.router)
 app.include_router(formulacoes.router)
+app.include_router(funcoes.router)
+app.include_router(qualidade.router)
 
 
 # Interface simples para quem não é da área: uma página que consulta esta mesma API.

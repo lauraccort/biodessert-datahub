@@ -11,16 +11,19 @@ app/                      API (FastAPI)
   main.py                 cria a aplicação e registra as rotas
   config.py               caminhos dos JSONs (podem vir de variáveis de ambiente)
   dados.py                leitura dos JSONs e funções de busca em texto
-  routes/                 rotas: geral, ingredientes e formulações
+  funcoes.py              reúne as funções dos ingredientes (fichas, Codex e artigos)
+  qualidade.py            verificações de qualidade dos dados
+  routes/                 rotas: geral, ingredientes, formulações, funções e qualidade
 scripts/
   extracao/               fdc.py, off.py e foodb.py: extraem as bases para data/raw
-  gerar_json/             ingredientes_fdc.py, formulacoes.py e ingredientes_funcionais.py: geram os JSONs em data/processed
+  gerar_json/             ingredientes_fdc.py, ingredientes_funcionais.py, aditivos_ins.py e formulacoes.py: geram os JSONs em data/processed
   analises/               comparacao_fdc_foodb.py: verifica a origem dos valores do FooDB
 data/
   raw/                    saídas das extrações (fdc, off, foodb)
   artigos/                planilha de formulações extraídas de artigos
   funcionais/             fichas de ingredientes funcionais fora do FDC (polióis, edulcorantes, fibras, gomas)
-  ingredientes/           sinonimos.csv (liga textos das formulações aos ingredientes cadastrados) e relatório
+  ingredientes/           sinonimos.csv (liga textos das formulações aos ingredientes cadastrados), aditivos_ins.csv
+                          (aditivos pelo número INS), funcoes.csv (padroniza os nomes das funções) e relatório
   processed/              JSONs lidos pela API
 docs/                     materiais de apoio (lista de nutrientes para curadoria)
 tests/                    testes automáticos da API
@@ -56,12 +59,17 @@ Também dá para rodar com `python -m app.main`.
 | Rota | O que faz |
 |---|---|
 | `GET /` | Resumo dos dados disponíveis |
-| `GET /ingredientes` | Ingredientes básicos, com filtros por nome, categoria e componente |
-| `GET /ingredientes/{id}` | Um ingrediente pelo código (ex.: `ING-0001`) |
+| `GET /ingredientes` | Ingredientes (FDC, fichas e aditivos), com filtros por nome, categoria, origem, função e componente |
+| `GET /ingredientes/{id}` | Um ingrediente pelo código (ex.: `ING-0001`, `FUN-014`, `ADI-202`), com as funções e a fonte de cada uma |
 | `GET /ingredientes/{id}/formulacoes` | Formulações em que o ingrediente aparece (ex.: `FUN-014`, carragena) |
 | `GET /formulacoes` | Formulações de produtos comerciais e de artigos, com filtros por origem, nível de detalhe, tipo de produto, aditivo, função, ingrediente (texto) e `ingrediente_id` |
 | `GET /formulacoes/{id}` | Uma formulação pelo código |
 | `GET /aditivos` | Em quantas formulações aparece cada aditivo, por base |
+| `GET /funcoes` | Funções padronizadas (espessante, adoçante, prebiótico…), com quantos ingredientes e formulações têm cada uma |
+| `GET /funcoes/{funcao}` | Ingredientes e formulações com a função (aceita termos das fontes: `dulçor` vira `adoçante`) |
+| `GET /qualidade` | Relatório de qualidade: resumo por origem, pendências dos artigos, problemas do cadastro, ingredientes sem cadastro |
+| `GET /qualidade/artigos` | Pendências de cada formulação de artigo (`?nivel=conferir` mostra só os prováveis erros) |
+| `GET /qualidade/ingredientes-faltantes` | Textos de ingredientes sem cadastro, do mais frequente |
 | `GET /fontes` | Fontes de todos os registros |
 
 ## Gerar os dados
@@ -82,10 +90,13 @@ A API do Open Food Facts é instável; para extrações grandes, a plataforma re
 
 **2. Gerar os JSONs**
 
+Nesta ordem (as formulações usam o cadastro para ligar os ingredientes):
+
 ```powershell
 python scripts/gerar_json/ingredientes_fdc.py
-python scripts/gerar_json/formulacoes.py
 python scripts/gerar_json/ingredientes_funcionais.py
+python scripts/gerar_json/aditivos_ins.py
+python scripts/gerar_json/formulacoes.py
 ```
 
 **Extração ampla do Open Food Facts:** em vez da API (`off.py`, só uma amostra), o `off_dump.py` lê o arquivo completo do OFF e guarda todos os produtos brasileiros das categorias da Frente B. Baixe `https://static.openfoodfacts.org/data/en.openfoodfacts.org.products.csv.gz` (cerca de 0,9 GB, sem descompactar) para `data/raw/off/dump/` e rode `python scripts/extracao/off_dump.py`, depois `python scripts/gerar_json/formulacoes.py`. A pasta `dump/` está no `.gitignore`.
@@ -112,7 +123,7 @@ A ligação usa a lista `data/ingredientes/sinonimos.csv` (abre no Excel; separa
 
 | Coluna | O que é |
 |---|---|
-| `ingrediente` | Nome exato do ingrediente no FDC (ex.: `Leite desnatado`) ou código da ficha (ex.: `FUN-010`). `-` quer dizer "não ligar" |
+| `ingrediente` | Nome exato do ingrediente no FDC (ex.: `Leite desnatado`) ou código da ficha ou do aditivo (ex.: `FUN-010`, `ADI-202`). `-` quer dizer "não ligar" |
 | `termo` | Como o ingrediente aparece nas formulações (maiúsculas e acentos não importam) |
 | `modo` | `igual`: o texto inteiro é o termo. `contem`: o termo aparece no texto (fora de parênteses) |
 | `observacao` | Anotações |
@@ -122,13 +133,47 @@ A ligação usa a lista `data/ingredientes/sinonimos.csv` (abre no Excel; separa
 - Termos genéricos (ex.: "leite", "cream", "whey") estão marcados com `-`: o cadastro tem uma versão específica (integral, desnatado…) e o rótulo não diz qual.
 - Um texto com mais de um ingrediente ("pectina cítrica e goma guar") ou uma mistura do artigo ("goma guar + goma xantana") é ligado a todos; nesse caso `ingrediente_id` fica vazio e a lista está em `ligacao`.
 
-**Ordem de geração:** `ingredientes_fdc.py` e `ingredientes_funcionais.py` antes de `formulacoes.py`.
+- Os sinônimos de cada aditivo (coluna `sinonimos` de `aditivos_ins.csv`) entram sozinhos na ligação, a não ser que o termo já esteja em `sinonimos.csv`.
 
-**Para ampliar a lista:** rode `python scripts/gerar_json/ligacao_ingredientes.py`. Ele mostra quanto foi ligado em cada base e grava `data/ingredientes/relatorio_ligacao.csv` com os textos sem ligação, do mais frequente para o menos. Acrescente os termos em `sinonimos.csv` e gere o `formulacoes.json` de novo. Muitos textos ficam sem ligação porque o ingrediente não está no cadastro (sal, água, aromas, vitaminas, outros aditivos).
+**Ordem de geração:** `ingredientes_fdc.py`, `ingredientes_funcionais.py` e `aditivos_ins.py` antes de `formulacoes.py`.
+
+**Para ampliar a lista:** rode `python scripts/gerar_json/ligacao_ingredientes.py`. Ele mostra quanto foi ligado em cada base e grava `data/ingredientes/relatorio_ligacao.csv` com os textos sem ligação, do mais frequente para o menos. Acrescente os termos em `sinonimos.csv` e gere o `formulacoes.json` de novo. A rota `/qualidade/ingredientes-faltantes` mostra a mesma lista pela API.
+
+## Aditivos pelo número INS
+
+`data/ingredientes/aditivos_ins.csv` lista aditivos com o número INS e as **classes funcionais do Codex Alimentarius** (CXG 36-1989, Seção 3), com a página do documento. Aditivos que ainda não estavam no cadastro viram ingredientes `ADI-<INS>` (ex.: `ADI-202`, sorbato de potássio; `ADI-14XX`, amidos modificados); o código vem do INS e não muda. Para aditivos que já têm ficha (carragena, gomas, polióis, sucralose…), a coluna `ingrediente_cadastro` indica a ficha, e as classes do Codex são anexadas a ela.
+
+Classe funcional é o uso **possível** do aditivo. Não diz para que foi usado num produto, nem se é permitido no Brasil naquela categoria de alimento (IN Anvisa 211/2023, Anexo III, a conferir). As classes foram lidas na versão em espanhol do documento; confira a página antes de usar em relatório.
+
+## Funções dos ingredientes
+
+O campo `funcoes` de cada ingrediente reúne três fontes, sempre identificadas:
+
+| Fonte | De onde vem |
+|---|---|
+| Ficha de ingrediente funcional | coluna `funcao_tecnologica` da planilha de fichas |
+| Codex Alimentarius | classes funcionais pelo número INS (`aditivos_ins.csv`) |
+| Artigo científico | coluna `funcao_no_produto` da aba ingredientes, como os autores descreveram, com a formulação e o DOI |
+
+Cada fonte escreve a função de um jeito ("dulçor", "edulcorante", "espessantes"). A lista `data/ingredientes/funcoes.csv` (termo → função padrão) junta os sinônimos; o texto original é mantido. Termos que não estão na lista aparecem em `/qualidade` para serem acrescentados. Linhas de artigo com quantidade 0 não contam.
+
+Nas formulações de rótulos, a função vem do ingrediente ligado ou do código INS do aditivo: diz que o produto **tem** um ingrediente com aquela função, não para que o fabricante o usou. Função descrita pela fonte não comprova efeito (ex.: "prebiótico").
+
+## Qualidade dos dados
+
+`GET /qualidade` só aponta; não altera nada. Cada pendência tem um nível:
+
+| Nível | Exemplos |
+|---|---|
+| `conferir` | soma das quantidades longe de 100% sem explicação nas limitações; ingrediente com quantidade 0; valor 0 em escala log (0 log UFC/g = 1 UFC/g) |
+| `completar` | campo vazio (deveria ter valor ou "não informado"), ingrediente sem quantidade ou sem função |
+| `informativo` | limitação da fonte já registrada (pH "não informado"), ingrediente sem ligação ao cadastro |
+
+Também lista nomes repetidos no cadastro (a ligação usa só o primeiro código), fichas com campos "a pesquisar", sinônimos que apontam para ingredientes que ainda não estão no cadastro e ingredientes sem nenhuma função.
 
 ## Ingredientes básicos
 
-O arquivo `ingredientes_fdc.json` traz cerca de 50 ingredientes do FoodData Central (Foundation e SR Legacy), com composição por 100 g. Foundation e SR Legacy só são unidos quando têm o mesmo `ndb_number`; em caso de divergência prevalece o Foundation, e os componentes que só existem no SR Legacy são acrescentados. Cada valor indica de qual alimento veio.
+O arquivo `ingredientes_fdc.json` traz os ingredientes do FoodData Central (Foundation e SR Legacy), com composição por 100 g. Foundation e SR Legacy só são unidos quando têm o mesmo `ndb_number`; em caso de divergência prevalece o Foundation, e os componentes que só existem no SR Legacy são acrescentados. Cada valor indica de qual alimento veio.
 
 ## Testes
 

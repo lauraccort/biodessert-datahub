@@ -1,10 +1,12 @@
 """Liga o texto de cada ingrediente das formulações aos ingredientes cadastrados.
 
-Cadastro: data/processed/ingredientes_fdc.json (FoodData Central) e
-          data/processed/ingredientes_funcionais.json (fichas FUN-xxx).
+Cadastro: data/processed/ingredientes_fdc.json (FoodData Central),
+          data/processed/ingredientes_funcionais.json (fichas FUN-xxx) e
+          data/processed/aditivos_ins.json (aditivos ADI-xxx, pelo número INS).
 Lista de correspondências: data/ingredientes/sinonimos.csv (separada por ;), com as colunas
     ingrediente  nome exato do ingrediente no FDC (ex.: Leite desnatado) ou código da ficha
-                 (ex.: FUN-010); "-" quer dizer "não ligar" (termo genérico demais)
+                 ou do aditivo (ex.: FUN-010, ADI-202); "-" quer dizer "não ligar" (termo
+                 genérico demais)
     termo        texto como aparece nas formulações (maiúsculas e acentos não importam)
     modo         igual  = o texto inteiro do ingrediente é o termo
                  contem = o termo aparece no texto como palavras inteiras
@@ -25,6 +27,9 @@ ingredientes_funcionais.json ANTES de formulacoes.json.
 
 Uso sozinho (não altera nada, só mostra a cobertura e grava o relatório):
     python scripts/gerar_json/ligacao_ingredientes.py
+Os sinônimos de cada aditivo (coluna sinonimos de data/ingredientes/aditivos_ins.csv) entram
+sozinhos, no modo "contem", a não ser que o mesmo termo já esteja em sinonimos.csv.
+
 Gera data/ingredientes/relatorio_ligacao.csv com os textos que ficaram sem ligação,
 do mais frequente para o menos, para acrescentar novos termos em sinonimos.csv.
 """
@@ -41,6 +46,7 @@ PASTA_PROC = os.path.join(RAIZ, "data", "processed")
 PASTA_ING = os.path.join(RAIZ, "data", "ingredientes")
 ARQ_SINONIMOS = os.path.join(PASTA_ING, "sinonimos.csv")
 ARQ_RELATORIO = os.path.join(PASTA_ING, "relatorio_ligacao.csv")
+ARQ_ADITIVOS = os.path.join(PASTA_PROC, "aditivos_ins.json")
 
 # palavras que não mudam o ingrediente e só atrapalham a comparação
 PALAVRAS_IGNORADAS = {"organic", "organico", "organica", "organicos", "organicas"}
@@ -88,7 +94,28 @@ def carregar_cadastro():
         with open(arq_fun, encoding="utf-8") as f:
             for i in json.load(f).get("ingredientes_funcionais", []):
                 cadastro[normalizar(i["id"])] = (i["id"], i["nome"])
+    if os.path.exists(ARQ_ADITIVOS):
+        with open(ARQ_ADITIVOS, encoding="utf-8") as f:
+            for i in json.load(f).get("aditivos", []):
+                cadastro[normalizar(i["id"])] = (i["id"], i["nome"])
     return cadastro, avisos
+
+
+def regras_dos_aditivos(cadastro, ja_existentes):
+    """Sinônimos dos aditivos (aditivos_ins.json) como regras "contem"."""
+    if not os.path.exists(ARQ_ADITIVOS):
+        return []
+    with open(ARQ_ADITIVOS, encoding="utf-8") as f:
+        aditivos = json.load(f).get("aditivos", [])
+    regras = []
+    for a in aditivos:
+        alvo = cadastro.get(normalizar(a["id"]))
+        for termo in [a["nome"]] + a.get("sinonimos", []):
+            t = normalizar(termo)
+            if t and t not in ja_existentes:
+                ja_existentes.add(t)
+                regras.append((t, "contem", alvo, f"sinônimo do aditivo INS {a['ins']}"))
+    return regras
 
 
 def carregar_sinonimos(cadastro):
@@ -201,6 +228,7 @@ def preparar():
     """Carrega cadastro e sinônimos e mostra os avisos. Devolve as regras."""
     cadastro, av1 = carregar_cadastro()
     regras, av2 = carregar_sinonimos(cadastro)
+    regras += regras_dos_aditivos(cadastro, {r[0] for r in regras})
     for a in av1 + av2:
         print("Aviso (ligação de ingredientes):", a)
     return regras

@@ -747,16 +747,34 @@ Cardamomo;ground cardamom;igual;
 -;crema de leche;igual;teor de gordura não informado
 -;milk cream;igual;teor de gordura não informado
 -;leite concentrado;igual;não é leite condensado nem evaporado com certeza
--;amido modificado;contem;amido modificado não é o amido nativo cadastrado
--;almidon modificado;contem;amido modificado não é o amido nativo cadastrado
--;amido de milho modificado;contem;amido modificado não é o amido nativo cadastrado
--;almidon de maiz modificado;contem;amido modificado não é o amido nativo cadastrado
--;almidon modificado de maiz;contem;amido modificado não é o amido nativo cadastrado
--;modified corn starch;contem;amido modificado não é o amido nativo cadastrado
--;modified cornstarch;contem;amido modificado não é o amido nativo cadastrado
--;corn starch modified;contem;amido modificado não é o amido nativo cadastrado
--;food starch modified;contem;amido modificado não é o amido nativo cadastrado
--;modified food starch;contem;amido modificado não é o amido nativo cadastrado
--;amido de tapioca modificado;contem;amido modificado não é o amido nativo cadastrado
--;modified tapioca starch;contem;amido modificado não é o amido nativo cadastrado
--;tapioca starch modified;contem;amido modificado não é o amido nativo cadastrado
+ADI-14XX;amido modificado;contem;amido modificado (INS 1400–1452), diferente do amido nativo cadastrado
+ADI-14XX;almidon modificado;contem;amido modificado (INS 1400–1452), diferente do amido nativo cadastrado
+ADI-14XX;amido de milho modificado;contem;amido modificado (INS 1400–1452), diferente do amido nativo cadastrado
+ADI-14XX;almidon de maiz modificado;contem;amido modificado (INS 1400–1452), diferente do amido nativo cadastrado
+ADI-14XX;almidon modificado de maiz;contem;amido modificado (INS 1400–1452), diferente do amido nativo cadastrado
+ADI-14XX;modified corn starch;contem;amido modificado (INS 1400–1452), diferente do amido nativo cadastrado
+ADI-14XX;modified cornstarch;contem;amido modificado (INS 1400–1452), diferente do amido nativo cadastrado
+ADI-14XX;corn starch modified;contem;amido modificado (INS 1400–1452), diferente do amido nativo cadastrado
+ADI-14XX;food starch modified;contem;amido modificado (INS 1400–1452), diferente do amido nativo cadastrado
+ADI-14XX;modified food starch;contem;amido modificado (INS 1400–1452), diferente do amido nativo cadastrado
+ADI-14XX;amido de tapioca modificado;contem;amido modificado (INS 1400–1452), diferente do amido nativo cadastrado
+ADI-14XX;modified tapioca starch;contem;amido modificado (INS 1400–1452), diferente do amido nativo cadastrado
+ADI-14XX;tapioca starch modified;contem;amido modificado (INS 1400–1452), diferente do amido nativo cadastrado
+Água;water;igual;
+Água;filtered water;igual;
+Água;purified water;igual;
+Água;agua;igual;
+Água;agua filtrada;igual;
+Água;agua potavel;igual;
+Sal;salt;igual;
+Sal;sea salt;igual;
+Sal;iodized salt;igual;
+Sal;sal;igual;
+Sal;sal refinado;igual;
+Sal;sal marinho;igual;
+Sal;sal iodado;igual;
+Xarope de milho rico em frutose;high fructose corn syrup;contem;
+Xarope de milho rico em frutose;xarope de milho rico em frutose;contem;
+Óleo de girassol;sunflower oil;contem;
+Óleo de girassol;high oleic sunflower oil;contem;
+Óleo de girassol;oleo de girassol;contem;

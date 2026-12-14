@@ -3,7 +3,8 @@
 import json
 import unicodedata
 
-from app.config import ARQUIVO_FORMULACOES, ARQUIVO_FUNCIONAIS, ARQUIVO_INGREDIENTES
+from app.config import (ARQUIVO_ADITIVOS, ARQUIVO_FORMULACOES, ARQUIVO_FUNCIONAIS,
+                        ARQUIVO_INGREDIENTES)
 
 
 def carregar(caminho, chave):
@@ -18,13 +19,17 @@ def carregar(caminho, chave):
 
 DADOS_ING, INGREDIENTES_FDC = carregar(ARQUIVO_INGREDIENTES, "ingredientes")
 DADOS_FUN, FUNCIONAIS = carregar(ARQUIVO_FUNCIONAIS, "ingredientes_funcionais")
+DADOS_ADI, ADITIVOS_INS = carregar(ARQUIVO_ADITIVOS, "aditivos")
 
-# Os dois conjuntos ficam em arquivos separados (FDC é extraído automaticamente; as fichas são
-# curadas numa planilha), mas a API mostra todos juntos. O campo "origem" diz de onde veio cada um.
+# Os conjuntos ficam em arquivos separados (FDC é extraído automaticamente; as fichas são
+# curadas numa planilha; os aditivos vêm do número INS), mas a API mostra todos juntos.
+# O campo "origem" diz de onde veio cada um.
 ORIGEM_FDC = "FoodData Central"
 ORIGEM_FICHA = "ficha de ingrediente funcional"
+ORIGEM_ADITIVO = "aditivo (INS, Codex Alimentarius)"
 INGREDIENTES = ([dict(i, origem=ORIGEM_FDC) for i in INGREDIENTES_FDC]
-                + [dict(i, origem=ORIGEM_FICHA) for i in FUNCIONAIS])
+                + [dict(i, origem=ORIGEM_FICHA) for i in FUNCIONAIS]
+                + [dict(i, origem=ORIGEM_ADITIVO) for i in ADITIVOS_INS])
 DADOS_FORM, FORMULACOES = carregar(ARQUIVO_FORMULACOES, "formulacoes")
 
 
