@@ -99,6 +99,20 @@
   .sobre { background: var(--cartao); border: 1px solid var(--linha); border-radius: 12px; padding: 4px 20px 16px; }
   .sobre h3 { color: var(--verde); margin: 18px 0 6px; font-size: 1.05rem; }
   .sobre p, .sobre li { color: var(--texto); }
+  /* funções e qualidade */
+  .tabela-funcoes td { padding: 6px 8px; }
+  .fontes-funcao { display: flex; flex-wrap: wrap; gap: 4px; }
+  .resumo-q { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; margin-bottom: 16px; }
+  .resumo-q div { background: var(--cartao); border: 1px solid var(--linha); border-radius: 12px; padding: 10px 14px; }
+  .resumo-q b { display: block; font-size: 1.5rem; line-height: 1.1; }
+  .resumo-q span { color: var(--suave); font-size: .85rem; }
+  .bloco { background: var(--cartao); border: 1px solid var(--linha); border-radius: 12px; padding: 4px 18px 14px; margin-bottom: 14px; }
+  .bloco h3 { color: var(--verde); margin: 14px 0 6px; font-size: 1.05rem; }
+  .bloco details { border-top: 1px solid var(--linha); padding: 8px 0; }
+  .bloco summary { cursor: pointer; font-weight: 600; }
+  .pend { margin: 6px 0 0; padding-left: 20px; }
+  .pend li { margin: 3px 0; }
+  .lig { font-size: .78rem; color: var(--suave); }
   .erro { background: var(--ambar-claro); color: var(--ambar); padding: 14px; border-radius: 10px; }
   @media (max-width: 520px) { header h1 { font-size: 1.25rem; } .barra-linha { grid-template-columns: 1fr 34px; }
     .barra-linha .barra-fundo { grid-column: 1 / -1; grid-row: 2; } }
@@ -113,7 +127,9 @@
     <nav role="tablist">
       <button role="tab" aria-selected="true" data-aba="ingredientes">Ingredientes</button>
       <button role="tab" aria-selected="false" data-aba="formulacoes">Formulações</button>
+      <button role="tab" aria-selected="false" data-aba="funcoes">Funções</button>
       <button role="tab" aria-selected="false" data-aba="aditivos">Aditivos</button>
+      <button role="tab" aria-selected="false" data-aba="qualidade">Qualidade dos dados</button>
       <button role="tab" aria-selected="false" data-aba="sobre">Sobre os dados</button>
     </nav>
   </div>
@@ -121,15 +137,18 @@
 
 <main class="conteudo">
   <section id="aba-ingredientes">
-    <p class="ajuda">Composição nutricional de ingredientes básicos (USDA) e fichas de ingredientes
-      funcionais, como adoçantes, fibras e gomas. Clique num ingrediente para ver os detalhes.</p>
+    <p class="ajuda">Composição nutricional de ingredientes básicos (USDA), fichas de ingredientes
+      funcionais (adoçantes, fibras, gomas) e aditivos identificados pelo número INS. Clique num
+      ingrediente para ver os detalhes e as funções que ele tem em cada fonte.</p>
     <div class="filtros">
       <input type="search" id="ing-busca" placeholder="Buscar: morango, leite, estévia, 407…" aria-label="Buscar ingrediente">
       <select id="ing-origem" aria-label="Origem">
         <option value="">Todas as origens</option>
         <option value="FoodData Central">Composição (USDA)</option>
         <option value="ficha de ingrediente funcional">Fichas funcionais</option>
+        <option value="aditivo (INS, Codex Alimentarius)">Aditivos (INS)</option>
       </select>
+      <select id="ing-funcao" aria-label="Função"><option value="">Qualquer função</option></select>
       <select id="ing-categoria" aria-label="Categoria"><option value="">Todas as categorias</option></select>
     </div>
     <div class="contagem" id="ing-contagem"></div>
@@ -145,6 +164,7 @@
       <select id="form-categoria" aria-label="Categoria"><option value="">Todas as categorias</option></select>
       <select id="form-origem" aria-label="Origem"><option value="">Todas as origens</option></select>
       <select id="form-nivel" aria-label="Nível de detalhe"><option value="">Qualquer nível de detalhe</option></select>
+      <select id="form-funcao" aria-label="Função"><option value="">Com qualquer função</option></select>
     </div>
     <div class="contagem" id="form-contagem"></div>
     <div class="grade" id="form-lista"></div>
@@ -157,6 +177,25 @@
     </div>
     <div class="contagem" id="adit-contagem"></div>
     <div id="adit-lista"></div>
+  </section>
+
+  <section id="aba-funcoes" hidden>
+    <p class="ajuda">Para que servem os ingredientes: espessante, adoçante, prebiótico… A função vem da
+      ficha, do Codex Alimentarius (pelo número INS) ou de como os autores do artigo descreveram.
+      Clique numa função para ver os ingredientes e as formulações.</p>
+    <p class="aviso">Função é o uso descrito pela fonte e não comprova efeito no produto. Nos rótulos, quer
+      dizer que o produto tem um ingrediente com essa função, não para que o fabricante o usou.</p>
+    <div class="filtros">
+      <input type="search" id="fun-busca" placeholder="Buscar função: espessante, adoçante…" aria-label="Buscar função">
+    </div>
+    <div class="contagem" id="fun-contagem"></div>
+    <div class="grade" id="fun-lista"></div>
+  </section>
+
+  <section id="aba-qualidade" hidden>
+    <p class="ajuda">O que falta preencher, o que parece erro e o que ainda não está no cadastro. Só aponta;
+      nada é alterado. Correções são feitas nas planilhas e nas listas do repositório.</p>
+    <div id="qualidade"></div>
   </section>
 
   <section id="aba-sobre" hidden>
@@ -177,7 +216,10 @@
 
 <script>
 "use strict";
-const DADOS = { geral: null, ingredientes: [], formulacoes: [], aditivos: null };
+const DADOS = { geral: null, ingredientes: [], formulacoes: [], aditivos: null, funcoes: [], qualidade: null };
+const ORIGEM_ADITIVO = "aditivo (INS, Codex Alimentarius)";
+const ORIGEM_CURTA = { "ficha de ingrediente funcional": "ficha", "Codex Alimentarius (classe funcional do INS)": "Codex",
+                       "artigo científico (como os autores descreveram)": "artigo" };
 
 // ---------- utilidades
 const $ = (id) => document.getElementById(id);
@@ -264,25 +306,48 @@ function blocoFontes(fontes) {
 
 // ---------- ingredientes
 function cartaoIngrediente(i) {
-  const ficha = i.origem !== "FoodData Central";
-  const sub = ficha ? (i.descricao_uso || "") : (i.descricao_original || "");
-  const conj = ficha ? "" : (i.fontes || []).map(f => f.conjunto).join(" + ");
+  const aditivo = i.origem === ORIGEM_ADITIVO, ficha = i.origem === "ficha de ingrediente funcional";
+  const sub = aditivo ? (i.funcoes || []).map(f => f.funcao).join(", ")
+            : ficha ? (i.descricao_uso || "") : (i.descricao_original || "");
+  const conj = (i.fontes || []).map(f => f.conjunto).filter(Boolean).join(" + ");
+  const selo = aditivo ? `<span class="etq ambar">Codex</span>`
+             : ficha ? `<span class="etq ambar">ficha funcional</span>`
+             : `<span class="etq azul">USDA · ${esc(conj)}</span>`;
   return `<button class="cartao" data-id="${esc(i.id)}">
     <h3>${esc(i.nome)}</h3><p class="sub">${esc(sub)}</p>
-    <div class="etiquetas"><span class="etq">${esc(i.categoria || "sem categoria")}</span>
-      <span class="etq ${ficha ? "ambar" : "azul"}">${ficha ? "ficha funcional" : "USDA · " + esc(conj)}</span>
+    <div class="etiquetas"><span class="etq">${esc(i.categoria || "sem categoria")}</span>${selo}
       ${i.ins ? `<span class="etq">INS ${esc(i.ins)}</span>` : ""}</div></button>`;
+}
+function blocoFuncoes(i) {
+  const fs = i.funcoes || [];
+  if (!fs.length) return `<h4>Funções</h4><p class="ajuda">Nenhuma função registrada nas fontes ainda.</p>`;
+  const linhas = fs.map(f => {
+    const fontes = f.fontes.map(x => {
+      const curta = ORIGEM_CURTA[x.origem] || x.origem;
+      const dica = [x.referencia, x.doi && x.doi.length ? "DOI " + x.doi.join(", ") : "",
+                    x.formulacoes ? x.formulacoes.length + " formulação(ões)" : "",
+                    "texto: " + [].concat(x.texto_original).join(" | ")].filter(Boolean).join(" · ");
+      return `<span class="etq ${curta === "artigo" ? "" : curta === "Codex" ? "azul" : "ambar"}" title="${esc(dica)}">${esc(curta)}</span>`;
+    }).join("");
+    return `<tr><th>${esc(f.funcao)}</th><td><div class="fontes-funcao">${fontes}</div></td></tr>`;
+  }).join("");
+  return `<h4>Funções (e quem diz)</h4><table class="tabela-funcoes">${linhas}</table>
+    <p class="ajuda" style="margin-top:6px">Passe o mouse sobre a etiqueta para ver a referência. "Codex" é o uso
+      possível do aditivo; "artigo" é como os autores descreveram o uso naquela formulação.</p>`;
 }
 function filtrarIngredientes() {
   const busca = $("ing-busca").value.trim(), origem = $("ing-origem").value, cat = $("ing-categoria").value;
+  const fn = $("ing-funcao").value;
   const lista = DADOS.ingredientes.filter(i =>
     (!origem || i.origem === origem) && (!cat || i.categoria === cat) &&
+    (!fn || (i.funcoes || []).some(f => f.funcao === fn)) &&
     (!busca || contem(busca, i.nome, i.descricao_original, i.ins, ...(i.sinonimos || []))));
   $("ing-contagem").textContent = `${lista.length} de ${DADOS.ingredientes.length} ingredientes`;
   $("ing-lista").innerHTML = lista.length ? lista.map(cartaoIngrediente).join("")
     : `<p class="vazio">Nenhum ingrediente encontrado.</p>`;
 }
 function detalheIngrediente(i) {
+  if (i.origem === ORIGEM_ADITIVO) return detalheAditivo(i);
   if (i.origem !== "FoodData Central") return detalheFicha(i);
   const conjPorId = Object.fromEntries((i.fontes || []).map(f => [f.fdc_id, f.conjunto]));
   const comp = i.composicao || [];
@@ -302,7 +367,7 @@ function detalheIngrediente(i) {
     `<span class="etq">${esc(i.categoria)}</span><span class="etq azul">Composição por 100 g</span>`,
     `${juntou}<h4>Principais nutrientes (por 100 g)</h4><table>${linhas}</table>
      <button class="botao-link" id="ver-todos">Ver todos os ${comp.length} componentes (nomes originais, em inglês)</button>
-     <table id="todos" hidden>${todos}</table>${blocoFontes(i.fontes)}`);
+     <table id="todos" hidden>${todos}</table>${blocoFuncoes(i)}${blocoFontes(i.fontes)}`);
   $("ver-todos").addEventListener("click", e => { $("todos").hidden = false; e.target.remove(); });
 }
 function comFonte(campo) {
@@ -330,7 +395,20 @@ function detalheFicha(i) {
      ${conf ? `<span class="etq azul">${esc(conf)}</span>` : ""}`,
     `<p class="aviso">Ficha montada pela equipe a partir de legislação e literatura. As etiquetas F01, F02…
        indicam a fonte de cada informação (lista abaixo). Itens "a pesquisar" ainda não têm fonte.</p>
-     <table>${linhas}</table>${blocoFontes(i.fontes)}`);
+     <table>${linhas}</table>${blocoFuncoes(i)}${blocoFontes(i.fontes)}`);
+}
+function detalheAditivo(i) {
+  abrir(i.nome,
+    `<span class="etq">aditivo</span><span class="etq">INS ${esc(i.ins)}</span><span class="etq ambar">Codex Alimentarius</span>`,
+    `<p class="aviso">As funções do Codex são os usos possíveis do aditivo. Não dizem para que ele foi usado num
+       produto, nem se é permitido no Brasil naquela categoria de alimento (IN Anvisa 211/2023, a conferir).</p>
+     <table>
+       <tr><th>Nome no Codex</th><td>${esc(i.nome_no_codex)}</td></tr>
+       <tr><th>Outros nomes</th><td>${esc((i.sinonimos || []).join(", ") || "—")}</td></tr>
+       <tr><th>Página do documento</th><td>CXG 36-1989, p. ${esc(i.pagina_codex)}</td></tr>
+       ${i.observacao ? `<tr><th>Observação</th><td>${esc(i.observacao)}</td></tr>` : ""}
+       <tr><th>Conferência</th><td>${esc((i.curadoria || {}).situacao_conferencia || "—")}</td></tr>
+     </table>${blocoFuncoes(i)}${blocoFontes(i.fontes)}`);
 }
 
 // ---------- formulações
@@ -346,7 +424,9 @@ function cartaoFormulacao(f) {
 function filtrarFormulacoes() {
   const busca = $("form-busca").value.trim(), ing = $("form-ingrediente").value.trim();
   const cat = $("form-categoria").value, origem = $("form-origem").value, nivel = $("form-nivel").value;
+  const comFuncao = DADOS.formFuncao;  // conjunto de ids, ou null
   const lista = DADOS.formulacoes.filter(f =>
+    (!comFuncao || comFuncao.has(f.id)) &&
     (!cat || f.tipo_produto === cat) && (!origem || (f.base || f.tipo_fonte) === origem) &&
     (!nivel || f.nivel_detalhe === nivel) &&
     (!busca || contem(busca, f.nome, f.marca, f.subtipo_produto)) &&
@@ -359,7 +439,9 @@ function detalheFormulacao(f) {
   const ings = (f.ingredientes || []).map(x => {
     const q = x.quantidade != null ? ` — <b>${num(x.quantidade)} ${esc(x.unidade || "")}</b>` : "";
     const fn = x.funcao_no_produto ? ` <span class="etq">${esc(x.funcao_no_produto)}</span>` : "";
-    return `<li>${esc(x.texto)}${q}${fn}</li>`;
+    const ligados = ((x.ligacao || {}).ingredientes || []).map(l => esc(l.nome)).join(" + ");
+    const lig = ligados ? `<br><span class="lig">→ cadastro: ${ligados}${x.ligacao.metodo === "citado dentro de ingrediente composto" ? " (dentro de ingrediente composto)" : ""}</span>` : "";
+    return `<li>${esc(x.texto)}${q}${fn}${lig}</li>`;
   }).join("");
   const adit = (f.aditivos || []).map(a =>
     `<span class="etq azul">${esc(a.nome || a.codigo)}${a.funcao ? " · " + esc(a.funcao) : ""}</span>`).join("");
@@ -383,7 +465,7 @@ function detalheFormulacao(f) {
       <tr><th>Nível de detalhe</th><td>${esc(f.nivel_detalhe)} — ${esc((DADOS.geral?.formulacoes?.niveis_de_detalhe || {})[f.nivel_detalhe] || "")}</td></tr>
     </table><p class="ajuda" style="margin-top:6px">A norma é referência: o DataHub não verifica se o produto a cumpre.</p>`;
   const culturas = (f.culturas_no_rotulo || []).length
-    ? `<h4>Culturas citadas no rótulo</h4><p>${esc(f.culturas_no_rotulo.join(", "))}</p>
+    ? `<h4>Culturas citadas no rótulo</h4><p>${esc(f.culturas_no_rotulo.map(c => c.texto || c).join(", "))}</p>
        <p class="ajuda">Citar uma cultura no rótulo não comprova efeito probiótico.</p>` : "";
   abrir(f.nome || f.id,
     `<span class="etq">${esc(f.tipo_produto || "")}</span><span class="etq ${NIVEL_COR[f.nivel_detalhe] ?? "azul"}">${esc(f.nivel_detalhe)}</span>
@@ -408,6 +490,116 @@ function mostrarAditivos() {
       <b>${a.formulacoes}</b></div>`).join("") || `<p class="vazio">Nenhum aditivo.</p>`;
 }
 
+// ---------- funções
+function mostrarFuncoes() {
+  const busca = $("fun-busca").value.trim();
+  const lista = DADOS.funcoes.filter(f => !busca || contem(busca, f.funcao));
+  $("fun-contagem").textContent = `${lista.length} funções`;
+  $("fun-lista").innerHTML = lista.map(f => `<button class="cartao" data-funcao="${esc(f.funcao)}">
+      <h3>${esc(f.funcao)}</h3>
+      <p class="sub">${f.ingredientes} ingrediente(s) · ${f.formulacoes} formulação(ões)</p>
+      <div class="etiquetas">${Object.entries(f.formulacoes_por_origem).map(([o, n]) =>
+        `<span class="etq azul">${esc(o)}: ${n}</span>`).join("")}
+        ${f.formulacoes_em_que_o_artigo_descreve ? `<span class="etq">descrita em ${f.formulacoes_em_que_o_artigo_descreve} artigo(s)</span>` : ""}</div>
+    </button>`).join("") || `<p class="vazio">Nenhuma função encontrada.</p>`;
+}
+async function detalheFuncao(nome) {
+  let j;
+  try { j = await pegar(`/funcoes/${encodeURIComponent(nome)}?limite=10000`); }
+  catch (e) { abrir(nome, "", `<p class="erro">Não foi possível carregar (${esc(e.message)}).</p>`); return; }
+  const ings = j.ingredientes.map(i => `<tr><th><button class="botao-link" data-id="${esc(i.id)}">${esc(i.nome)}</button></th>
+      <td><div class="fontes-funcao">${i.fontes_da_funcao.map(x => {
+        const curta = ORIGEM_CURTA[x.origem] || x.origem;
+        return `<span class="etq ${curta === "artigo" ? "" : curta === "Codex" ? "azul" : "ambar"}" title="${esc(x.referencia || (x.doi || []).join(", "))}">${esc(curta)}</span>`;
+      }).join("")}</div></td></tr>`).join("");
+  const artigos = j.formulacoes.lista.filter(f => f.como_se_sabe.includes("descrita no artigo"));
+  abrir(j.funcao,
+    Object.entries(j.formulacoes.por_origem).map(([o, n]) => `<span class="etq azul">${esc(o)}: ${n}</span>`).join(""),
+    `${j.observacao ? `<p class="aviso">${esc(j.observacao)}</p>` : ""}
+     <h4>Ingredientes com esta função (${j.ingredientes.length})</h4>
+     ${ings ? `<table class="tabela-funcoes">${ings}</table>` : `<p class="ajuda">Nenhum ingrediente cadastrado tem esta função.</p>`}
+     <h4>Formulações de artigos em que os autores descrevem esta função (${artigos.length})</h4>
+     ${artigos.length ? `<ul class="lista-ing">${artigos.map(f => `<li>${esc(f.nome)} <span class="lig">${esc(f.id)}</span></li>`).join("")}</ul>`
+       : `<p class="ajuda">Nenhuma.</p>`}
+     <h4>Todas as formulações</h4>
+     <p>${j.formulacoes.total} formulações têm um ingrediente com esta função.
+       <button class="botao-link" id="ver-form-funcao">Ver na aba Formulações</button></p>`);
+  $("det-corpo").querySelectorAll("button[data-id]").forEach(b => b.addEventListener("click", () =>
+    detalheIngrediente(DADOS.ingredientes.find(i => i.id === b.dataset.id))));
+  $("ver-form-funcao").addEventListener("click", () => {
+    dialogo.close();
+    $("form-funcao").value = j.funcao;
+    $("form-funcao").dispatchEvent(new Event("input"));
+    document.querySelector('nav button[data-aba="formulacoes"]').click();
+  });
+}
+async function filtrarPorFuncao() {
+  const fn = $("form-funcao").value;
+  if (!fn) { DADOS.formFuncao = null; filtrarFormulacoes(); return; }
+  $("form-contagem").textContent = "Carregando…";
+  try {
+    const j = await pegar(`/funcoes/${encodeURIComponent(fn)}?limite=10000`);
+    DADOS.formFuncao = new Set(j.formulacoes.lista.map(f => f.id));
+  } catch (e) { DADOS.formFuncao = null; }
+  filtrarFormulacoes();
+}
+
+// ---------- qualidade
+const NIVEL_ETQ = { conferir: "ambar", completar: "azul", informativo: "" };
+function mostrarQualidade() {
+  const q = DADOS.qualidade;
+  if (!q) { $("qualidade").innerHTML = `<p class="erro">Relatório de qualidade indisponível.</p>`; return; }
+  const r = q.resumo, pn = r.artigos.pendencias_por_nivel || {};
+  const nomeOrigem = o => o === "artigo científico" ? "Artigos" : o;
+  const origens = Object.entries(q.por_origem).map(([o, v]) => `<tr><th>${esc(nomeOrigem(o))}</th>
+      <td class="num">${v.formulacoes}</td><td class="num">${v.sem_lista_de_ingredientes}</td>
+      <td class="num">${v.ingredientes_ligados_pct ?? "—"}%</td></tr>`).join("");
+  const artigos = (DADOS.qualidadeArtigos || []).map(a => {
+    const importantes = a.pendencias.filter(p => p.nivel !== "informativo");
+    if (!importantes.length) return "";
+    return `<details><summary>${esc(a.nome || a.id)} ${Object.entries(a.por_nivel).filter(([n]) => n !== "informativo")
+        .map(([n, k]) => `<span class="etq ${NIVEL_ETQ[n]}">${esc(n)}: ${k}</span>`).join(" ")}</summary>
+      <ul class="pend">${importantes.map(p => `<li><span class="etq ${NIVEL_ETQ[p.nivel]}">${esc(p.tipo)}</span> ${esc(p.detalhe)}</li>`).join("")}</ul>
+      <p class="lig">${esc(a.id)}</p></details>`;
+  }).join("") || `<p class="ajuda">Nenhuma pendência para conferir ou completar.</p>`;
+  const c = q.cadastro;
+  const listaSimples = (itens, fmt) => itens.length ? `<ul class="pend">${itens.map(fmt).join("")}</ul>` : `<p class="ajuda">Nada.</p>`;
+  const faltantes = q.ingredientes_sem_cadastro_mais_frequentes.map(x => `<tr><th>${esc(x.texto)}
+      ${x.provavel_ingrediente_composto ? `<span class="etq azul">ingrediente composto</span>` : ""}</th>
+      <td class="num">${x.vezes}</td><td>${Object.entries(x.origens).map(([o, n]) => esc(nomeOrigem(o)) + ": " + n).join(" · ")}</td></tr>`).join("");
+  $("qualidade").innerHTML = `
+    <div class="resumo-q">
+      <div><b>${pn.conferir || 0}</b><span>pendências para conferir nos artigos</span></div>
+      <div><b>${pn.completar || 0}</b><span>campos para completar nos artigos</span></div>
+      <div><b>${r.cadastro.nomes_repetidos}</b><span>nomes repetidos no cadastro</span></div>
+      <div><b>${r.cadastro.fichas_a_completar}</b><span>fichas com itens a pesquisar</span></div>
+      <div><b>${r.textos_de_ingrediente_sem_cadastro}</b><span>textos de ingrediente sem cadastro</span></div>
+    </div>
+    <div class="bloco"><h3>Ligação dos ingredientes ao cadastro, por origem</h3>
+      <table><tr><th>Origem</th><td class="num"><b>formulações</b></td><td class="num"><b>sem lista</b></td><td class="num"><b>ingredientes ligados</b></td></tr>${origens}</table></div>
+    <div class="bloco"><h3>Formulações de artigos</h3>
+      <p class="ajuda"><span class="etq ambar">conferir</span> provável erro de digitação ou extração ·
+        <span class="etq azul">completar</span> campo vazio que deveria ter valor ou "não informado".
+        Limitações da fonte já registradas não aparecem aqui.</p>${artigos}</div>
+    <div class="bloco"><h3>Cadastro de ingredientes</h3>
+      <details><summary>Nomes repetidos (${c.nomes_repetidos.length})</summary>
+        ${listaSimples(c.nomes_repetidos, x => `<li><b>${esc(x.nome)}</b>: ${esc(x.ids.join(", "))}. ${esc(x.efeito)}.</li>`)}</details>
+      <details><summary>Sinônimos para ingredientes fora do cadastro (${c.sinonimos_para_ingrediente_fora_do_cadastro.length})</summary>
+        ${listaSimples(c.sinonimos_para_ingrediente_fora_do_cadastro, x => `<li><b>${esc(x.ingrediente)}</b>: ${x.termos} termo(s) ignorado(s) até o ingrediente entrar no cadastro.</li>`)}</details>
+      <details><summary>Fichas com itens a pesquisar (${c.fichas_a_completar.length})</summary>
+        ${listaSimples(c.fichas_a_completar, x => `<li><b>${esc(x.nome)}</b> (${esc(x.situacao_conferencia || "sem situação")})${x.campos_a_pesquisar.length ? ": " + esc(x.campos_a_pesquisar.join(", ")) : ""}</li>`)}</details>
+      <details><summary>Termos de função sem padronizar (${c.termos_de_funcao_sem_padronizar.length})</summary>
+        ${listaSimples(c.termos_de_funcao_sem_padronizar, x => `<li><b>${esc(x.termo)}</b> (em ${esc(x.onde.join(", "))}): acrescentar em data/ingredientes/funcoes.csv</li>`)}</details>
+      <details><summary>Ingredientes sem nenhuma função (${c.ingredientes_sem_funcao.length})</summary>
+        ${listaSimples(c.ingredientes_sem_funcao, x => `<li>${esc(x.nome)} <span class="lig">${esc(x.id)}</span></li>`)}</details>
+    </div>
+    <div class="bloco"><h3>Ingredientes sem cadastro mais frequentes</h3>
+      <p class="ajuda">Textos dos rótulos e artigos que não correspondem a nenhum ingrediente cadastrado. Servem para
+        decidir o que cadastrar ou que sinônimo acrescentar. A lista completa está em
+        <a href="/qualidade/ingredientes-faltantes">/qualidade/ingredientes-faltantes</a>.</p>
+      <table><tr><th>Texto</th><td class="num"><b>vezes</b></td><td><b>onde</b></td></tr>${faltantes}</table></div>`;
+}
+
 // ---------- sobre
 function mostrarSobre() {
   const g = DADOS.geral || {};
@@ -423,7 +615,13 @@ function mostrarSobre() {
         Agricultura dos EUA), dados de domínio público. Atualizado em ${data(fdc.gerado_em)}.</li>
       <li><b>${fun.total ?? "—"} fichas de ingredientes funcionais</b> (adoçantes, fibras, gomas), montadas pela equipe
         com legislação brasileira e literatura. Atualizado em ${data(fun.gerado_em)}.</li>
+      <li><b>${(ing.aditivos_ins || {}).total ?? "—"} aditivos identificados pelo número INS</b>, com as classes
+        funcionais do Codex Alimentarius (CXG 36-1989). Atualizado em ${data((ing.aditivos_ins || {}).gerado_em)}.</li>
     </ul>
+    <h3>Funções dos ingredientes</h3>
+    <p>Cada ingrediente mostra suas funções e quem as descreve: a ficha da equipe, o Codex Alimentarius (uso possível
+      do aditivo) ou os autores do artigo (uso naquela formulação). Os nomes foram padronizados ("dulçor" e
+      "edulcorante" viram "adoçante"), e o texto original fica guardado.</p>
     <h3>Formulações</h3>
     <ul>${Object.entries(form.por_origem_e_nivel_de_detalhe || {}).map(([k, v]) => `<li>${esc(k)}: <b>${v}</b></li>`).join("")}</ul>
     <p>${esc(form.observacao || "")}</p>
@@ -432,6 +630,7 @@ function mostrarSobre() {
       <li>Dados de produtos comerciais vêm de rótulos cadastrados por voluntários ou pela indústria e podem ter erros.</li>
       <li>Atividade antioxidante ou prebiótica medida em laboratório não comprova benefício à saúde.</li>
       <li>As categorias legais são uma indicação; o DataHub não verifica se os produtos cumprem as normas.</li>
+      <li>Uma função descrita pela fonte (ex.: "prebiótico") não comprova efeito no produto.</li>
     </ul>
     <h3>Para desenvolvedores</h3>
     <p>Os mesmos dados estão disponíveis na API, documentada em <a href="/docs">/docs</a>.</p>`;
@@ -443,6 +642,10 @@ async function iniciar() {
     const [geral, ing, form, adit] = await Promise.all([
       pegar("/"), pegar("/ingredientes"), pegar("/formulacoes?limite=10000"), pegar("/aditivos")]);
     Object.assign(DADOS, { geral, ingredientes: ing.ingredientes, formulacoes: form.formulacoes, aditivos: adit });
+    // funções e qualidade são opcionais: se a API ainda não tiver essas rotas, as abas avisam
+    const [fun, qual, qArt] = await Promise.all([pegar("/funcoes").catch(() => null),
+      pegar("/qualidade").catch(() => null), pegar("/qualidade/artigos").catch(() => null)]);
+    Object.assign(DADOS, { funcoes: fun?.funcoes || [], qualidade: qual, qualidadeArtigos: qArt?.formulacoes || [] });
     if (form.total > form.mostrando) console.warn(`Mostrando ${form.mostrando} de ${form.total} formulações`);
   } catch (e) {
     $("aba-ingredientes").innerHTML = `<p class="erro">Não foi possível carregar os dados da API (${esc(e.message)}).
@@ -454,6 +657,7 @@ async function iniciar() {
     [g.ingredientes?.total, "ingredientes"],
     [g.formulacoes?.total, "formulações"],
     [DADOS.aditivos?.total_aditivos, "aditivos"],
+    [DADOS.funcoes.length || null, "funções"],
   ].map(([n, t]) => `<div class="numero"><b>${n ?? "—"}</b><span>${t}</span></div>`).join("");
 
   opcoes($("ing-categoria"), DADOS.ingredientes.map(i => i.categoria));
@@ -461,8 +665,15 @@ async function iniciar() {
   opcoes($("form-origem"), DADOS.formulacoes.map(f => f.base || f.tipo_fonte));
   opcoes($("form-nivel"), DADOS.formulacoes.map(f => f.nivel_detalhe));
   opcoes($("adit-funcao"), (DADOS.aditivos?.aditivos || []).map(a => a.funcao));
+  opcoes($("ing-funcao"), DADOS.funcoes.map(f => f.funcao));
+  opcoes($("form-funcao"), DADOS.funcoes.map(f => f.funcao));
 
-  ["ing-busca", "ing-origem", "ing-categoria"].forEach(id => $(id).addEventListener("input", filtrarIngredientes));
+  ["ing-busca", "ing-origem", "ing-categoria", "ing-funcao"].forEach(id => $(id).addEventListener("input", filtrarIngredientes));
+  $("form-funcao").addEventListener("input", filtrarPorFuncao);
+  $("fun-busca").addEventListener("input", mostrarFuncoes);
+  $("fun-lista").addEventListener("click", e => {
+    const c = e.target.closest(".cartao"); if (c) detalheFuncao(c.dataset.funcao);
+  });
   ["form-busca", "form-ingrediente", "form-categoria", "form-origem", "form-nivel"]
     .forEach(id => $(id).addEventListener("input", filtrarFormulacoes));
   $("adit-funcao").addEventListener("input", mostrarAditivos);
@@ -475,7 +686,7 @@ async function iniciar() {
     detalheFormulacao(DADOS.formulacoes.find(f => f.id === c.dataset.id));
   });
 
-  filtrarIngredientes(); filtrarFormulacoes(); mostrarAditivos(); mostrarSobre();
+  filtrarIngredientes(); filtrarFormulacoes(); mostrarAditivos(); mostrarFuncoes(); mostrarQualidade(); mostrarSobre();
   try {
     const aba = localStorage.getItem("biodessert-aba");
     if (aba) document.querySelector(`nav button[data-aba="${aba}"]`)?.click();
