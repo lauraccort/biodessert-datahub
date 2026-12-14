@@ -618,3 +618,145 @@ FUN-017;carob bean gum;contem;
 -;mel de tamara;igual;mel de tâmara não é mel de abelha
 -;whey protein concentrate;igual;concentrado proteico não é o isolado cadastrado
 -;concentrado proteico de soro de leite;contem;concentrado proteico não é o isolado cadastrado
+Açúcar refinado;azucar;igual;
+Açúcar refinado;azucar granulado;igual;
+Açúcar refinado;azucar de cana;igual;
+FUN-007;sucralosa;igual;
+FUN-007;sucralosa;contem;
+Leite desnatado;leche descremada;igual;
+Leite desnatado;leche fluida descremada;igual;
+Leite desnatado;leche natural descremada;igual;
+Leite desnatado;leche fresca descremada;igual;
+Leite desnatado;leche descremada pasteurizada;igual;
+Leite desnatado;leche fluida natural descremada;igual;
+Leite desnatado;leite pasteurizado desnatado;igual;
+Leite desnatado;pasteurized skim milk;igual;
+Leite desnatado;skimmed pasteurized milk;igual;
+Leite desnatado;non fat milk;igual;
+Leite desnatado;leite reconstituido desnatado;igual;
+Leite desnatado;leche descremada reconstituida;igual;
+Leite desnatado;leche fluida reconstituida descremada;igual;
+Leite desnatado;leche descremada;contem;
+Leite desnatado;leite pasteurizado desnatado;contem;
+Leite desnatado;leite reconstituido desnatado;contem;
+Leite desnatado;leite desnatado reconstituido;contem;
+Leite integral;leche entera;igual;
+Leite integral;leche natural entera;igual;
+Leite integral;leche fluida natural entera;igual;
+Leite integral;leite pasteurizado tipo a integral;igual;
+Leite integral;leite reconstituido integral;igual;
+Leite integral;unhomogenized whole milk;igual;
+Leite integral;leche entera;contem;
+Leite integral;leche natural entera;contem;
+Leite integral;leite pasteurizado integral;contem;
+Leite integral;leite reconstituido integral;contem;
+Leite integral;leite pasteurizado tipo a integral;contem;
+Leite semidesnatado;leche semidescremada;igual;
+Leite semidesnatado;leche fluida semidescremada;igual;
+Leite semidesnatado;leche natural semidescremada;igual;
+Leite semidesnatado;leche semidescremada pasteurizada;igual;
+Leite semidesnatado;leche fluida natural semidescremada;igual;
+Leite semidesnatado;leche parcialmente descremada;igual;
+Leite semidesnatado;leche natural parcialmente descremada;igual;
+Leite semidesnatado;leche fluida natural parcialmente descremada;igual;
+Leite semidesnatado;leite pasteurizado semidesnatado;igual;
+Leite semidesnatado;leite parcialmente desnatado;igual;
+Leite semidesnatado;leite reconstituido semidesnatado;igual;
+Leite semidesnatado;leche semidescremada;contem;No Brasil, parcialmente desnatado = semidesnatado
+Leite semidesnatado;leche parcialmente descremada;contem;No Brasil, parcialmente desnatado = semidesnatado
+Leite semidesnatado;leite pasteurizado semidesnatado;contem;No Brasil, parcialmente desnatado = semidesnatado
+Leite semidesnatado;leite parcialmente desnatado;contem;No Brasil, parcialmente desnatado = semidesnatado
+Leite semidesnatado;leite reconstituido semidesnatado;contem;No Brasil, parcialmente desnatado = semidesnatado
+Leite semidesnatado;leite reconstituido semi desnatado;contem;No Brasil, parcialmente desnatado = semidesnatado
+Leite semidesnatado;leite reconstituido parcialmente desnatado;contem;No Brasil, parcialmente desnatado = semidesnatado
+Leite em pó desnatado;leche en polvo descremada;igual;
+Leite em pó desnatado;leche descremada en polvo;igual;
+Leite em pó desnatado;dried skimmed milk;igual;
+Leite em pó desnatado;nonfat milk solids;igual;
+Leite em pó desnatado;leche en polvo descremada;contem;
+Leite em pó desnatado;leche descremada en polvo;contem;
+Leite em pó integral;leche en polvo entera;igual;
+Leite em pó integral;leche en polvo entera;contem;
+Soro de leite em pó;suero de leche en polvo;igual;
+Soro de leite em pó;whey solids;igual;
+Cacau em pó;cacao en polvo;igual;Cacau alcalino: composição um pouco diferente do cacau natural
+Cacau em pó;dutched cocoa;igual;Cacau alcalino: composição um pouco diferente do cacau natural
+Cacau em pó;dutch cocoa processed with alkali;igual;Cacau alcalino: composição um pouco diferente do cacau natural
+Cacau em pó;black cocoa processed with alkali;igual;Cacau alcalino: composição um pouco diferente do cacau natural
+Cacau em pó;cacao en polvo;contem;
+Cacau em pó;cocoa processed with alkali;contem;
+Cacau em pó;cocoa powder;contem;
+Amido de milho;almidon de maiz;igual;
+Amido de milho;maize starch;igual;
+Amido de milho;cornflour;igual;
+Amido de milho;amido de milho;contem;
+Amido de milho;almidon de maiz;contem;
+FUN-010;fibra de chicoria;igual;
+FUN-010;fibra de achicoria;igual;
+FUN-009;polidextrosa;igual;
+FUN-009;polidextrosa;contem;
+FUN-015;goma de guar;igual;
+FUN-015;goma de guar;contem;
+FUN-016;goma xantan;igual;
+FUN-016;goma xanthana;igual;
+FUN-016;goma xantan;contem;
+FUN-016;goma xanthana;contem;
+FUN-017;goma garrofin;igual;
+FUN-017;goma garrofin;contem;
+FUN-014;carragenina;contem;
+FUN-013;pectinas;igual;
+FUN-013;pectinas;contem;
+FUN-008;glucosidos de esteviol;igual;
+FUN-008;glicosidos de esteviol;igual;
+FUN-008;estevia;contem;
+FUN-008;stevia;contem;
+FUN-008;glucosidos de esteviol;contem;
+FUN-008;glicosidos de esteviol;contem;
+FUN-004;sorbitol;contem;
+FUN-003;maltitol;contem;
+Gelatina em pó;kosher gelatin;igual;
+Gelatina em pó;gelatina;contem;
+Ágar;agar;contem;
+Xarope de glicose (milho);jarabe de glucosa;igual;
+Xarope de glicose (milho);xarope de glucose;igual;
+Framboesa;frambuesa;igual;
+Framboesa;frambuesas;igual;
+Amora;zarzamora;igual;
+Morango;frutilla;igual;
+Morango;frutillas;igual;
+Avelã;avellanas;igual;
+Ovo inteiro;liquid whole eggs;igual;
+Clara de ovo;liquid egg white;igual;
+Café coado;black coffee;igual;
+Café solúvel;cafe soluble;igual;
+Café solúvel;cafe soluble;contem;
+Extrato de baunilha;bourbon vanilla extract;igual;
+Extrato de baunilha;vanilla extract;contem;
+Cardamomo;ground cardamom;igual;
+-;leche;igual;não diz o teor de gordura
+-;leche natural;igual;não diz o teor de gordura
+-;leche fluida;igual;não diz o teor de gordura
+-;leche fluida natural;igual;não diz o teor de gordura
+-;leite pasteurizado;igual;não diz o teor de gordura
+-;pasteurized milk;igual;não diz o teor de gordura
+-;grade a milk;igual;não diz o teor de gordura
+-;leite reconstituido;igual;não diz o teor de gordura
+-;leite em po reconstituido;igual;não diz se integral ou desnatado
+-;leche en polvo;igual;não diz se integral ou desnatado
+-;crema;igual;teor de gordura não informado
+-;crema de leche;igual;teor de gordura não informado
+-;milk cream;igual;teor de gordura não informado
+-;leite concentrado;igual;não é leite condensado nem evaporado com certeza
+-;amido modificado;contem;amido modificado não é o amido nativo cadastrado
+-;almidon modificado;contem;amido modificado não é o amido nativo cadastrado
+-;amido de milho modificado;contem;amido modificado não é o amido nativo cadastrado
+-;almidon de maiz modificado;contem;amido modificado não é o amido nativo cadastrado
+-;almidon modificado de maiz;contem;amido modificado não é o amido nativo cadastrado
+-;modified corn starch;contem;amido modificado não é o amido nativo cadastrado
+-;modified cornstarch;contem;amido modificado não é o amido nativo cadastrado
+-;corn starch modified;contem;amido modificado não é o amido nativo cadastrado
+-;food starch modified;contem;amido modificado não é o amido nativo cadastrado
+-;modified food starch;contem;amido modificado não é o amido nativo cadastrado
+-;amido de tapioca modificado;contem;amido modificado não é o amido nativo cadastrado
+-;modified tapioca starch;contem;amido modificado não é o amido nativo cadastrado
+-;tapioca starch modified;contem;amido modificado não é o amido nativo cadastrado

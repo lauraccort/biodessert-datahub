@@ -14,7 +14,10 @@ Regras: "igual" vem primeiro. Em "contem", o texto entre parênteses é ignorado
 "CREAM (MILK, CARRAGEENAN)" o ingrediente é o creme) e termos mais longos têm preferência,
 por isso "leite em pó desnatado" não vira "leite desnatado". Um termo genérico marcado com
 "-" (ex.: "leite", "cream") impede a ligação. Se o texto tiver mais de um ingrediente
-("pectina cítrica e goma guar"), todos são ligados.
+("pectina cítrica e goma guar"), todos são ligados. Num texto longo (ingrediente composto,
+como "preparado de morango: água, açúcar, goma guar..."), os termos achados ficam em
+"ligacao" com o modo "citado dentro de ingrediente composto", e ingrediente_id fica vazio:
+o produto contém o ingrediente, mas aquele item da lista não é ele.
 
 Os códigos ING-xxxx mudam quando a lista do FDC muda; por isso a lista de correspondências
 usa o NOME do ingrediente, e o código é buscado na hora. Gere ingredientes_fdc.json e
@@ -41,7 +44,13 @@ ARQ_RELATORIO = os.path.join(PASTA_ING, "relatorio_ligacao.csv")
 
 # palavras que não mudam o ingrediente e só atrapalham a comparação
 PALAVRAS_IGNORADAS = {"organic", "organico", "organica", "organicos", "organicas"}
-CONECTIVOS_INICIAIS = {"ou", "e", "and", "or", "com", "contem", "contains"}
+CONECTIVOS_INICIAIS = {"ou", "e", "and", "or", "com", "contem", "contains", "es", "ingr",
+                       "ingredientes", "ingredients"}
+# Texto com mais palavras que isto é tratado como ingrediente composto (preparado, calda...)
+PALAVRAS_COMPOSTO = 8
+# "less than 2% of", "2% or less of", "contains less than 1% of the following" (rótulos dos EUA)
+QUANTIDADE_INICIAL = re.compile(r"^(?:contains )?(?:less than \d+(?: \d+)?% of|\d+(?: \d+)?% or less of)"
+                                r"(?: the following)? ")
 
 
 def normalizar(texto):
@@ -53,7 +62,7 @@ def normalizar(texto):
     palavras = [p for p in t.split() if p not in PALAVRAS_IGNORADAS]
     while palavras and palavras[0] in CONECTIVOS_INICIAIS:
         palavras = palavras[1:]
-    return " ".join(palavras)
+    return QUANTIDADE_INICIAL.sub("", " ".join(palavras))
 
 
 def _sem_prefixo_idioma(texto):
@@ -175,6 +184,10 @@ def ligar(texto, padronizado, regras):
                 ids.append({"id": alvo[0], "nome": alvo[1]})
         if achados[0][1] == "igual":
             metodo = "texto igual ao termo"
+        elif len(normalizar(_fora_de_parenteses(origem)).split()) > PALAVRAS_COMPOSTO:
+            # ex.: "preparado de morango agua acucar ... goma guar": o produto tem goma guar,
+            # mas o ingrediente em si é o preparado
+            metodo = "citado dentro de ingrediente composto"
         elif len(ids) > 1:
             metodo = "vários termos no texto"
         else:
@@ -199,7 +212,8 @@ def aplicar(registros, regras):
         for i in f.get("ingredientes", []):
             lig = ligar(i.get("texto"), i.get("padronizado_fonte"), regras)
             i["ligacao"] = lig
-            i["ingrediente_id"] = lig["ingredientes"][0]["id"] if len(lig["ingredientes"]) == 1 else None
+            unico = len(lig["ingredientes"]) == 1 and lig["metodo"] != "citado dentro de ingrediente composto"
+            i["ingrediente_id"] = lig["ingredientes"][0]["id"] if unico else None
     return registros
 
 
