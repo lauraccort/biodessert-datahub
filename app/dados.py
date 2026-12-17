@@ -32,6 +32,12 @@ INGREDIENTES = ([dict(i, origem=ORIGEM_FDC) for i in INGREDIENTES_FDC]
                 + [dict(i, origem=ORIGEM_ADITIVO) for i in ADITIVOS_INS])
 DADOS_FORM, FORMULACOES = carregar(ARQUIVO_FORMULACOES, "formulacoes")
 
+# Restrições alimentares: prontas para cada ingrediente; calculadas para cada formulação.
+from app import restricoes as _restricoes  # noqa: E402  (precisa do config, não dos dados)
+
+INGREDIENTES = [dict(i, restricoes=_restricoes.do_ingrediente(i["id"])) for i in INGREDIENTES]
+FORMULACOES = [dict(f, restricoes=_restricoes.da_formulacao(f)) for f in FORMULACOES]
+
 
 def simplificar(texto):
     """Minúsculas e sem acentos, para 'maracujá' encontrar 'Maracuja' e vice-versa."""

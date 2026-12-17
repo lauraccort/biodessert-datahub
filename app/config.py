@@ -18,8 +18,12 @@ ARQUIVO_FORMULACOES = Path(
 ARQUIVO_ADITIVOS = Path(
     os.environ.get("BIODESSERT_B_ADITIVOS") or PASTA_PROCESSADOS / "aditivos_ins.json"
 )
+ARQUIVO_RESTRICOES = Path(
+    os.environ.get("BIODESSERT_B_RESTRICOES") or PASTA_PROCESSADOS / "restricoes.json"
+)
 
 # Listas curadas usadas na hora pela API
 PASTA_LISTAS = RAIZ / "data" / "ingredientes"
 ARQUIVO_VOCABULARIO_FUNCOES = PASTA_LISTAS / "funcoes.csv"
 ARQUIVO_SINONIMOS = PASTA_LISTAS / "sinonimos.csv"
+ARQUIVO_REGRAS_RESTRICOES = PASTA_LISTAS / "regras_restricoes.csv"

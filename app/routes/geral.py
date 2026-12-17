@@ -42,7 +42,7 @@ def inicio():
         "endpoints": ["/ingredientes", "/ingredientes/{id}", "/formulacoes",
                       "/formulacoes/{id}", "/ingredientes/{id}/formulacoes", "/aditivos",
                       "/funcoes", "/funcoes/{funcao}", "/qualidade", "/qualidade/artigos",
-                      "/qualidade/ingredientes-faltantes", "/fontes"],
+                      "/qualidade/ingredientes-faltantes", "/restricoes", "/fontes"],
     }
 
 

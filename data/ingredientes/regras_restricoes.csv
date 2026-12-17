@@ -1,0 +1,81 @@
+termo;origem_animal;alergenico;observacao
+milk;leite;leite;descrição do FDC
+leite;leite;leite;
+cheese;leite;leite;
+queijo;leite;leite;
+cream;leite;leite;"cream" do FDC (creme de leite); conferir se não é "cream of coconut"
+creme de leite;leite;leite;
+butter;leite;leite;exceto "peanut butter" e "cocoa butter" (tratados à parte)
+manteiga;leite;leite;
+whey;leite;leite;
+soro de leite;leite;leite;
+yogurt;leite;leite;
+iogurte;leite;leite;
+kefir;leite;leite;
+dulce de leche;leite;leite;
+doce de leite;leite;leite;
+casein;leite;leite;
+caseina;leite;leite;
+lactose;leite;leite;
+egg;ovo;ovos;
+ovo;ovo;ovos;
+clara;ovo;ovos;
+gema;ovo;ovos;
+honey;mel;;
+mel;mel;;
+gelatin;carne;;gelatina vem de colágeno animal (bovino, suíno ou peixe)
+gelatina;carne;;
+wheat;não;trigo/centeio/cevada/aveia;
+trigo;não;trigo/centeio/cevada/aveia;
+barley;não;trigo/centeio/cevada/aveia;
+cevada;não;trigo/centeio/cevada/aveia;
+oat;não;trigo/centeio/cevada/aveia;aveia está no item 1 do Anexo III
+aveia;não;trigo/centeio/cevada/aveia;
+rye;não;trigo/centeio/cevada/aveia;
+centeio;não;trigo/centeio/cevada/aveia;
+peanut;não;amendoim;
+amendoim;não;amendoim;
+soy;não;soja;
+soja;não;soja;
+almond;não;amêndoa;
+amendoa;não;amêndoa;
+hazelnut;não;avelã;
+avela;não;avelã;
+cashew;não;castanha-de-caju;
+caju;não;castanha-de-caju;
+brazilnut;não;castanha-do-pará;
+castanha-do-para;não;castanha-do-pará;
+macadamia;não;macadâmia;
+walnut;não;nozes;
+nozes;não;nozes;
+pecan;não;pecã;
+pistachio;não;pistache;
+pistache;não;pistache;
+pine nut;não;pinoli;
+pinoli;não;pinoli;
+chestnut;não;castanhas (Castanea);
+fish;peixe;peixes;
+peixe;peixe;peixes;
+shrimp;crustáceo;crustáceos;
+crab;crustáceo;crustáceos;
+lobster;crustáceo;crustáceos;
+carmine;inseto;;carmim (INS 120) vem da cochonilha
+carmim;inseto;;
+coconut milk;não;-;exceção: leite de coco é vegetal
+leite de coco;não;-;exceção
+coconut cream;não;-;exceção
+creme de coco;não;-;exceção
+coconut meat;não;-;coco não está no Anexo III
+peanut butter;não;amendoim;exceção: "butter" aqui não é manteiga
+pasta de amendoim;não;amendoim;
+cocoa butter;não;-;exceção: manteiga de cacau é vegetal
+manteiga de cacau;não;-;exceção
+cream of tartar;não;-;exceção: cremor tártaro
+almond milk;não;amêndoa;exceção: bebida vegetal
+leite de amendoa;não;amêndoa;exceção
+soy milk;não;soja;exceção: bebida vegetal
+leite de soja;não;soja;exceção
+oat milk;não;trigo/centeio/cevada/aveia;exceção: bebida vegetal
+rice milk;não;-;exceção: bebida vegetal
+leite de arroz;não;-;exceção
+water chestnut;não;-;exceção: não é castanha (Castanea)

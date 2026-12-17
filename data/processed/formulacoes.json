@@ -8,7 +8,7 @@
   },
   "ligacao_ingredientes": "ingrediente_id e ligacao indicam o ingrediente cadastrado (FDC ou ficha funcional) que corresponde ao texto, pela lista data/ingredientes/sinonimos.csv. Termos genéricos (ex.: leite, cream) não são ligados de propósito. Ligação feita pelo nome não garante a mesma composição (ex.: cacau alcalino x cacau natural).",
   "observacao": "Percentuais estimados pelo Open Food Facts são cálculos da plataforma e não contam como quantidade. Culturas citadas em rótulos não comprovam efeito probiótico. tipo_produto segue as categorias da legislação brasileira de produtos lácteos; base_legal indica a norma da categoria, mas o DataHub não verifica se o produto a cumpre, e origem_classificacao diz de onde veio a categoria (nos produtos estrangeiros, é só uma equivalência aproximada).",
-  "gerado_em": "2026-12-14",
+  "gerado_em": "2026-12-17",
   "total": 753,
   "resumo": {
     "Open Food Facts | sem lista de ingredientes": 357,
@@ -34,6 +34,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -76,6 +77,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -214,6 +216,13 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:low-or-no-fat",
+        "en:low-fat",
+        "en:no-added-sugar",
+        "en:no-lactose",
+        "pt:alimentos-para-intolerantes-a-lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -256,6 +265,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -384,6 +394,13 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-lactose",
+        "pt:alimentos-para-intolerantes-a-lactose",
+        "pt:alimentos-processados",
+        "pt:leite",
+        "pt:produtos-lacteos"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -426,6 +443,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -468,6 +486,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -510,6 +529,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -714,6 +734,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -812,6 +833,9 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -854,6 +878,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -1113,6 +1138,13 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:enriched-with-vitamins",
+        "en:calcium-source",
+        "en:fsc",
+        "en:fsc-mix",
+        "en:vitamin-b9-source"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -1155,6 +1187,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -1197,6 +1230,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -1239,6 +1273,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -1281,6 +1316,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -1323,6 +1359,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -1486,6 +1523,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -1640,6 +1678,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:contains-gluten"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -1682,6 +1723,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -2007,6 +2049,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -2346,6 +2389,12 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:fair-trade",
+        "en:fairtrade-international",
+        "en:contains-gluten",
+        "en:max-havelaar"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -2388,6 +2437,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -2430,6 +2480,9 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:brasil-2128-s-i-f"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -2472,6 +2525,9 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:brasil-2128-s-i-f"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -2514,6 +2570,9 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-added-sugar"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -2702,6 +2761,13 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:contains-milk",
+        "en:contains-soy",
+        "en:no-palm-oil",
+        "en:non-vegan",
+        "en:vitamin-b12-source"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -2765,6 +2831,15 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:no-palm-oil",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:non-organic",
+        "en:non-vegan",
+        "pt:Sem-corante"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -2807,6 +2882,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -2951,6 +3027,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:contains-gluten"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -3104,6 +3183,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -3146,6 +3226,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -3213,6 +3294,9 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:contains-gluten"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -3296,6 +3380,11 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "pt:s-i-f",
+        "pt:s-i-f-2128",
+        "pt:sif-dipoa"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -3703,6 +3792,17 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:contains-milk",
+        "en:no-added-sugar",
+        "en:no-lactose",
+        "en:vitamin-b12-source",
+        "pt:contem-glicose",
+        "pt:contem-sacarose",
+        "pt:contem-glicose-sem-glutencontem-leite",
+        "pt:contem-sacarose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -3876,6 +3976,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -4066,6 +4167,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -4108,6 +4210,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -4206,6 +4309,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -4248,6 +4352,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -4290,6 +4395,9 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "pt:47kcal"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -4494,6 +4602,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -4592,6 +4701,10 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "pt:desnatado"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -4811,6 +4924,11 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:contains-milk",
+        "en:no-lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -4853,6 +4971,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -4895,6 +5014,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -5138,6 +5258,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -5221,6 +5342,15 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:vegetarian",
+        "en:no-gluten",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:no-palm-oil",
+        "en:non-organic",
+        "en:non-vegan"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -5263,6 +5393,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -5382,6 +5513,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -5530,6 +5662,12 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:contains-soy",
+        "en:no-colorings",
+        "en:no-lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -5764,6 +5902,11 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:contains-milk",
+        "pt:contém soja. contém lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -5806,6 +5949,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -5848,6 +5992,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -6127,6 +6272,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "pt:zero-lactose-zero-acucares-baixo-teor-de-gordura"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -6291,6 +6439,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -6333,6 +6482,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -6375,6 +6525,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -6417,6 +6568,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -6569,6 +6721,14 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:low-or-no-fat",
+        "en:low-fat",
+        "en:no-gluten",
+        "en:vitamin-b12-source",
+        "pt:contem-cacau",
+        "pt:pode-conter-leite"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -6802,6 +6962,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -6844,6 +7007,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -7032,6 +7196,10 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:contains-milk"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -7477,6 +7645,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:contains-gluten"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -7519,6 +7690,9 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -7721,6 +7895,10 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:contains-gluten",
+        "en:contains-milk"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -7981,6 +8159,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -8164,6 +8343,9 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -8206,6 +8388,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -8323,6 +8506,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -8365,6 +8549,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -8470,6 +8655,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -8512,6 +8698,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -8715,6 +8902,13 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:contains-gluten",
+        "en:contains-milk",
+        "en:non-organic",
+        "en:non-vegan",
+        "pt:contem-conservantes"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -8757,6 +8951,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -8799,6 +8994,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -8841,6 +9037,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -9040,6 +9237,10 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:source-of-proteins",
+        "en:high-proteins"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -9123,6 +9324,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -9165,6 +9367,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -9207,6 +9410,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -9476,6 +9680,10 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:fsc",
+        "en:fsc-mix"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -9755,6 +9963,10 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:fsc",
+        "en:fsc-mix"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -9898,6 +10110,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -9940,6 +10153,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -10033,6 +10247,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -10126,6 +10341,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -10234,6 +10450,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -10276,6 +10493,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -10466,6 +10684,14 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:no-lactose",
+        "en:no-preservatives",
+        "en:contains-milk",
+        "en:non-organic",
+        "en:non-vegan"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -10651,6 +10877,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -10790,6 +11017,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -10944,6 +11172,14 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:no-preservatives",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:non-organic",
+        "en:non-vegan"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -11057,6 +11293,21 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:no-colorings",
+        "en:no-palm-oil",
+        "en:contains-lactose",
+        "en:non-organic",
+        "en:non-vegan",
+        "pt:MINISTÉRIO DA AGRICULTURA BRASIL INSPECIONADO 769 S.I.F.",
+        "pt:MINISTÉRIO DA AGRICULTURA BRASIL INSPECIONADO 769 SIF",
+        "pt:Ministerio-da-agricultura-brasil",
+        "pt:Ministerio-da-agricultura-brasil-inspecionado-sif",
+        "pt:Ministerio-da-agricultura-brasil-sif",
+        "pt:Sif",
+        "pt:Sif-769"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -11099,6 +11350,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -11141,6 +11393,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -11273,6 +11526,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -11417,6 +11671,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -11459,6 +11714,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -11644,6 +11900,14 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-preservatives",
+        "en:contains-milk",
+        "en:no-lactose",
+        "en:non-organic",
+        "en:non-vegan",
+        "pt:sem-corante"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -11808,6 +12072,10 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-lactose",
+        "en:no-added-sugar"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -12032,6 +12300,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -12074,6 +12343,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -12116,6 +12386,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -12260,6 +12531,18 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:no-colorings",
+        "en:no-preservatives",
+        "en:non-vegetarian",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:no-added-sugar",
+        "en:non-organic",
+        "en:non-vegan",
+        "pt:pode conter soja"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -12302,6 +12585,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -12344,6 +12628,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -12386,6 +12671,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -12479,6 +12765,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -12542,6 +12829,9 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -12584,6 +12874,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -12626,6 +12917,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -12668,6 +12960,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -12710,6 +13003,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -12752,6 +13046,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -12835,6 +13130,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -13038,6 +13334,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -13080,6 +13377,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -13122,6 +13420,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -13205,6 +13504,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -13353,6 +13653,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -13656,6 +13957,12 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:contains-milk",
+        "en:fsc",
+        "en:fsc-mix"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -13698,6 +14005,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -13967,6 +14275,11 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:source-of-proteins",
+        "en:high-proteins",
+        "en:no-lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -14041,6 +14354,13 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:low-or-no-fat",
+        "en:low-fat",
+        "en:no-gluten",
+        "en:no-lactose",
+        "pt:Leite"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -14083,6 +14403,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -14216,6 +14537,15 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:no-preservatives",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:no-colorings",
+        "en:non-organic",
+        "en:non-vegan"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -14258,6 +14588,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -14300,6 +14631,9 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:calcium-source"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -14342,6 +14676,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -14384,6 +14719,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -14547,6 +14883,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -14589,6 +14926,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -14631,6 +14969,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -14673,6 +15012,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -14715,6 +15055,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -14889,6 +15230,17 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:no-colorings",
+        "en:no-palm-oil",
+        "en:non-vegetarian",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:non-organic",
+        "en:non-vegan",
+        "pt:contém aromatizante"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -14931,6 +15283,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -14973,6 +15326,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -15071,6 +15425,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -15113,6 +15468,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -15155,6 +15511,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -15197,6 +15554,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -15357,6 +15715,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -15605,6 +15964,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -15819,6 +16179,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -15861,6 +16222,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -15903,6 +16265,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -16185,6 +16548,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -16227,6 +16591,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -16486,6 +16851,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -16528,6 +16894,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -16603,6 +16970,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -16645,6 +17013,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -16687,6 +17056,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -16729,6 +17099,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -16771,6 +17142,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -16813,6 +17185,9 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:calcium-source"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -16936,6 +17311,13 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:non-organic",
+        "en:non-vegan"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -16978,6 +17360,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -17020,6 +17403,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -17062,6 +17446,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -17104,6 +17489,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -17272,6 +17658,13 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:contains-gluten",
+        "en:no-added-sugar",
+        "en:no-lactose",
+        "en:non-organic",
+        "en:non-vegan"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -17482,6 +17875,18 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:non-vegetarian",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:no-colorings",
+        "en:non-organic",
+        "en:non-vegan",
+        "pt:CENTEIO",
+        "pt:CEVADA E TRIGO",
+        "pt:CONTÉM LACTOSE. CONTÉM GLÚTEN. ALÉRGICOS: CONTÉM LEITE E DERIVADOS. PODE CONTER AVEIA"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -17524,6 +17929,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -17698,6 +18104,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -17877,6 +18284,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -17919,6 +18327,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -17961,6 +18370,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -18003,6 +18413,9 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:new-recipe"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -18292,6 +18705,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -18526,6 +18940,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:fsc"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -18568,6 +18985,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -18610,6 +19028,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -18652,6 +19071,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -18796,6 +19216,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -18838,6 +19259,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -19031,6 +19453,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -19073,6 +19496,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -19115,6 +19539,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -19157,6 +19582,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -19336,6 +19762,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -19378,6 +19805,9 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -19587,6 +20017,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -19629,6 +20060,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -19671,6 +20103,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -19713,6 +20146,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -19755,6 +20189,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -19797,6 +20232,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -19839,6 +20275,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -19968,6 +20405,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -20010,6 +20448,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -20263,6 +20702,15 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:no-colorings",
+        "en:no-preservatives",
+        "en:contains-milk",
+        "pt:Leite",
+        "pt:contém galactose",
+        "pt:contém glicose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -20342,6 +20790,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -20480,6 +20929,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -20679,6 +21129,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:natural-colorings"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -20721,6 +21174,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -20819,6 +21273,16 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:no-artificial-colors",
+        "en:no-artificial-flavors",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:no-artificial-colours-or-flavours",
+        "en:non-organic",
+        "en:non-vegan"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -21117,6 +21581,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -21449,6 +21914,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -21491,6 +21957,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -21620,6 +22087,14 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:contains-gluten",
+        "en:no-colorings",
+        "en:no-lactose",
+        "en:non-organic",
+        "en:non-vegan",
+        "pt:contém conservantes"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -21931,6 +22406,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -21973,6 +22449,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -22144,6 +22621,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -22324,6 +22802,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "es:hecho-en-bolivia"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -22417,6 +22898,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -22459,6 +22941,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -22501,6 +22984,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -22543,6 +23027,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -22585,6 +23070,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -22627,6 +23113,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -22669,6 +23156,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -22711,6 +23199,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -22753,6 +23242,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -22907,6 +23397,13 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-colorings",
+        "en:contains-lactose",
+        "en:non-organic",
+        "en:non-vegan",
+        "pt:contém conservantes"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -23122,6 +23619,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -23164,6 +23662,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -23332,6 +23831,17 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:no-preservatives",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:contains-soy",
+        "en:non-organic",
+        "en:non-vegan",
+        "pt:aromatizantes",
+        "pt:acucar"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -23416,6 +23926,15 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:no-preservatives",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:no-added-sugar",
+        "en:non-organic",
+        "en:non-vegan"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -23458,6 +23977,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -23575,6 +24095,18 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:low-or-no-fat",
+        "en:low-fat",
+        "en:calcium-source",
+        "en:natural-source-of-calcium",
+        "en:no-added-sugar",
+        "en:no-lactose",
+        "pt:MINISTÉRIO DA AGRICULTURA BRASIL",
+        "pt:MINISTÉRIO DA AGRICULTURA BRASIL INPECIONADO SIF",
+        "pt:SIF",
+        "pt:SIF/DIPOA"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -23617,6 +24149,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -23659,6 +24192,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -23701,6 +24235,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -23743,6 +24278,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -23785,6 +24321,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -23827,6 +24364,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -23869,6 +24407,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -23911,6 +24450,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -23953,6 +24493,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -24193,6 +24734,10 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:fair-trade",
+        "en:fairtrade-international"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -24235,6 +24780,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -24555,6 +25101,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -24597,6 +25144,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -24760,6 +25308,10 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:no-preservatives"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -24990,6 +25542,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -25032,6 +25585,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -25074,6 +25628,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -25174,6 +25729,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -25216,6 +25772,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -25258,6 +25815,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -25300,6 +25858,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -25509,6 +26068,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -25684,6 +26244,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -25726,6 +26287,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -25768,6 +26330,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -25810,6 +26373,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -25959,6 +26523,18 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:no-artificial-colors",
+        "en:no-artificial-flavors",
+        "en:non-vegetarian",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:no-added-sugar",
+        "en:no-artificial-colours-or-flavours",
+        "en:non-organic",
+        "en:non-vegan"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -26133,6 +26709,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -26175,6 +26752,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -26294,6 +26872,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -26336,6 +26915,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -26378,6 +26958,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -26666,6 +27247,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -26708,6 +27290,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -26988,6 +27571,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -27030,6 +27614,9 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -27072,6 +27659,9 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:new-recipe"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -27176,6 +27766,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -27274,6 +27865,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -27498,6 +28090,15 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:no-preservatives",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:no-added-sugar",
+        "en:non-organic",
+        "en:non-vegan"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -27576,6 +28177,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -27774,6 +28376,15 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:contains-milk",
+        "en:no-added-sugar",
+        "en:no-colorings",
+        "en:no-lactose",
+        "en:non-organic",
+        "en:non-vegan"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -27816,6 +28427,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -27975,6 +28587,18 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:no-artificial-flavors",
+        "en:non-vegetarian",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:no-artificial-colors",
+        "en:no-artificial-colours-or-flavours",
+        "en:no-palm-oil",
+        "en:non-organic",
+        "en:non-vegan"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -28017,6 +28641,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -28059,6 +28684,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -28101,6 +28727,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -28179,6 +28806,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -28414,6 +29042,16 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:source-of-fibre",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:no-colorings",
+        "en:non-organic",
+        "en:non-vegan",
+        "pt:pode-conter-soja"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -28456,6 +29094,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -28498,6 +29137,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -28712,6 +29352,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:source-of-fibre"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -28754,6 +29397,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -28796,6 +29440,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -28838,6 +29483,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -28880,6 +29526,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -28922,6 +29569,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -28964,6 +29612,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -29062,6 +29711,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -29104,6 +29754,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -29186,6 +29837,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -29228,6 +29880,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -29270,6 +29923,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -29312,6 +29966,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -29354,6 +30009,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -29396,6 +30052,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -29438,6 +30095,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -29582,6 +30240,16 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:non-vegetarian",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:no-colorings",
+        "en:no-palm-oil",
+        "en:non-organic",
+        "en:non-vegan"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -29671,6 +30339,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -29734,6 +30403,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -29776,6 +30446,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -29818,6 +30489,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -29860,6 +30532,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -29902,6 +30575,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -29944,6 +30618,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -30115,6 +30790,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -30258,6 +30934,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -30300,6 +30977,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -30342,6 +31020,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -30384,6 +31063,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -30426,6 +31106,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -30468,6 +31149,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -30510,6 +31192,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -30552,6 +31235,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -30730,6 +31414,10 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:contains-gmos",
+        "pt:transgenico"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -30772,6 +31460,10 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:made-in-italy"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -30889,6 +31581,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -31023,6 +31716,15 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-preservatives",
+        "en:contains-gluten",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:no-added-sugar",
+        "en:non-organic",
+        "en:non-vegan"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -31217,6 +31919,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -31391,6 +32094,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -31433,6 +32137,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -31535,6 +32240,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -31577,6 +32283,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -31710,6 +32417,12 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:no-lactose",
+        "en:non-organic",
+        "en:non-vegan"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -31823,6 +32536,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -31865,6 +32579,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -31907,6 +32622,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -31949,6 +32665,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -31991,6 +32708,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -32033,6 +32751,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -32075,6 +32794,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -32322,6 +33042,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -32485,6 +33206,13 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:vegetarian",
+        "en:no-gluten",
+        "en:no-preservatives",
+        "en:contains-soy",
+        "en:no-added-sugar"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -32527,6 +33255,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -32690,6 +33419,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -32888,6 +33618,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -32930,6 +33661,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -32997,6 +33729,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -33114,6 +33847,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -33156,6 +33890,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -33475,6 +34210,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -33635,6 +34371,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -33899,6 +34636,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "pt:nao-contem-gluten"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -33941,6 +34681,10 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:fsc",
+        "en:fsc-mix"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -33983,6 +34727,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -34025,6 +34770,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -34067,6 +34813,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -34109,6 +34856,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -34151,6 +34899,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -34193,6 +34942,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -34235,6 +34985,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -34277,6 +35028,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -34319,6 +35071,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -34512,6 +35265,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -34554,6 +35308,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -34596,6 +35351,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -34689,6 +35445,9 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -34731,6 +35490,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -34844,6 +35604,9 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:high-in-calcium"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -34886,6 +35649,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -34928,6 +35692,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -35072,6 +35837,11 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-preservatives",
+        "en:no-added-sugar",
+        "en:no-colorings"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -35114,6 +35884,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -35156,6 +35927,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -35198,6 +35970,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -35240,6 +36013,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -35282,6 +36056,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -35435,6 +36210,13 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "pt:inspecionado-pelo-ministerio-da-agricultura-do-brasil",
+        "pt:s-i-f",
+        "pt:sif",
+        "pt:sif-4128",
+        "pt:sif-dipoa"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -35477,6 +36259,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -35519,6 +36302,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -35683,6 +36467,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -35725,6 +36510,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -35853,6 +36639,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -35895,6 +36682,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -35937,6 +36725,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -35979,6 +36768,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -36021,6 +36811,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -36063,6 +36854,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -36406,6 +37198,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -36448,6 +37241,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -36672,6 +37466,18 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:low-or-no-fat",
+        "en:low-fat",
+        "en:no-gluten",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:no-added-sugar",
+        "pt:alimentos-para-diabeticos",
+        "pt:lactose",
+        "pt:leite",
+        "pt:pode-conter-nozes"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -36714,6 +37520,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -36756,6 +37563,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -36798,6 +37606,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -36897,6 +37706,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -37176,6 +37986,13 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:fsc",
+        "en:fsc-mix",
+        "en:Asi",
+        "en:Brazil's Ministry of Agriculture",
+        "en:SIG"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -37218,6 +38035,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -37260,6 +38078,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -37302,6 +38121,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -37385,6 +38205,15 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:non-vegetarian",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:no-palm-oil",
+        "en:non-organic",
+        "en:non-vegan"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -37699,6 +38528,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -37741,6 +38571,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -37783,6 +38614,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -37917,6 +38749,13 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:low-or-no-fat",
+        "en:low-fat",
+        "en:no-gluten",
+        "en:source-of-fibre",
+        "en:high-fibres"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -37959,6 +38798,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -38148,6 +38988,20 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:low-or-no-fat",
+        "en:low-fat",
+        "en:no-gluten",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:no-added-sugar",
+        "pt:castanha-de-caju",
+        "pt:pode-conter-amendoim",
+        "pt:pode-conter-avela",
+        "pt:pode-conter-castanha-do-para",
+        "pt:pode-conter-nozes",
+        "pt:pode-conter-soja"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -38190,6 +39044,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -38439,6 +39294,13 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:certified-b-corporation",
+        "en:fsc",
+        "en:fsc-mix",
+        "pt:S.I.F. - Serviço de Inspeção Federal",
+        "pt:SIF inspecionado"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -38481,6 +39343,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -38523,6 +39386,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -38682,6 +39546,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -38760,6 +39625,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -38802,6 +39668,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -39010,6 +39877,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -39052,6 +39920,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -39094,6 +39963,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -39136,6 +40006,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -39178,6 +40049,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -39220,6 +40092,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -39440,6 +40313,14 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:no-preservatives",
+        "en:contains-milk",
+        "en:no-colorings",
+        "en:non-organic",
+        "en:non-vegan"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -39482,6 +40363,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -39569,6 +40451,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -39802,6 +40685,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -39844,6 +40728,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -39886,6 +40771,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -39928,6 +40814,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -39970,6 +40857,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -40012,6 +40900,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -40054,6 +40943,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -40307,6 +41197,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -40349,6 +41240,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -40391,6 +41283,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -40433,6 +41326,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -40543,6 +41437,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -40585,6 +41480,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -40627,6 +41523,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -40669,6 +41566,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -40768,6 +41666,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -40810,6 +41709,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -40852,6 +41752,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -40894,6 +41795,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -40936,6 +41838,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -40978,6 +41881,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -41020,6 +41924,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -41062,6 +41967,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -41104,6 +42010,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -41146,6 +42053,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -41259,6 +42167,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -41301,6 +42210,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -41343,6 +42253,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -41385,6 +42296,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -41463,6 +42375,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -41505,6 +42418,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -41603,6 +42517,9 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -41645,6 +42562,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -41687,6 +42605,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -41729,6 +42648,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -41847,6 +42767,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -41889,6 +42810,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -41931,6 +42853,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -41973,6 +42896,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -42015,6 +42939,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -42057,6 +42982,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -42099,6 +43025,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -42212,6 +43139,10 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-preservatives",
+        "en:no-added-sugar"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -42254,6 +43185,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -42296,6 +43228,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -42459,6 +43392,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -42713,6 +43647,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -42755,6 +43690,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -42797,6 +43733,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -42895,6 +43832,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -42937,6 +43875,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -42979,6 +43918,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -43021,6 +43961,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -43063,6 +44004,10 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:organic",
+        "pt:produto-organico-brasil"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -43105,6 +44050,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -43274,6 +44220,12 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "pt:M.A.P.A. Brasil",
+        "pt:Ministério da Agricultura do Brasil",
+        "pt:S.I.F.",
+        "pt:SIF"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -43316,6 +44268,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -43358,6 +44311,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -43400,6 +44354,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -43442,6 +44397,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -43730,6 +44686,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -43772,6 +44729,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -43870,6 +44828,16 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:no-preservatives",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:no-added-sugar",
+        "en:no-palm-oil",
+        "en:non-organic",
+        "en:non-vegan"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -44079,6 +45047,11 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:non-organic",
+        "en:non-vegan",
+        "pt:contem-leite-e-derivados-contem-lactose-nao-contem-gluten"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -44243,6 +45216,13 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:contains-lactose",
+        "en:contains-milk",
+        "en:non-organic",
+        "en:non-vegan"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -44285,6 +45265,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -44327,6 +45308,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -44369,6 +45351,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -44411,6 +45394,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -44453,6 +45437,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -44495,6 +45480,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -44573,6 +45559,9 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -44671,6 +45660,9 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -45051,6 +46043,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -45093,6 +46086,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -45152,6 +46146,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -45194,6 +46189,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -45322,6 +46318,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -45690,6 +46687,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -45873,6 +46871,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -46107,6 +47106,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -46149,6 +47149,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -46216,6 +47217,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -46391,6 +47393,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -46433,6 +47436,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -46475,6 +47479,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -46517,6 +47522,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -46559,6 +47565,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -46601,6 +47608,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -46643,6 +47651,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -46685,6 +47694,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -46957,6 +47967,10 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:fsc",
+        "en:fsc-mix"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -46999,6 +48013,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -47194,6 +48209,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -47458,6 +48474,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -47500,6 +48517,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -47542,6 +48560,9 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:limited-edition"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -47584,6 +48605,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -47812,6 +48834,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -47854,6 +48877,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -47896,6 +48920,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -47938,6 +48963,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -47980,6 +49006,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -48022,6 +49049,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -48064,6 +49092,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -48353,6 +49382,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -48778,6 +49810,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -48904,6 +49939,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -48946,6 +49982,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -48988,6 +50025,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -49030,6 +50068,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -49313,6 +50352,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -49355,6 +50395,9 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -49449,6 +50492,9 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -49491,6 +50537,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -49533,6 +50580,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -49575,6 +50623,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -49754,6 +50803,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -49796,6 +50846,9 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -49990,6 +51043,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -50149,6 +51203,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -50293,6 +51348,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -50396,6 +51452,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -50438,6 +51495,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -50562,6 +51620,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -50604,6 +51665,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -50646,6 +51708,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -50855,6 +51918,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -50897,6 +51961,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -50939,6 +52004,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -50981,6 +52047,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -51023,6 +52090,9 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -51065,6 +52135,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -51107,6 +52178,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -51412,6 +52484,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:new"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -51454,6 +52529,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -51496,6 +52572,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -51538,6 +52615,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -51580,6 +52658,9 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-colorings"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -51693,6 +52774,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -51735,6 +52817,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -51959,6 +53042,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -52273,6 +53357,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -52436,6 +53521,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -52539,6 +53625,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -52581,6 +53668,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -52639,6 +53727,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -52843,6 +53932,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -53003,6 +54093,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -53316,6 +54409,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -53358,6 +54452,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -53743,6 +54838,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -53785,6 +54881,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -53863,6 +54960,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -53941,6 +55039,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -54120,6 +55219,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -54379,6 +55479,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -54462,6 +55563,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -54601,6 +55703,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -55115,6 +56218,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -55157,6 +56263,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -55491,6 +56598,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -55780,6 +56888,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -56079,6 +57188,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:contains-gmos"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -56121,6 +57233,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -56205,6 +57318,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -56247,6 +57361,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -56396,6 +57511,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -56438,6 +57554,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -56813,6 +57930,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -56855,6 +57973,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -57104,6 +58223,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -57146,6 +58266,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -57385,6 +58506,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -57590,6 +58712,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -57668,6 +58793,9 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -57757,6 +58885,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -57886,6 +59015,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -57984,6 +59114,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -58026,6 +59157,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -58194,6 +59326,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -58620,6 +59753,17 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:glycemic-index",
+        "en:glycemic-index",
+        "en:glycemic-index",
+        "en:glycemic-index",
+        "en:glycemic-index",
+        "en:glycemic-index",
+        "en:glycemic-index",
+        "en:glycemic-index",
+        "en:glycemic-index"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -58864,6 +60008,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -58972,6 +60117,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -59080,6 +60226,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -59214,6 +60361,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -59292,6 +60442,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -59492,6 +60643,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -59781,6 +60933,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -59823,6 +60978,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -60013,6 +61169,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-colorings"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -60667,6 +61826,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -61050,6 +62210,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -61157,6 +62318,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -61199,6 +62361,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -61373,6 +62536,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:new"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -61415,6 +62581,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -61604,6 +62771,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -61769,6 +62937,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -61912,6 +63081,7 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -61954,6 +63124,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -62068,6 +63239,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -62282,6 +63454,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -62324,6 +63497,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -62498,6 +63672,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -62667,6 +63844,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -62832,6 +64010,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -63125,6 +64304,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -63274,6 +64454,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -63493,6 +64676,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -63535,6 +64719,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -63577,6 +64762,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -63619,6 +64805,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -63661,6 +64848,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -63703,6 +64891,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -63745,6 +64934,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -63879,6 +65069,9 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -63921,6 +65114,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -63963,6 +65157,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -64005,6 +65200,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -64079,6 +65275,10 @@
       ],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-colorings",
+        "en:no-lactose"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -64121,6 +65321,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -64163,6 +65364,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -64205,6 +65407,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -64529,6 +65732,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -64689,6 +65893,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -64894,6 +66099,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -64936,6 +66142,7 @@
       "ingredientes": [],
       "aditivos": [],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -65170,6 +66377,7 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {
@@ -65425,6 +66633,12 @@
         }
       ],
       "culturas_no_rotulo": [],
+      "selos_rotulo": [
+        "en:no-gluten",
+        "en:no-colorings",
+        "en:contains-lactose",
+        "pt:Contém aromatizante sintético idêntico ao natural"
+      ],
       "processamento": null,
       "resultados": [],
       "nutricao_100g": {

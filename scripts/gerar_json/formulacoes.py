@@ -245,6 +245,10 @@ def formulacoes_off():
                           "funcao": valor(a["funcao"])}
                          for a in aditivos[aditivos["codigo_barras"] == codigo].to_dict(orient="records")],
             "culturas_no_rotulo": [],  # o OFF não marca culturas separadamente
+            # selos e declarações do rótulo (labels_tags do OFF), ex.: en:no-gluten, en:vegan,
+            # en:contains-gmos. Usados nas restrições alimentares da formulação.
+            "selos_rotulo": [t.strip() for t in str(valor(p.get("selos")) or "").split(",")
+                             if t.strip()],
             "processamento": None,     # rótulos não informam o preparo
             "resultados": [],          # rótulos não trazem resultados experimentais
             "nutricao_100g": {

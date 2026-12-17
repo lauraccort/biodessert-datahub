@@ -4,6 +4,7 @@ from fastapi import APIRouter, HTTPException, Query
 
 from app.dados import FORMULACOES, INGREDIENTES, contem, simplificar
 from app.funcoes import achar_funcao
+from app.restricoes import filtrar_ingredientes
 from app.routes.formulacoes import usa_ingrediente
 
 router = APIRouter(prefix="/ingredientes", tags=["Ingredientes"])
@@ -22,10 +23,23 @@ def listar_ingredientes(
                                                  "artigo). Ex.: espessante, adoçante, prebiótico"),
     componente: str | None = Query(None, description="Mostrar só os componentes que contêm "
                                                      "este texto. Ex.: calcium, vitamin c"),
+    vegano: str | None = Query(None, description="sim, não ou a pesquisar (critério do projeto: "
+                                                 "sem ingrediente de origem animal)"),
+    ovolactovegetariano: str | None = Query(None, description="sim, não ou a pesquisar (aceita "
+                                                              "leite, ovo e mel)"),
+    sem_alergenico: str | None = Query(None, description="Alergênico do Anexo III da RDC "
+                                                         "727/2022 que NÃO pode ter. Ex.: leite, "
+                                                         "soja, ovos, gluten. Só entram "
+                                                         "ingredientes com alergênicos pesquisados"),
+    contem_gluten: str | None = Query(None, description="sim, não ou a pesquisar"),
+    contem_lactose: str | None = Query(None, description="sim ou não (acima de 100 mg/100 g, "
+                                                         "pelo teor do FDC ou pela origem)"),
 ):
     """Lista os ingredientes do FoodData Central, as fichas de ingredientes funcionais
     (polióis, edulcorantes, fibras e gomas) e os aditivos identificados pelo INS, com filtros
-    opcionais. O campo "funcoes" reúne as funções de cada ingrediente e a fonte de cada uma."""
+    opcionais. O campo "funcoes" reúne as funções de cada ingrediente e a fonte de cada uma, e
+    o campo "restricoes" traz origem animal, alergênicos (RDC 727/2022), glúten, lactose,
+    vegano e ovolactovegetariano. Valores com situação "– conferir" ainda não foram conferidos."""
     resultado = INGREDIENTES
     if origem:
         alvo = "FoodData Central" if simplificar(origem) in ("fdc", "usda") else origem
@@ -39,6 +53,8 @@ def listar_ingredientes(
     if funcao:
         padrao = achar_funcao(funcao)
         resultado = [i for i in resultado if any(f["funcao"] == padrao for f in i["funcoes"])]
+    resultado = filtrar_ingredientes(resultado, vegano, ovolactovegetariano, sem_alergenico,
+                                     contem_gluten, contem_lactose)
     if componente:
         # só os ingredientes do FDC têm composição; as fichas passam sem alteração
         resultado = [dict(i, composicao=[c for c in i["composicao"]

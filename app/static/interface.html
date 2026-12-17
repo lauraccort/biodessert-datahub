@@ -67,6 +67,7 @@
          color: var(--verde); white-space: nowrap; }
   .etq.ambar { background: var(--ambar-claro); color: var(--ambar); }
   .etq.azul { background: var(--azul-claro); color: var(--azul); }
+  .etq.cinza { background: transparent; color: var(--suave); border: 1px dashed var(--linha); }
   .vazio { color: var(--suave); padding: 30px 0; text-align: center; }
   /* painel de detalhe */
   dialog { border: 0; border-radius: 14px; padding: 0; width: min(760px, calc(100vw - 32px));
@@ -150,6 +151,20 @@
       </select>
       <select id="ing-funcao" aria-label="Função"><option value="">Qualquer função</option></select>
       <select id="ing-categoria" aria-label="Categoria"><option value="">Todas as categorias</option></select>
+      <select id="ing-dieta" aria-label="Dieta">
+        <option value="">Qualquer dieta</option>
+        <option value="vegano">Vegano</option>
+        <option value="ovolactovegetariano">Ovolactovegetariano</option>
+      </select>
+      <select id="ing-sem" aria-label="Sem alergênico">
+        <option value="">Com ou sem alergênicos</option>
+        <option value="leite">Sem leite</option>
+        <option value="lactose">Sem lactose</option>
+        <option value="gluten">Sem glúten</option>
+        <option value="ovos">Sem ovos</option>
+        <option value="soja">Sem soja</option>
+        <option value="amendoim">Sem amendoim</option>
+      </select>
     </div>
     <div class="contagem" id="ing-contagem"></div>
     <div class="grade" id="ing-lista"></div>
@@ -165,7 +180,23 @@
       <select id="form-origem" aria-label="Origem"><option value="">Todas as origens</option></select>
       <select id="form-nivel" aria-label="Nível de detalhe"><option value="">Qualquer nível de detalhe</option></select>
       <select id="form-funcao" aria-label="Função"><option value="">Com qualquer função</option></select>
+      <select id="form-dieta" aria-label="Dieta">
+        <option value="">Qualquer dieta</option>
+        <option value="vegano">Vegano</option>
+        <option value="ovolactovegetariano">Ovolactovegetariano</option>
+      </select>
+      <select id="form-sem" aria-label="Sem alergênico">
+        <option value="">Com ou sem alergênicos</option>
+        <option value="leite">Sem leite</option>
+        <option value="lactose">Sem lactose</option>
+        <option value="gluten">Sem glúten</option>
+        <option value="ovos">Sem ovos</option>
+        <option value="soja">Sem soja</option>
+        <option value="amendoim">Sem amendoim</option>
+      </select>
     </div>
+    <p class="ajuda" id="form-aviso-restr" hidden>Os filtros de dieta e alergênicos só mostram formulações em que
+      todos os ingredientes têm a informação (ou o rótulo declara). As demais ficam como "não determinado".</p>
     <div class="contagem" id="form-contagem"></div>
     <div class="grade" id="form-lista"></div>
   </section>
@@ -304,6 +335,72 @@ function blocoFontes(fontes) {
   }).join("");
 }
 
+// ---------- restrições alimentares
+const GLUTEN = "trigo/centeio/cevada/aveia";
+function passaRestricaoIng(i, dieta, sem) {
+  const r = i.restricoes;
+  if (!dieta && !sem) return true;
+  if (!r) return false;
+  if (dieta && r[dieta] !== "sim") return false;
+  if (sem === "lactose") return (r.lactose || {}).contem_lactose === false;
+  if (sem === "gluten") return r.contem_gluten === "não";
+  if (sem) return r.alergenicos !== null && !r.alergenicos.some(a => a.nome === sem);
+  return true;
+}
+function passaRestricaoForm(f, dieta, sem) {
+  const r = f.restricoes;
+  if (!dieta && !sem) return true;
+  if (!r) return false;
+  if (dieta && r[dieta].valor !== "sim") return false;
+  if (sem === "lactose") return r.contem_lactose.valor === "não";
+  if (sem === "gluten") return r.contem_gluten.valor === "não";
+  if (sem) return r.alergenicos.lista_completa && !r.alergenicos.identificados.includes(sem);
+  return true;
+}
+function etqDieta(valor, nome) {
+  if (valor === "sim") return `<span class="etq">${nome}</span>`;
+  if (valor === "não") return "";
+  return `<span class="etq cinza" title="${nome}: ${esc(valor || "")}">${nome}?</span>`;
+}
+function blocoRestricoesIng(i) {
+  const r = i.restricoes;
+  if (!r) return `<h4>Restrições alimentares</h4><p class="ajuda">Ainda não registradas.</p>`;
+  const alerg = r.alergenicos === null ? "a pesquisar"
+    : r.alergenicos.length ? r.alergenicos.map(a => a.nome).join(", ") : "nenhum identificado";
+  const lac = r.lactose || {};
+  const lacTxt = lac.contem_lactose === true ? `sim (${num(lac.mg_100g)} mg/100 g)`
+    : lac.contem_lactose === false ? (lac.mg_100g != null ? `não (${num(lac.mg_100g)} mg/100 g)` : "não")
+    : "não medido";
+  return `<h4>Restrições alimentares</h4><table>
+    <tr><th>Origem animal</th><td>${esc(r.origem_animal)}</td></tr>
+    <tr><th>Vegano</th><td>${esc(r.vegano)}</td></tr>
+    <tr><th>Ovolactovegetariano</th><td>${esc(r.ovolactovegetariano)}</td></tr>
+    <tr><th>Alergênicos (RDC 727/2022)</th><td>${esc(alerg)}</td></tr>
+    <tr><th>Glúten</th><td>${esc(r.contem_gluten)}</td></tr>
+    <tr><th>Lactose (limite de 100 mg/100 g)</th><td>${esc(lacTxt)}</td></tr>
+    ${r.advertencias?.length ? `<tr><th>Advertências</th><td>${esc(r.advertencias.join(" · "))}</td></tr>` : ""}
+    <tr><th>Situação</th><td>${esc(r.situacao || "")}${r.observacao ? `<br><span class="ajuda">${esc(r.observacao)}</span>` : ""}</td></tr>
+  </table><p class="ajuda" style="margin-top:6px">Vegano e ovolactovegetariano seguem o critério do projeto (não há
+    norma brasileira). Sem alergênico listado não exclui contaminação cruzada.</p>`;
+}
+function blocoRestricoesForm(f) {
+  const r = f.restricoes;
+  if (!r) return "";
+  const lin = (nome, c) => `<tr><th>${nome}</th><td>${esc(c.valor)} <span class="ajuda">(${esc(c.base)}${
+    c.pelos_ingredientes ? `; pelos ingredientes: ${esc(c.pelos_ingredientes)}` : ""})</span></td></tr>`;
+  const a = r.alergenicos;
+  const cob = r.cobertura || {};
+  return `<h4>Restrições alimentares</h4><table>
+    ${lin("Vegano", r.vegano)}${lin("Ovolactovegetariano", r.ovolactovegetariano)}
+    <tr><th>Alergênicos</th><td>${esc(a.identificados.join(", ") || "nenhum identificado")}
+      ${a.lista_completa ? "" : `<br><span class="ajuda">Lista incompleta: há ingrediente sem informação.</span>`}</td></tr>
+    ${lin("Glúten", r.contem_gluten)}${lin("Lactose", r.contem_lactose)}${lin("Transgênico", r.transgenico)}
+    ${r.advertencias.length ? `<tr><th>Advertências</th><td>${esc(r.advertencias.join(" · "))}</td></tr>` : ""}
+    ${cob.sem_informacao ? `<tr><th>Ingredientes sem informação</th><td>${esc(cob.textos_sem_informacao.join("; "))}</td></tr>` : ""}
+  </table><p class="ajuda" style="margin-top:6px">Calculado pelo rótulo (selos do Open Food Facts, cadastro colaborativo)
+    e pelos ingredientes. É informação de pesquisa, não rotulagem.</p>`;
+}
+
 // ---------- ingredientes
 function cartaoIngrediente(i) {
   const aditivo = i.origem === ORIGEM_ADITIVO, ficha = i.origem === "ficha de ingrediente funcional";
@@ -316,7 +413,9 @@ function cartaoIngrediente(i) {
   return `<button class="cartao" data-id="${esc(i.id)}">
     <h3>${esc(i.nome)}</h3><p class="sub">${esc(sub)}</p>
     <div class="etiquetas"><span class="etq">${esc(i.categoria || "sem categoria")}</span>${selo}
-      ${i.ins ? `<span class="etq">INS ${esc(i.ins)}</span>` : ""}</div></button>`;
+      ${i.ins ? `<span class="etq">INS ${esc(i.ins)}</span>` : ""}
+      ${i.restricoes ? etqDieta(i.restricoes.vegano, "vegano") : ""}
+      ${(i.restricoes?.alergenicos || []).map(a => `<span class="etq ambar">${esc(a.nome === GLUTEN ? "glúten" : a.nome)}</span>`).join("")}</div></button>`;
 }
 function blocoFuncoes(i) {
   const fs = i.funcoes || [];
@@ -341,6 +440,7 @@ function filtrarIngredientes() {
   const lista = DADOS.ingredientes.filter(i =>
     (!origem || i.origem === origem) && (!cat || i.categoria === cat) &&
     (!fn || (i.funcoes || []).some(f => f.funcao === fn)) &&
+    passaRestricaoIng(i, $("ing-dieta").value, $("ing-sem").value) &&
     (!busca || contem(busca, i.nome, i.descricao_original, i.ins, ...(i.sinonimos || []))));
   $("ing-contagem").textContent = `${lista.length} de ${DADOS.ingredientes.length} ingredientes`;
   $("ing-lista").innerHTML = lista.length ? lista.map(cartaoIngrediente).join("")
@@ -367,7 +467,7 @@ function detalheIngrediente(i) {
     `<span class="etq">${esc(i.categoria)}</span><span class="etq azul">Composição por 100 g</span>`,
     `${juntou}<h4>Principais nutrientes (por 100 g)</h4><table>${linhas}</table>
      <button class="botao-link" id="ver-todos">Ver todos os ${comp.length} componentes (nomes originais, em inglês)</button>
-     <table id="todos" hidden>${todos}</table>${blocoFuncoes(i)}${blocoFontes(i.fontes)}`);
+     <table id="todos" hidden>${todos}</table>${blocoRestricoesIng(i)}${blocoFuncoes(i)}${blocoFontes(i.fontes)}`);
   $("ver-todos").addEventListener("click", e => { $("todos").hidden = false; e.target.remove(); });
 }
 function comFonte(campo) {
@@ -395,7 +495,7 @@ function detalheFicha(i) {
      ${conf ? `<span class="etq azul">${esc(conf)}</span>` : ""}`,
     `<p class="aviso">Ficha montada pela equipe a partir de legislação e literatura. As etiquetas F01, F02…
        indicam a fonte de cada informação (lista abaixo). Itens "a pesquisar" ainda não têm fonte.</p>
-     <table>${linhas}</table>${blocoFuncoes(i)}${blocoFontes(i.fontes)}`);
+     <table>${linhas}</table>${blocoRestricoesIng(i)}${blocoFuncoes(i)}${blocoFontes(i.fontes)}`);
 }
 function detalheAditivo(i) {
   abrir(i.nome,
@@ -408,7 +508,7 @@ function detalheAditivo(i) {
        <tr><th>Página do documento</th><td>CXG 36-1989, p. ${esc(i.pagina_codex)}</td></tr>
        ${i.observacao ? `<tr><th>Observação</th><td>${esc(i.observacao)}</td></tr>` : ""}
        <tr><th>Conferência</th><td>${esc((i.curadoria || {}).situacao_conferencia || "—")}</td></tr>
-     </table>${blocoFuncoes(i)}${blocoFontes(i.fontes)}`);
+     </table>${blocoRestricoesIng(i)}${blocoFuncoes(i)}${blocoFontes(i.fontes)}`);
 }
 
 // ---------- formulações
@@ -419,7 +519,9 @@ function cartaoFormulacao(f) {
     <p class="sub">${esc([f.marca, f.base || f.tipo_fonte].filter(Boolean).join(" · "))}</p>
     <div class="etiquetas"><span class="etq">${esc(f.tipo_produto || "não identificado")}</span>
       ${f.subtipo_produto ? `<span class="etq">${esc(f.subtipo_produto)}</span>` : ""}
-      <span class="etq ${NIVEL_COR[nivel] ?? "azul"}">${esc(nivel)}</span></div></button>`;
+      <span class="etq ${NIVEL_COR[nivel] ?? "azul"}">${esc(nivel)}</span>
+      ${f.restricoes ? etqDieta(f.restricoes.vegano.valor, "vegano") : ""}
+      ${f.restricoes?.contem_gluten.valor === "não" ? `<span class="etq">sem glúten</span>` : ""}</div></button>`;
 }
 function filtrarFormulacoes() {
   const busca = $("form-busca").value.trim(), ing = $("form-ingrediente").value.trim();
@@ -430,7 +532,9 @@ function filtrarFormulacoes() {
     (!cat || f.tipo_produto === cat) && (!origem || (f.base || f.tipo_fonte) === origem) &&
     (!nivel || f.nivel_detalhe === nivel) &&
     (!busca || contem(busca, f.nome, f.marca, f.subtipo_produto)) &&
-    (!ing || (f.ingredientes || []).some(x => contem(ing, x.texto))));
+    (!ing || (f.ingredientes || []).some(x => contem(ing, x.texto))) &&
+    passaRestricaoForm(f, $("form-dieta").value, $("form-sem").value));
+  $("form-aviso-restr").hidden = !($("form-dieta").value || $("form-sem").value);
   $("form-contagem").textContent = `${lista.length} de ${DADOS.formulacoes.length} formulações`;
   $("form-lista").innerHTML = lista.length ? lista.map(cartaoFormulacao).join("")
     : `<p class="vazio">Nenhuma formulação encontrada.</p>`;
@@ -474,7 +578,7 @@ function detalheFormulacao(f) {
      <h4>Ingredientes (na ordem do rótulo ou do artigo)</h4>
      ${ings ? `<ol class="lista-ing">${ings}</ol>` : `<p class="ajuda">Sem lista de ingredientes na base de origem.</p>`}
      ${adit ? `<h4>Aditivos identificados</h4><div class="etiquetas">${adit}</div>` : ""}
-     ${culturas}${proc}${res}${nut}${legal}${blocoFontes(f.fontes)}`);
+     ${culturas}${blocoRestricoesForm(f)}${proc}${res}${nut}${legal}${blocoFontes(f.fontes)}`);
 }
 
 // ---------- aditivos
@@ -668,13 +772,13 @@ async function iniciar() {
   opcoes($("ing-funcao"), DADOS.funcoes.map(f => f.funcao));
   opcoes($("form-funcao"), DADOS.funcoes.map(f => f.funcao));
 
-  ["ing-busca", "ing-origem", "ing-categoria", "ing-funcao"].forEach(id => $(id).addEventListener("input", filtrarIngredientes));
+  ["ing-busca", "ing-origem", "ing-categoria", "ing-funcao", "ing-dieta", "ing-sem"].forEach(id => $(id).addEventListener("input", filtrarIngredientes));
   $("form-funcao").addEventListener("input", filtrarPorFuncao);
   $("fun-busca").addEventListener("input", mostrarFuncoes);
   $("fun-lista").addEventListener("click", e => {
     const c = e.target.closest(".cartao"); if (c) detalheFuncao(c.dataset.funcao);
   });
-  ["form-busca", "form-ingrediente", "form-categoria", "form-origem", "form-nivel"]
+  ["form-busca", "form-ingrediente", "form-categoria", "form-origem", "form-nivel", "form-dieta", "form-sem"]
     .forEach(id => $(id).addEventListener("input", filtrarFormulacoes));
   $("adit-funcao").addEventListener("input", mostrarAditivos);
   $("ing-lista").addEventListener("click", e => {

@@ -16,7 +16,7 @@ app/                      API (FastAPI)
   routes/                 rotas: geral, ingredientes, formulações, funções e qualidade
 scripts/
   extracao/               fdc.py, off.py e foodb.py: extraem as bases para data/raw
-  gerar_json/             ingredientes_fdc.py, ingredientes_funcionais.py, aditivos_ins.py e formulacoes.py: geram os JSONs em data/processed
+  gerar_json/             ingredientes_fdc.py, ingredientes_funcionais.py, aditivos_ins.py, restricoes.py e formulacoes.py: geram os JSONs em data/processed
   analises/               comparacao_fdc_foodb.py: verifica a origem dos valores do FooDB
 data/
   raw/                    saídas das extrações (fdc, off, foodb)
@@ -59,10 +59,10 @@ Também dá para rodar com `python -m app.main`.
 | Rota | O que faz |
 |---|---|
 | `GET /` | Resumo dos dados disponíveis |
-| `GET /ingredientes` | Ingredientes (FDC, fichas e aditivos), com filtros por nome, categoria, origem, função e componente |
+| `GET /ingredientes` | Ingredientes (FDC, fichas e aditivos), com filtros por nome, categoria, origem, função, componente e restrições (vegano, sem alergênico, glúten, lactose) |
 | `GET /ingredientes/{id}` | Um ingrediente pelo código (ex.: `ING-0001`, `FUN-014`, `ADI-202`), com as funções e a fonte de cada uma |
 | `GET /ingredientes/{id}/formulacoes` | Formulações em que o ingrediente aparece (ex.: `FUN-014`, carragena) |
-| `GET /formulacoes` | Formulações de produtos comerciais e de artigos, com filtros por origem, nível de detalhe, tipo de produto, aditivo, função, ingrediente (texto) e `ingrediente_id` |
+| `GET /formulacoes` | Formulações de produtos comerciais e de artigos, com filtros por origem, nível de detalhe, tipo de produto, aditivo, função, ingrediente (texto), `ingrediente_id` e restrições (vegano, sem alergênico, glúten, lactose, transgênico) |
 | `GET /formulacoes/{id}` | Uma formulação pelo código |
 | `GET /aditivos` | Em quantas formulações aparece cada aditivo, por base |
 | `GET /funcoes` | Funções padronizadas (espessante, adoçante, prebiótico…), com quantos ingredientes e formulações têm cada uma |
@@ -70,7 +70,18 @@ Também dá para rodar com `python -m app.main`.
 | `GET /qualidade` | Relatório de qualidade: resumo por origem, pendências dos artigos, problemas do cadastro, ingredientes sem cadastro |
 | `GET /qualidade/artigos` | Pendências de cada formulação de artigo (`?nivel=conferir` mostra só os prováveis erros) |
 | `GET /qualidade/ingredientes-faltantes` | Textos de ingredientes sem cadastro, do mais frequente |
+| `GET /restricoes` | Critérios, fontes e contagens das restrições alimentares (`?a_conferir=true` lista o que falta conferir) |
 | `GET /fontes` | Fontes de todos os registros |
+
+## Acesso por outras frentes
+
+A API libera CORS para `GET`, então páginas de outras frentes podem consultá-la pelo navegador. Para outra frente acessar os dados (clonando o repositório, pela rede local ou por um túnel com endereço público temporário), veja [docs/acesso_outras_frentes.md](docs/acesso_outras_frentes.md). Para conferir se a API responde num endereço:
+
+```powershell
+python scripts/teste_acesso.py https://<endereço>
+```
+
+Variáveis opcionais: `BIODESSERT_B_HOST` (padrão `127.0.0.1`; `0.0.0.0` abre para a rede local), `BIODESSERT_B_PORTA` (padrão `8000`) e `BIODESSERT_B_CORS` (sites autorizados, padrão `*`).
 
 ## Gerar os dados
 
@@ -96,8 +107,11 @@ Nesta ordem (as formulações usam o cadastro para ligar os ingredientes):
 python scripts/gerar_json/ingredientes_fdc.py
 python scripts/gerar_json/ingredientes_funcionais.py
 python scripts/gerar_json/aditivos_ins.py
+python scripts/gerar_json/restricoes.py
 python scripts/gerar_json/formulacoes.py
 ```
+
+Antes de `restricoes.py`, baixe de novo a planilha de fichas do Drive (Arquivo > Fazer download > Microsoft Excel) para `data/funcionais/fichas_ingredientes_funcionais.xlsx`: as restrições das fichas vêm das colunas U a Z.
 
 **Extração ampla do Open Food Facts:** em vez da API (`off.py`, só uma amostra), o `off_dump.py` lê o arquivo completo do OFF e guarda todos os produtos brasileiros das categorias da Frente B. Baixe `https://static.openfoodfacts.org/data/en.openfoodfacts.org.products.csv.gz` (cerca de 0,9 GB, sem descompactar) para `data/raw/off/dump/` e rode `python scripts/extracao/off_dump.py`, depois `python scripts/gerar_json/formulacoes.py`. A pasta `dump/` está no `.gitignore`.
 
@@ -171,6 +185,31 @@ Nas formulações de rótulos, a função vem do ingrediente ligado ou do códig
 
 Também lista nomes repetidos no cadastro (a ligação usa só o primeiro código), fichas com campos "a pesquisar", sinônimos que apontam para ingredientes que ainda não estão no cadastro e ingredientes sem nenhuma função.
 
+## Restrições alimentares
+
+Cada ingrediente tem o campo `restricoes`, gerado por `scripts/gerar_json/restricoes.py` em `data/processed/restricoes.json`:
+
+| Campo | Valores | Critério |
+|---|---|---|
+| `origem_animal` | não, leite, ovo, mel, carne, peixe, crustáceo, inseto, a pesquisar | registro da equipe |
+| `alergenicos` | lista do Anexo III; `[]` = nenhum; `null` = a pesquisar | RDC Anvisa 727/2022, Anexo III |
+| `contem_gluten` | sim, não, a pesquisar | Lei 10.674/2003 (trigo, centeio, cevada, aveia) |
+| `lactose` | teor em mg/100 g e se passa de 100 mg/100 g | RDC 727/2022, art. 18, pelo teor medido no FDC |
+| `advertencias` | fenilalanina (aspartame), efeito laxativo (polióis) | RDC 727/2022, arts. 25 e 26 |
+| `vegano` | sim, não, a pesquisar | critério do projeto: nenhuma origem animal |
+| `ovolactovegetariano` | sim, não, a pesquisar | critério do projeto: aceita leite, ovo e mel |
+| `transgenico` | sempre "não informado" no ingrediente | Decreto 4.680/2003: só o rótulo do produto informa |
+
+Não há norma brasileira para vegano e vegetariano; o critério acima é do projeto e deriva só da `origem_animal`.
+
+**De onde vem cada valor.** Só as fichas funcionais (FUN-xxx) têm restrições na planilha, nas colunas U a Z da aba `fichas`. Os ingredientes do FDC (pelo nome) e os aditivos (pelo código ADI-xxx) usam a lista revisada `data/ingredientes/restricoes_revisadas.csv`, mantida no repositório. O que não estiver em nenhuma das duas recebe valores automáticos pelas palavras de `data/ingredientes/regras_restricoes.csv`, com situação "automático – conferir", e vai para `data/ingredientes/restricoes_para_conferir.csv`. Ingrediente novo entra assim: confira a linha desse CSV e copie-a para `restricoes_revisadas.csv` (ou, se for ficha, preencha as colunas U a Z).
+
+**Formulações.** O campo `restricoes` de cada formulação é calculado ao carregar a API (`app/restricoes.py`), nesta ordem: selos do rótulo no Open Food Facts (ex.: `en:no-gluten`, `en:vegan`, `en:contains-gmos`) e restrições do ingrediente ligado. Ingrediente de rótulo composto (ex.: "chocolate (açúcar, cacau, leite)") só serve para achar o que tem, não para concluir o que falta. Para texto sem ligação, as palavras de `regras_restricoes.csv` só servem para achar o que o ingrediente tem, nunca para concluir que falta algo. Uma formulação só é "sim" para vegano ou "não" para glúten pelos ingredientes quando todas as linhas têm informação; senão fica "não determinado". Linhas com quantidade 0 são ignoradas.
+
+**Filtros.** `/ingredientes` e `/formulacoes` aceitam `vegano`, `ovolactovegetariano`, `sem_alergenico` (ex.: leite, soja, gluten), `contem_gluten` e `contem_lactose`; `/formulacoes` também aceita `transgenico`. `sem_alergenico` só devolve registros com todos os alergênicos pesquisados. `GET /restricoes` mostra critérios, fontes e contagens; com `?a_conferir=true`, lista o que falta conferir.
+
+É informação de pesquisa, não rotulagem: a ausência de alergênico não pode ser alegada no rótulo (RDC 727/2022, art. 4º) e não exclui contaminação cruzada (art. 14). Os selos do Open Food Facts são cadastro colaborativo.
+
 ## Ingredientes básicos
 
 O arquivo `ingredientes_fdc.json` traz os ingredientes do FoodData Central (Foundation e SR Legacy), com composição por 100 g. Foundation e SR Legacy só são unidos quando têm o mesmo `ndb_number`; em caso de divergência prevalece o Foundation, e os componentes que só existem no SR Legacy são acrescentados. Cada valor indica de qual alimento veio.
@@ -191,5 +230,6 @@ Os testes usam dados fictícios mínimos e não dependem das extrações.
 | FoodData Central (USDA) | Domínio público | Citar a fonte |
 | Open Food Facts | Open Database License (ODbL) | Citar “Open Food Facts contributors”; bases derivadas publicadas devem manter a mesma licença |
 | FooDB | Uso comercial exige permissão dos autores | Dados do FooDB não são distribuídos neste repositório |
+| RDC Anvisa 727/2022, Lei 10.674/2003, Decreto 4.680/2003 | Atos oficiais, sem direito autoral (Lei 9.610/1998, art. 8º, IV) | Critérios das restrições alimentares |
 
 Cada registro dos JSONs guarda a base, o identificador, o link e a data da consulta.

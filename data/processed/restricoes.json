@@ -1,0 +1,3405 @@
+{
+  "descricao": "Restrições alimentares de cada ingrediente do cadastro.",
+  "criterios": {
+    "alergenicos": "Anexo III da RDC Anvisa nº 727/2022",
+    "gluten": "Lei nº 10.674/2003; trigo, centeio, cevada e aveia (item 1 do Anexo III)",
+    "lactose": "acima de 100 mg/100 g (art. 18 da RDC 727/2022), pelo teor medido no FoodData Central",
+    "vegano": "sem ingrediente de origem animal (critério do projeto; não há norma brasileira)",
+    "ovolactovegetariano": "aceita leite, ovo e mel (critério do projeto)",
+    "transgenico": "só a declaração do rótulo do produto (Decreto nº 4.680/2003)",
+    "observacao": "Ingrediente sem alergênico listado não quer dizer livre de contaminação cruzada, que depende da fábrica (art. 14)."
+  },
+  "fontes": [
+    {
+      "id_fonte": "RDC727",
+      "referencia": "Anvisa. RDC nº 727, de 1º de julho de 2022 (rotulagem dos alimentos embalados): Anexo III (alergênicos), art. 18 (lactose), arts. 25 e 26 (polióis e aspartame). Republicada no DOU de 19/10/2022.",
+      "link": "https://antigo.anvisa.gov.br/documents/10181/6503668/%281%29RDC_727_2022_COMP.pdf/8167fbac-395a-4189-ab43-024e4d3aa667"
+    },
+    {
+      "id_fonte": "LEI10674",
+      "referencia": "Lei nº 10.674, de 16 de maio de 2003 (declaração de glúten).",
+      "link": "https://www2.camara.leg.br/legin/fed/lei/2003/lei-10674-16-maio-2003-496699-normaatualizada-pl.html"
+    },
+    {
+      "id_fonte": "DEC4680",
+      "referencia": "Decreto nº 4.680, de 24 de abril de 2003 (rotulagem de alimentos com transgênicos acima de 1%).",
+      "link": "https://planalto.gov.br/ccivil_03/decreto/2003/D4680.htm"
+    }
+  ],
+  "gerado_em": "2026-12-17",
+  "total": 159,
+  "automaticos_a_conferir": 0,
+  "ingredientes": {
+    "ING-0001": {
+      "id": "ING-0001",
+      "nome": "Óleo de girassol",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "óleo vegetal"
+    },
+    "ING-0002": {
+      "id": "ING-0002",
+      "nome": "Aveia em flocos",
+      "origem_animal": "não",
+      "alergenicos": [
+        {
+          "nome": "trigo/centeio/cevada/aveia",
+          "item_anexo_iii": 1
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "sim",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "aveia está no item 1 do Anexo III"
+    },
+    "ING-0003": {
+      "id": "ING-0003",
+      "nome": "Castanha-do-pará",
+      "origem_animal": "não",
+      "alergenicos": [
+        {
+          "nome": "castanha-do-pará",
+          "item_anexo_iii": 11
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: castanha do para"
+    },
+    "ING-0004": {
+      "id": "ING-0004",
+      "nome": "Manga Ataulfo",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 2710834,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0005": {
+      "id": "ING-0005",
+      "nome": "Queijo cottage",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 2670,
+        "contem_lactose": true,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 172179,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: cheese, queijo"
+    },
+    "ING-0006": {
+      "id": "ING-0006",
+      "nome": "Queijo cottage desnatado",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 1560,
+        "contem_lactose": true,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 172181,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: cheese, queijo"
+    },
+    "ING-0007": {
+      "id": "ING-0007",
+      "nome": "Cream cheese",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 3760,
+        "contem_lactose": true,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 173418,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: cheese, cream"
+    },
+    "ING-0008": {
+      "id": "ING-0008",
+      "nome": "Ricota",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: cheese, milk"
+    },
+    "ING-0009": {
+      "id": "ING-0009",
+      "nome": "Creme de leite leve",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: creme de leite, cream"
+    },
+    "ING-0010": {
+      "id": "ING-0010",
+      "nome": "Creme de leite",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 2920,
+        "contem_lactose": true,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 170859,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: creme de leite, cream"
+    },
+    "ING-0011": {
+      "id": "ING-0011",
+      "nome": "Chantilly (creme batido)",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: cream"
+    },
+    "ING-0012": {
+      "id": "ING-0012",
+      "nome": "Creme azedo (sour cream)",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 3410,
+        "contem_lactose": true,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 171257,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: cream"
+    },
+    "ING-0013": {
+      "id": "ING-0013",
+      "nome": "Leite integral",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 4810,
+        "contem_lactose": true,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 746782,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: leite, milk"
+    },
+    "ING-0014": {
+      "id": "ING-0014",
+      "nome": "Leite semidesnatado",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 4890,
+        "contem_lactose": true,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 746778,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: leite, milk"
+    },
+    "ING-0015": {
+      "id": "ING-0015",
+      "nome": "Leite desnatado",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 5050,
+        "contem_lactose": true,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 746776,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: leite, milk"
+    },
+    "ING-0016": {
+      "id": "ING-0016",
+      "nome": "Leitelho (buttermilk)",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: milk"
+    },
+    "ING-0017": {
+      "id": "ING-0017",
+      "nome": "Leite em pó integral",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: leite, milk"
+    },
+    "ING-0018": {
+      "id": "ING-0018",
+      "nome": "Leite em pó desnatado",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: leite, milk"
+    },
+    "ING-0019": {
+      "id": "ING-0019",
+      "nome": "Leite condensado",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 9230,
+        "contem_lactose": true,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 2758990,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: leite, milk"
+    },
+    "ING-0020": {
+      "id": "ING-0020",
+      "nome": "Leite evaporado",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: leite, milk"
+    },
+    "ING-0021": {
+      "id": "ING-0021",
+      "nome": "Leite de cabra",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: leite, milk"
+    },
+    "ING-0022": {
+      "id": "ING-0022",
+      "nome": "Soro de leite em pó",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: soro de leite, whey"
+    },
+    "ING-0023": {
+      "id": "ING-0023",
+      "nome": "Raiz de chicória",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0024": {
+      "id": "ING-0024",
+      "nome": "Iogurte natural integral",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 3350,
+        "contem_lactose": true,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 2259793,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: iogurte, yogurt, milk"
+    },
+    "ING-0025": {
+      "id": "ING-0025",
+      "nome": "Iogurte natural desnatado",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: iogurte, yogurt, milk"
+    },
+    "ING-0026": {
+      "id": "ING-0026",
+      "nome": "Gengibre fresco",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0027": {
+      "id": "ING-0027",
+      "nome": "Tupinambo (alcachofra-de-jerusalém)",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0028": {
+      "id": "ING-0028",
+      "nome": "Ovo inteiro",
+      "origem_animal": "ovo",
+      "alergenicos": [
+        {
+          "nome": "ovos",
+          "item_anexo_iii": 3
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 171287,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: egg, ovo"
+    },
+    "ING-0029": {
+      "id": "ING-0029",
+      "nome": "Clara de ovo",
+      "origem_animal": "ovo",
+      "alergenicos": [
+        {
+          "nome": "ovos",
+          "item_anexo_iii": 3
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 70,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 172183,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: clara, egg, ovo"
+    },
+    "ING-0030": {
+      "id": "ING-0030",
+      "nome": "Gema de ovo",
+      "origem_animal": "ovo",
+      "alergenicos": [
+        {
+          "nome": "ovos",
+          "item_anexo_iii": 3
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 70,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 172184,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: gema, egg, ovo"
+    },
+    "ING-0031": {
+      "id": "ING-0031",
+      "nome": "Manteiga",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: manteiga, butter"
+    },
+    "ING-0032": {
+      "id": "ING-0032",
+      "nome": "Ágar",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alga"
+    },
+    "ING-0033": {
+      "id": "ING-0033",
+      "nome": "Clara de ovo em pó",
+      "origem_animal": "ovo",
+      "alergenicos": [
+        {
+          "nome": "ovos",
+          "item_anexo_iii": 3
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: clara, egg, ovo"
+    },
+    "ING-0034": {
+      "id": "ING-0034",
+      "nome": "Chia",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0035": {
+      "id": "ING-0035",
+      "nome": "Semente de abóbora",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 170556,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0036": {
+      "id": "ING-0036",
+      "nome": "Gergelim",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0037": {
+      "id": "ING-0037",
+      "nome": "Semente de girassol",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0038": {
+      "id": "ING-0038",
+      "nome": "Amêndoa",
+      "origem_animal": "não",
+      "alergenicos": [
+        {
+          "nome": "amêndoa",
+          "item_anexo_iii": 8
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 170567,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: amendoa"
+    },
+    "ING-0039": {
+      "id": "ING-0039",
+      "nome": "Castanha de caju",
+      "origem_animal": "não",
+      "alergenicos": [
+        {
+          "nome": "castanha-de-caju",
+          "item_anexo_iii": 10
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 170162,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: cashew, caju"
+    },
+    "ING-0040": {
+      "id": "ING-0040",
+      "nome": "Coco (polpa)",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "coco não está no Anexo III"
+    },
+    "ING-0041": {
+      "id": "ING-0041",
+      "nome": "Coco ralado",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "coco não está no Anexo III"
+    },
+    "ING-0042": {
+      "id": "ING-0042",
+      "nome": "Leite de coco",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "bebida/extrato vegetal; coco não está no Anexo III"
+    },
+    "ING-0043": {
+      "id": "ING-0043",
+      "nome": "Avelã",
+      "origem_animal": "não",
+      "alergenicos": [
+        {
+          "nome": "avelã",
+          "item_anexo_iii": 9
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 170581,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: avela"
+    },
+    "ING-0044": {
+      "id": "ING-0044",
+      "nome": "Macadâmia",
+      "origem_animal": "não",
+      "alergenicos": [
+        {
+          "nome": "macadâmia",
+          "item_anexo_iii": 12
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 170178,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: macadamia"
+    },
+    "ING-0045": {
+      "id": "ING-0045",
+      "nome": "Pistache",
+      "origem_animal": "não",
+      "alergenicos": [
+        {
+          "nome": "pistache",
+          "item_anexo_iii": 15
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 170184,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: pistachio, pistache"
+    },
+    "ING-0046": {
+      "id": "ING-0046",
+      "nome": "Nozes",
+      "origem_animal": "não",
+      "alergenicos": [
+        {
+          "nome": "nozes",
+          "item_anexo_iii": 13
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 170187,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: nozes"
+    },
+    "ING-0047": {
+      "id": "ING-0047",
+      "nome": "Linhaça",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 169414,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0048": {
+      "id": "ING-0048",
+      "nome": "Doce de leite",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 4920,
+        "contem_lactose": true,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 173461,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": null
+    },
+    "ING-0049": {
+      "id": "ING-0049",
+      "nome": "Iogurte grego natural desnatado",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 2570,
+        "contem_lactose": true,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 330137,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: iogurte, yogurt"
+    },
+    "ING-0050": {
+      "id": "ING-0050",
+      "nome": "Kefir",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 3700,
+        "contem_lactose": true,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 170904,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: kefir"
+    },
+    "ING-0051": {
+      "id": "ING-0051",
+      "nome": "Whey protein isolado",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: whey"
+    },
+    "ING-0052": {
+      "id": "ING-0052",
+      "nome": "Café coado",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 171890,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": null
+    },
+    "ING-0053": {
+      "id": "ING-0053",
+      "nome": "Café solúvel",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": null
+    },
+    "ING-0054": {
+      "id": "ING-0054",
+      "nome": "Água",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": null
+    },
+    "ING-0055": {
+      "id": "ING-0055",
+      "nome": "Amendoim",
+      "origem_animal": "não",
+      "alergenicos": [
+        {
+          "nome": "amendoim",
+          "item_anexo_iii": 5
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: amendoim"
+    },
+    "ING-0056": {
+      "id": "ING-0056",
+      "nome": "Pasta de amendoim",
+      "origem_animal": "não",
+      "alergenicos": [
+        {
+          "nome": "amendoim",
+          "item_anexo_iii": 5
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 172470,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: pasta de amendoim, peanut butter"
+    },
+    "ING-0057": {
+      "id": "ING-0057",
+      "nome": "Caramelo",
+      "origem_animal": "a pesquisar",
+      "alergenicos": null,
+      "alergenicos_situacao": "a pesquisar",
+      "contem_gluten": "a pesquisar",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [],
+      "vegano": "a pesquisar",
+      "ovolactovegetariano": "a pesquisar",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "receita de bala de caramelo varia; costuma levar leite ou manteiga, conferir na fonte"
+    },
+    "ING-0058": {
+      "id": "ING-0058",
+      "nome": "Chocolate meio amargo (gotas)",
+      "origem_animal": "a pesquisar",
+      "alergenicos": null,
+      "alergenicos_situacao": "a pesquisar",
+      "contem_gluten": "a pesquisar",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [],
+      "vegano": "a pesquisar",
+      "ovolactovegetariano": "a pesquisar",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "pode conter gordura do leite e lecitina de soja conforme a marca"
+    },
+    "ING-0059": {
+      "id": "ING-0059",
+      "nome": "Chocolate branco",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "a pesquisar",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "chocolate branco é feito com sólidos de leite; outros alergênicos (soja) dependem da marca"
+    },
+    "ING-0060": {
+      "id": "ING-0060",
+      "nome": "Chocolate ao leite",
+      "origem_animal": "leite",
+      "alergenicos": [
+        {
+          "nome": "leite",
+          "item_anexo_iii": 7
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "a pesquisar",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "outros alergênicos (soja) e malte dependem da marca"
+    },
+    "ING-0061": {
+      "id": "ING-0061",
+      "nome": "Cacau em pó",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "cacau em pó sem açúcar"
+    },
+    "ING-0062": {
+      "id": "ING-0062",
+      "nome": "Gelatina em pó",
+      "origem_animal": "carne",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "não",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "colágeno animal (bovino ou suíno; às vezes peixe)"
+    },
+    "ING-0063": {
+      "id": "ING-0063",
+      "nome": "Mel",
+      "origem_animal": "mel",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "produzido por abelhas: não é vegano; aceito na dieta ovolactovegetariana"
+    },
+    "ING-0064": {
+      "id": "ING-0064",
+      "nome": "Geleia",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "fruta, açúcar e pectina; conferir se a receita leva gelatina"
+    },
+    "ING-0065": {
+      "id": "ING-0065",
+      "nome": "Melaço",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": null
+    },
+    "ING-0066": {
+      "id": "ING-0066",
+      "nome": "Açúcar mascavo",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 168833,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": null
+    },
+    "ING-0067": {
+      "id": "ING-0067",
+      "nome": "Açúcar refinado",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 746784,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": null
+    },
+    "ING-0068": {
+      "id": "ING-0068",
+      "nome": "Açúcar de confeiteiro",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "a pesquisar",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 169656,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "pode conter amido; conferir a origem do amido"
+    },
+    "ING-0069": {
+      "id": "ING-0069",
+      "nome": "Calda de chocolate",
+      "origem_animal": "a pesquisar",
+      "alergenicos": null,
+      "alergenicos_situacao": "a pesquisar",
+      "contem_gluten": "a pesquisar",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [],
+      "vegano": "a pesquisar",
+      "ovolactovegetariano": "a pesquisar",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "receita varia; pode conter leite"
+    },
+    "ING-0070": {
+      "id": "ING-0070",
+      "nome": "Xarope de glicose (milho)",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": null
+    },
+    "ING-0071": {
+      "id": "ING-0071",
+      "nome": "Xarope de milho rico em frutose",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": null
+    },
+    "ING-0072": {
+      "id": "ING-0072",
+      "nome": "Xarope de bordo",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 169661,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": null
+    },
+    "ING-0073": {
+      "id": "ING-0073",
+      "nome": "Chocolate amargo",
+      "origem_animal": "a pesquisar",
+      "alergenicos": null,
+      "alergenicos_situacao": "a pesquisar",
+      "contem_gluten": "a pesquisar",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 170273,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "a pesquisar",
+      "ovolactovegetariano": "a pesquisar",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "pode conter gordura do leite e lecitina de soja conforme a marca"
+    },
+    "ING-0074": {
+      "id": "ING-0074",
+      "nome": "Açúcar turbinado",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 170674,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": null
+    },
+    "ING-0075": {
+      "id": "ING-0075",
+      "nome": "Cevada em grão",
+      "origem_animal": "não",
+      "alergenicos": [
+        {
+          "nome": "trigo/centeio/cevada/aveia",
+          "item_anexo_iii": 1
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "sim",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: barley, cevada"
+    },
+    "ING-0076": {
+      "id": "ING-0076",
+      "nome": "Erva-doce (anis)",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0077": {
+      "id": "ING-0077",
+      "nome": "Amido de milho",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": null
+    },
+    "ING-0078": {
+      "id": "ING-0078",
+      "nome": "Farelo de aveia",
+      "origem_animal": "não",
+      "alergenicos": [
+        {
+          "nome": "trigo/centeio/cevada/aveia",
+          "item_anexo_iii": 1
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "sim",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "aveia está no item 1 do Anexo III"
+    },
+    "ING-0079": {
+      "id": "ING-0079",
+      "nome": "Cardamomo",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0080": {
+      "id": "ING-0080",
+      "nome": "Farinha de arroz",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": null
+    },
+    "ING-0081": {
+      "id": "ING-0081",
+      "nome": "Tapioca",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": null
+    },
+    "ING-0082": {
+      "id": "ING-0082",
+      "nome": "Farelo de trigo",
+      "origem_animal": "não",
+      "alergenicos": [
+        {
+          "nome": "trigo/centeio/cevada/aveia",
+          "item_anexo_iii": 1
+        }
+      ],
+      "alergenicos_situacao": "identificados",
+      "contem_gluten": "sim",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "palavras encontradas: wheat, trigo"
+    },
+    "ING-0083": {
+      "id": "ING-0083",
+      "nome": "Canela em pó",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 171320,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0084": {
+      "id": "ING-0084",
+      "nome": "Cravo",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 171321,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0085": {
+      "id": "ING-0085",
+      "nome": "Gengibre em pó",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 170926,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0086": {
+      "id": "ING-0086",
+      "nome": "Noz-moscada",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0087": {
+      "id": "ING-0087",
+      "nome": "Sal",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "mineral"
+    },
+    "ING-0088": {
+      "id": "ING-0088",
+      "nome": "Extrato de baunilha",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "extrato vegetal em álcool"
+    },
+    "ING-0089": {
+      "id": "ING-0089",
+      "nome": "Hortelã",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0090": {
+      "id": "ING-0090",
+      "nome": "Óleo de coco",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "óleo vegetal"
+    },
+    "ING-0091": {
+      "id": "ING-0091",
+      "nome": "Acerola",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0092": {
+      "id": "ING-0092",
+      "nome": "Maçã",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 171688,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0093": {
+      "id": "ING-0093",
+      "nome": "Abacate",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 171706,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0094": {
+      "id": "ING-0094",
+      "nome": "Banana",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 1105314,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0095": {
+      "id": "ING-0095",
+      "nome": "Amora",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 64,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 2727581,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0096": {
+      "id": "ING-0096",
+      "nome": "Mirtilo",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 2346411,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0097": {
+      "id": "ING-0097",
+      "nome": "Carambola",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0098": {
+      "id": "ING-0098",
+      "nome": "Cereja",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 2346399,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0099": {
+      "id": "ING-0099",
+      "nome": "Figo",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0100": {
+      "id": "ING-0100",
+      "nome": "Uva",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 174683,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0101": {
+      "id": "ING-0101",
+      "nome": "Goiaba",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0102": {
+      "id": "ING-0102",
+      "nome": "Jaca",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 174687,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0103": {
+      "id": "ING-0103",
+      "nome": "Kiwi",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 168153,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0104": {
+      "id": "ING-0104",
+      "nome": "Limão",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0105": {
+      "id": "ING-0105",
+      "nome": "Raspas de limão",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0106": {
+      "id": "ING-0106",
+      "nome": "Manga",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 169910,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0107": {
+      "id": "ING-0107",
+      "nome": "Melão cantalupo",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 746770,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0108": {
+      "id": "ING-0108",
+      "nome": "Laranja",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 746771,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0109": {
+      "id": "ING-0109",
+      "nome": "Raspas de laranja",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0110": {
+      "id": "ING-0110",
+      "nome": "Mamão",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 169926,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0111": {
+      "id": "ING-0111",
+      "nome": "Maracujá",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0112": {
+      "id": "ING-0112",
+      "nome": "Pêssego",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 325430,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0113": {
+      "id": "ING-0113",
+      "nome": "Pera",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 169118,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0114": {
+      "id": "ING-0114",
+      "nome": "Abacaxi",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 2346398,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0115": {
+      "id": "ING-0115",
+      "nome": "Pitanga",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0116": {
+      "id": "ING-0116",
+      "nome": "Ameixa",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 169949,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0117": {
+      "id": "ING-0117",
+      "nome": "Uva-passa",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 2758980,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0118": {
+      "id": "ING-0118",
+      "nome": "Framboesa",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 2346410,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0119": {
+      "id": "ING-0119",
+      "nome": "Graviola",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0120": {
+      "id": "ING-0120",
+      "nome": "Morango",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 2346409,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0121": {
+      "id": "ING-0121",
+      "nome": "Tamarindo",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0122": {
+      "id": "ING-0122",
+      "nome": "Melancia",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 167765,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0123": {
+      "id": "ING-0123",
+      "nome": "Tâmara",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 168191,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "ING-0124": {
+      "id": "ING-0124",
+      "nome": "Maçã fuji",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": 0,
+        "contem_lactose": false,
+        "limite_mg_100g": 100,
+        "fonte_fdc_id": 1750340,
+        "observacao": "teor do FoodData Central; limite do art. 18 da RDC 727/2022"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alimento vegetal pela categoria do FDC"
+    },
+    "FUN-001": {
+      "id": "FUN-001",
+      "nome": "Eritritol",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [
+        "Pode ter efeito laxativo (RDC 727/2022, art. 25)"
+      ],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "a conferir",
+      "observacao": "poliol"
+    },
+    "FUN-002": {
+      "id": "FUN-002",
+      "nome": "Xilitol",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [
+        "Pode ter efeito laxativo (RDC 727/2022, art. 25)"
+      ],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "a conferir",
+      "observacao": "poliol"
+    },
+    "FUN-003": {
+      "id": "FUN-003",
+      "nome": "Maltitol",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "a pesquisar",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [
+        "Pode ter efeito laxativo (RDC 727/2022, art. 25)"
+      ],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "a conferir",
+      "observacao": "poliol; obtido de maltose, que pode vir de amido de trigo: conferir a origem"
+    },
+    "FUN-004": {
+      "id": "FUN-004",
+      "nome": "Sorbitol",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [
+        "Pode ter efeito laxativo (RDC 727/2022, art. 25)"
+      ],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "a conferir",
+      "observacao": "poliol"
+    },
+    "FUN-005": {
+      "id": "FUN-005",
+      "nome": "Lactitol",
+      "origem_animal": "leite",
+      "alergenicos": null,
+      "alergenicos_situacao": "a pesquisar",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [
+        "Pode ter efeito laxativo (RDC 727/2022, art. 25)"
+      ],
+      "vegano": "não",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "a conferir",
+      "observacao": "produzido a partir da lactose do leite; a RDC 727 (art. 13) trata derivados de alergênicos: conferir se exige advertência"
+    },
+    "FUN-006": {
+      "id": "FUN-006",
+      "nome": "Alulose",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "a conferir",
+      "observacao": null
+    },
+    "FUN-007": {
+      "id": "FUN-007",
+      "nome": "Sucralose",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "a conferir",
+      "observacao": "sintética"
+    },
+    "FUN-008": {
+      "id": "FUN-008",
+      "nome": "Glicosídeos de esteviol (estévia)",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "a conferir",
+      "observacao": "extraído da estévia"
+    },
+    "FUN-009": {
+      "id": "FUN-009",
+      "nome": "Polidextrose",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "a conferir",
+      "observacao": "sintética"
+    },
+    "FUN-010": {
+      "id": "FUN-010",
+      "nome": "Inulina / FOS",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "a conferir",
+      "observacao": "vegetal (chicória) ou enzimática"
+    },
+    "FUN-011": {
+      "id": "FUN-011",
+      "nome": "Maltodextrina",
+      "origem_animal": "não",
+      "alergenicos": null,
+      "alergenicos_situacao": "a pesquisar",
+      "contem_gluten": "a pesquisar",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "a conferir",
+      "observacao": "pode ser obtida de milho, mandioca ou trigo: conferir a origem"
+    },
+    "FUN-012": {
+      "id": "FUN-012",
+      "nome": "Psyllium (casca)",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "a conferir",
+      "observacao": "vegetal"
+    },
+    "FUN-013": {
+      "id": "FUN-013",
+      "nome": "Pectina",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "a conferir",
+      "observacao": "vegetal"
+    },
+    "FUN-014": {
+      "id": "FUN-014",
+      "nome": "Carragena",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "a conferir",
+      "observacao": "alga"
+    },
+    "FUN-015": {
+      "id": "FUN-015",
+      "nome": "Goma guar",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "a conferir",
+      "observacao": "vegetal"
+    },
+    "FUN-016": {
+      "id": "FUN-016",
+      "nome": "Goma xantana",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "a conferir",
+      "observacao": "fermentação microbiana"
+    },
+    "FUN-017": {
+      "id": "FUN-017",
+      "nome": "Goma jataí (alfarroba)",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "a conferir",
+      "observacao": "vegetal"
+    },
+    "ADI-129": {
+      "id": "ADI-129",
+      "nome": "Vermelho allura AC",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "corante sintético"
+    },
+    "ADI-150D": {
+      "id": "ADI-150D",
+      "nome": "Caramelo IV (processo sulfito-amônia)",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "a pesquisar",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "caramelo feito de carboidratos, que podem vir de trigo: conferir"
+    },
+    "ADI-202": {
+      "id": "ADI-202",
+      "nome": "Sorbato de potássio",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "sintético"
+    },
+    "ADI-270": {
+      "id": "ADI-270",
+      "nome": "Ácido lático",
+      "origem_animal": "a pesquisar",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [],
+      "vegano": "a pesquisar",
+      "ovolactovegetariano": "a pesquisar",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "obtido por fermentação; conferir a origem com o fornecedor"
+    },
+    "ADI-330": {
+      "id": "ADI-330",
+      "nome": "Ácido cítrico",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "fermentação microbiana"
+    },
+    "ADI-331": {
+      "id": "ADI-331",
+      "nome": "Citratos de sódio",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": null
+    },
+    "ADI-339II": {
+      "id": "ADI-339II",
+      "nome": "Fosfato dissódico",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "mineral"
+    },
+    "ADI-340II": {
+      "id": "ADI-340II",
+      "nome": "Fosfato dipotássico",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "mineral"
+    },
+    "ADI-401": {
+      "id": "ADI-401",
+      "nome": "Alginato de sódio",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "alga"
+    },
+    "ADI-418": {
+      "id": "ADI-418",
+      "nome": "Goma gelana",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "fermentação microbiana"
+    },
+    "ADI-433": {
+      "id": "ADI-433",
+      "nome": "Polissorbato 80",
+      "origem_animal": "a pesquisar",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [],
+      "vegano": "a pesquisar",
+      "ovolactovegetariano": "a pesquisar",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "ácido oleico pode ser de origem vegetal ou animal: conferir"
+    },
+    "ADI-460I": {
+      "id": "ADI-460I",
+      "nome": "Celulose microcristalina",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "celulose vegetal"
+    },
+    "ADI-466": {
+      "id": "ADI-466",
+      "nome": "Carboximetilcelulose sódica (CMC)",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "celulose vegetal"
+    },
+    "ADI-471": {
+      "id": "ADI-471",
+      "nome": "Mono e diglicerídeos de ácidos graxos",
+      "origem_animal": "a pesquisar",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": null,
+        "observacao": "teor de lactose não medido no FoodData Central"
+      },
+      "advertencias": [],
+      "vegano": "a pesquisar",
+      "ovolactovegetariano": "a pesquisar",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "ácidos graxos podem ser de origem vegetal ou animal: conferir"
+    },
+    "ADI-516": {
+      "id": "ADI-516",
+      "nome": "Sulfato de cálcio",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "mineral"
+    },
+    "ADI-950": {
+      "id": "ADI-950",
+      "nome": "Acessulfame de potássio",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "sintético"
+    },
+    "ADI-951": {
+      "id": "ADI-951",
+      "nome": "Aspartame",
+      "origem_animal": "não",
+      "alergenicos": [],
+      "alergenicos_situacao": "nenhum",
+      "contem_gluten": "não",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [
+        "Contém fenilalanina (RDC 727/2022, art. 26)"
+      ],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "sintético; advertência de fenilalanina (art. 26)"
+    },
+    "ADI-14XX": {
+      "id": "ADI-14XX",
+      "nome": "Amidos modificados",
+      "origem_animal": "não",
+      "alergenicos": null,
+      "alergenicos_situacao": "a pesquisar",
+      "contem_gluten": "a pesquisar",
+      "lactose": {
+        "mg_100g": null,
+        "contem_lactose": false,
+        "observacao": "ingrediente sem leite (pela origem_animal)"
+      },
+      "advertencias": [],
+      "vegano": "sim",
+      "ovolactovegetariano": "sim",
+      "transgenico": "não informado (só o rótulo do produto informa)",
+      "situacao": "revisado em 17/12/2026 – conferir",
+      "observacao": "amido modificado pode ser de milho, mandioca ou trigo: conferir a origem"
+    }
+  }
+}
