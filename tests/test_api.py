@@ -43,6 +43,10 @@ FORMULACOES = {
          "tipo_fonte": "artigo científico", "base": None, "nivel_detalhe": "quantitativo",
          "ingredientes": [{"texto": "Inulina", "quantidade": 4, "funcao_no_produto": "fibra/prebiótico"}],
          "aditivos": [], "fontes": [{"tipo": "artigo", "doi": "10.0000/teste"}]},
+        {"id": "FORM-OFF-9", "nome": "Iogurte sem lista", "marca": "Marca C", "tipo_produto": "leite fermentado",
+         "tipo_fonte": "produto comercial", "base": "Open Food Facts",
+         "nivel_detalhe": "sem lista de ingredientes",
+         "ingredientes": [], "aditivos": [], "fontes": [{"base": "Open Food Facts"}]},
     ],
 }
 FUNCIONAIS = {
@@ -79,7 +83,8 @@ class TestAPI(unittest.TestCase):
         self.assertEqual(r.status_code, 200)
         self.assertEqual(r.json()["ingredientes"]["total"], 2)
         self.assertEqual(r.json()["ingredientes"]["fichas_de_ingredientes_funcionais"]["total"], 1)
-        self.assertEqual(r.json()["formulacoes"]["total"], 3)
+        self.assertEqual(r.json()["formulacoes"]["total"], 4)
+        self.assertEqual(r.json()["formulacoes"]["com_lista_de_ingredientes"], 3)
 
     def test_filtro_sem_acento_e_componente(self):
         r = cliente.get("/ingredientes", params={"nome": "MORANGO", "componente": "vitamin c"})
@@ -121,6 +126,15 @@ class TestAPI(unittest.TestCase):
         r = cliente.get("/formulacoes", params={"nivel_detalhe": "quantitativo"})
         self.assertEqual([f["id"] for f in r.json()["formulacoes"]], ["FORM-ART-X"])
 
+    def test_sem_lista_fica_de_fora_por_padrao(self):
+        r = cliente.get("/formulacoes").json()
+        self.assertNotIn("FORM-OFF-9", [f["id"] for f in r["formulacoes"]])
+        self.assertEqual(r["ocultas_sem_lista_de_ingredientes"], 1)
+        r = cliente.get("/formulacoes", params={"incluir_sem_lista": True}).json()
+        self.assertIn("FORM-OFF-9", [f["id"] for f in r["formulacoes"]])
+        r = cliente.get("/formulacoes", params={"nivel_detalhe": "sem lista de ingredientes"}).json()
+        self.assertEqual([f["id"] for f in r["formulacoes"]], ["FORM-OFF-9"])
+
     def test_tipo_produto_busca_tipo_e_subtipo(self):
         r = cliente.get("/formulacoes", params={"tipo_produto": "pudim"})
         self.assertEqual([f["id"] for f in r.json()["formulacoes"]], ["FORM-FDC-2"])
@@ -140,6 +154,10 @@ class TestAPI(unittest.TestCase):
     def test_fontes_filtradas(self):
         r = cliente.get("/fontes", params={"base": "artigo"})
         self.assertEqual(r.json()["total"], 1)
+
+    def test_cors_para_outras_frentes(self):
+        r = cliente.get("/funcoes", headers={"Origin": "https://outra-frente.exemplo"})
+        self.assertEqual(r.headers.get("access-control-allow-origin"), "*")
 
     # ------------------------------------------------------------ funções e qualidade
     def test_funcoes(self):

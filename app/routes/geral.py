@@ -34,6 +34,10 @@ def inicio():
         },
         "formulacoes": {
             "total": len(FORMULACOES),
+            "com_lista_de_ingredientes": sum(1 for f in FORMULACOES
+                                             if f.get("nivel_detalhe") != "sem lista de ingredientes"),
+            "observacao_lista": ("/formulacoes mostra só as com lista de ingredientes; use "
+                                 "incluir_sem_lista=true para ver as demais"),
             "por_origem_e_nivel_de_detalhe": DADOS_FORM.get("resumo"),
             "niveis_de_detalhe": DADOS_FORM.get("niveis_de_detalhe"),
             "gerado_em": DADOS_FORM.get("gerado_em"),

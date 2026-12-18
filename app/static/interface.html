@@ -197,6 +197,8 @@
     </div>
     <p class="ajuda" id="form-aviso-restr" hidden>Os filtros de dieta e alergênicos só mostram formulações em que
       todos os ingredientes têm a informação (ou o rótulo declara). As demais ficam como "não determinado".</p>
+    <label class="ajuda" style="display:block;margin-bottom:8px"><input type="checkbox" id="form-sem-lista">
+      Mostrar também produtos sem lista de ingredientes (só nome, marca e nutrição)</label>
     <div class="contagem" id="form-contagem"></div>
     <div class="grade" id="form-lista"></div>
   </section>
@@ -531,6 +533,8 @@ function filtrarFormulacoes() {
     (!comFuncao || comFuncao.has(f.id)) &&
     (!cat || f.tipo_produto === cat) && (!origem || (f.base || f.tipo_fonte) === origem) &&
     (!nivel || f.nivel_detalhe === nivel) &&
+    (nivel === "sem lista de ingredientes" || $("form-sem-lista").checked ||
+     f.nivel_detalhe !== "sem lista de ingredientes") &&
     (!busca || contem(busca, f.nome, f.marca, f.subtipo_produto)) &&
     (!ing || (f.ingredientes || []).some(x => contem(ing, x.texto))) &&
     passaRestricaoForm(f, $("form-dieta").value, $("form-sem").value));
@@ -744,7 +748,7 @@ function mostrarSobre() {
 async function iniciar() {
   try {
     const [geral, ing, form, adit] = await Promise.all([
-      pegar("/"), pegar("/ingredientes"), pegar("/formulacoes?limite=10000"), pegar("/aditivos")]);
+      pegar("/"), pegar("/ingredientes"), pegar("/formulacoes?limite=10000&incluir_sem_lista=true"), pegar("/aditivos")]);
     Object.assign(DADOS, { geral, ingredientes: ing.ingredientes, formulacoes: form.formulacoes, aditivos: adit });
     // funções e qualidade são opcionais: se a API ainda não tiver essas rotas, as abas avisam
     const [fun, qual, qArt] = await Promise.all([pegar("/funcoes").catch(() => null),
@@ -778,7 +782,7 @@ async function iniciar() {
   $("fun-lista").addEventListener("click", e => {
     const c = e.target.closest(".cartao"); if (c) detalheFuncao(c.dataset.funcao);
   });
-  ["form-busca", "form-ingrediente", "form-categoria", "form-origem", "form-nivel", "form-dieta", "form-sem"]
+  ["form-busca", "form-ingrediente", "form-categoria", "form-origem", "form-nivel", "form-dieta", "form-sem", "form-sem-lista"]
     .forEach(id => $(id).addEventListener("input", filtrarFormulacoes));
   $("adit-funcao").addEventListener("input", mostrarAditivos);
   $("ing-lista").addEventListener("click", e => {

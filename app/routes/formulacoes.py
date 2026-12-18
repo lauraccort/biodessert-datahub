@@ -9,6 +9,8 @@ from app.restricoes import filtrar_formulacoes
 
 router = APIRouter(tags=["Formulações"])
 
+SEM_LISTA = "sem lista de ingredientes"
+
 
 def usa_ingrediente(formulacao, id_ingrediente):
     """True se algum ingrediente da formulação foi ligado ao ingrediente cadastrado
@@ -46,13 +48,24 @@ def listar_formulacoes(
     contem_lactose: str | None = Query(None, description="sim, não ou não determinado"),
     transgenico: str | None = Query(None, description="sim, não ou não informado (só pelo "
                                                       "rótulo, Decreto nº 4.680/2003)"),
+    incluir_sem_lista: bool = Query(False, description="Incluir produtos sem lista de "
+                                                       "ingredientes (só nome, marca e "
+                                                       "nutrição). Ficam de fora por padrão"),
     limite: int = Query(50, ge=1, le=10000, description="Máximo de formulações na resposta"),
 ):
     """Lista as formulações das três origens, com filtros que podem ser combinados.
+    Produtos sem lista de ingredientes ficam de fora, a não ser com incluir_sem_lista=true
+    ou nivel_detalhe=sem lista de ingredientes.
     O campo "restricoes" de cada formulação é calculado pelo rótulo (selos do Open Food
     Facts) e pelos ingredientes; "não determinado" quando falta informação de algum
     ingrediente."""
     r = FORMULACOES
+    ocultas = 0
+    pediu_sem_lista = simplificar(nivel_detalhe) == simplificar(SEM_LISTA)
+    if not (incluir_sem_lista or pediu_sem_lista):
+        antes = len(r)
+        r = [f for f in r if f.get("nivel_detalhe") != SEM_LISTA]
+        ocultas = antes - len(r)
     if tipo_fonte:
         r = [f for f in r if contem(tipo_fonte, f["tipo_fonte"])]
     if base:
@@ -76,7 +89,8 @@ def listar_formulacoes(
         r = [f for f in r if usa_ingrediente(f, ingrediente_id)]
     r = filtrar_formulacoes(r, vegano, ovolactovegetariano, sem_alergenico, contem_gluten,
                             contem_lactose, transgenico)
-    return {"total": len(r), "mostrando": min(limite, len(r)), "formulacoes": r[:limite]}
+    return {"total": len(r), "mostrando": min(limite, len(r)),
+            "ocultas_sem_lista_de_ingredientes": ocultas, "formulacoes": r[:limite]}
 
 
 @router.get("/formulacoes/{id_formulacao}", summary="Obter formulação")

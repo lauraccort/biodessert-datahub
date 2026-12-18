@@ -62,7 +62,7 @@ Também dá para rodar com `python -m app.main`.
 | `GET /ingredientes` | Ingredientes (FDC, fichas e aditivos), com filtros por nome, categoria, origem, função, componente e restrições (vegano, sem alergênico, glúten, lactose) |
 | `GET /ingredientes/{id}` | Um ingrediente pelo código (ex.: `ING-0001`, `FUN-014`, `ADI-202`), com as funções e a fonte de cada uma |
 | `GET /ingredientes/{id}/formulacoes` | Formulações em que o ingrediente aparece (ex.: `FUN-014`, carragena) |
-| `GET /formulacoes` | Formulações de produtos comerciais e de artigos, com filtros por origem, nível de detalhe, tipo de produto, aditivo, função, ingrediente (texto), `ingrediente_id` e restrições (vegano, sem alergênico, glúten, lactose, transgênico) |
+| `GET /formulacoes` | Formulações de produtos comerciais e de artigos, com filtros por origem, nível de detalhe, tipo de produto, aditivo, função, ingrediente (texto), `ingrediente_id` e restrições (vegano, sem alergênico, glúten, lactose, transgênico). Produtos sem lista de ingredientes ficam de fora por padrão (`incluir_sem_lista=true` para ver) |
 | `GET /formulacoes/{id}` | Uma formulação pelo código |
 | `GET /aditivos` | Em quantas formulações aparece cada aditivo, por base |
 | `GET /funcoes` | Funções padronizadas (espessante, adoçante, prebiótico…), com quantos ingredientes e formulações têm cada uma |
@@ -128,6 +128,8 @@ O arquivo `formulacoes.json` reúne três origens, diferenciadas por `tipo_fonte
 | Artigos científicos | quantitativo: quantidades, preparo e resultados |
 
 Cada ingrediente informa a origem da sua quantidade. Percentuais estimados pelo Open Food Facts são cálculos da plataforma e não contam como quantidade. As formulações de artigos são preenchidas na planilha `data/artigos/modelo_formulacoes_artigos.xlsx`, que deve ser salva como `data/artigos/formulacoes_artigos.xlsx`.
+
+**Produtos sem lista de ingredientes.** Parte dos produtos do Open Food Facts não tem a lista de ingredientes preenchida na plataforma. Eles continuam na base (nome, marca, categoria e nutrição servem para estudo de mercado e podem ganhar lista numa próxima extração), mas `/formulacoes` não os mostra por padrão, porque não servem para analisar ou recomendar formulações. Para vê-los: `?incluir_sem_lista=true` ou `?nivel_detalhe=sem lista de ingredientes`. A resposta informa quantos ficaram ocultos em `ocultas_sem_lista_de_ingredientes`.
 
 ## Ligação dos ingredientes das formulações ao cadastro
 
