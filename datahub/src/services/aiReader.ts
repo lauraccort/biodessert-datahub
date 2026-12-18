@@ -261,7 +261,7 @@ export class AIReaderService {
     const meta = inspectPayload(input.data);
     const readAt = new Date().toISOString();
 
-    if (!this.ai) {
+    if (input.frenteId === "frente_c" || !this.ai) {
       return {
         frenteId: input.frenteId,
         url: input.url,
@@ -273,7 +273,9 @@ export class AIReaderService {
         reading: buildDeterministicReading(
           input,
           meta,
-          "GEMINI_API_KEY não configurada no .env — exibindo leitura estrutural local do payload."
+          input.frenteId === "frente_c"
+            ? "Acervo local da Frente C. Leitura estrutural sem envio ao Gemini."
+            : "GEMINI_API_KEY não configurada no .env — exibindo leitura estrutural local do payload."
         ),
         readAt,
       };

@@ -25,6 +25,6 @@ export const config: AppConfig = {
   frenteUrls: {
     frente_a: process.env.FRENTE_A_API_URL ?? process.env.PROBIO_MATRIX_API_URL ?? "",
     frente_b: process.env.FRENTE_B_API_URL ?? "",
-    frente_c: process.env.FRENTE_C_API_URL ?? "",
+    frente_c: process.env.FRENTE_C_API_URL?.trim() || "http://127.0.0.1:8007",
   },
 };

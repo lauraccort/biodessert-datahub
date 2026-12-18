@@ -37,6 +37,23 @@ hubRouter.get("/frentes", (_req, res) => {
   });
 });
 
+// A conexão ao FastAPI parte do Hub. Verifique o cliente original antes de encaminhar.
+hubRouter.use(["/proxy/request", "/ai/read"], (req, res, next) => {
+  if (req.body?.frenteId !== "frente_c") return next();
+  res.set("Cache-Control", "no-store");
+  const host = req.get("host") ?? "";
+  const origin = req.get("origin");
+  if (!["127.0.0.1", "::1", "::ffff:127.0.0.1"].includes(req.socket.remoteAddress ?? "") ||
+      !/^(127\.0\.0\.1|localhost|\[::1\])(:[0-9]{1,5})?$/.test(host) ||
+      (origin !== undefined && origin !== "http://" + host) ||
+      req.get("sec-fetch-site") === "cross-site" || req.get("forwarded") ||
+      req.get("x-forwarded-host") || req.get("x-forwarded-for")) {
+    res.status(403).json({ error: "Frente C disponível somente na origem local do DataHub." });
+    return;
+  }
+  next();
+});
+
 hubRouter.post("/proxy/request", async (req, res) => {
   try {
     const parsed = ProxyRequestSchema.parse(req.body);

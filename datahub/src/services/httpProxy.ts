@@ -1,3 +1,4 @@
+import { catalogoC } from "../frentes/catalogoC";
 import { config } from "../config";
 import type { ProxyRequestInput, ProxyResponsePayload } from "../types";
 
@@ -40,6 +41,32 @@ function buildTargetUrl(rawUrl: string, queryParams: Record<string, string>): UR
   }
 
   return parsed;
+}
+
+// A Frente C só aceita as operações publicadas pelo FastAPI local.
+function destinoFrenteC(input: ProxyRequestInput): URL {
+  const base = buildTargetUrl(config.frenteUrls.frente_c, {});
+  if (base.protocol !== "http:" || base.hostname !== "127.0.0.1" ||
+      base.pathname !== "/" || base.username || base.password || base.search || base.hash) {
+    throw new HttpProxyError(500, "FRENTE_C_API_URL deve usar http://127.0.0.1:porta.");
+  }
+  const url = input.url.startsWith("/") ? base.origin + input.url : input.url;
+  // O formulário do hub inclui filtros opcionais vazios. O FastAPI aplica os padrões ao omiti-los.
+  const filtros = Object.fromEntries(Object.entries(input.queryParams).filter(([, v]) => v !== ""));
+  const destino = buildTargetUrl(url, filtros);
+  if (destino.origin !== base.origin || destino.username || destino.password || destino.hash) {
+    throw new HttpProxyError(403, "Destino fora da API local da Frente C.");
+  }
+  const partes = destino.pathname.split("/");
+  const permitido = catalogoC.some((endpoint) => {
+    const modelo = endpoint.path.split("/");
+    return endpoint.method === input.method && modelo.length === partes.length &&
+      modelo.every((parte, i) => parte.startsWith(":")
+        ? Boolean(partes[i]) && !/%2f/i.test(partes[i]) && !partes[i].startsWith(":")
+        : parte === partes[i]);
+  });
+  if (!permitido) throw new HttpProxyError(400, "Método ou caminho ausente do catálogo da Frente C.");
+  return destino;
 }
 
 function buildRequestHeaders(
@@ -92,7 +119,12 @@ function parseResponseData(rawText: string, contentType: string): { isJson: bool
 export async function executeProxyRequest(
   input: ProxyRequestInput
 ): Promise<ProxyResponsePayload> {
-  const targetUrl = buildTargetUrl(input.url, input.queryParams);
+  const localC = input.frenteId === "frente_c";
+  const targetUrl = localC ? destinoFrenteC(input) : buildTargetUrl(input.url, input.queryParams);
+  if (!localC && ["localhost", "127.0.0.1", "[::1]"].includes(targetUrl.hostname)
+      && targetUrl.port === new URL(config.frenteUrls.frente_c).port) {
+    throw new HttpProxyError(403, "Use a Frente C para consultar este serviço local.");
+  }
   const canSendBody = input.method !== "GET" && input.body !== undefined;
   const serializedBody = canSendBody
     ? typeof input.body === "string"
@@ -108,6 +140,7 @@ export async function executeProxyRequest(
     res = await fetch(targetUrl.toString(), {
       method: input.method,
       headers: requestHeaders,
+      redirect: localC ? "error" : "follow",
       body: serializedBody,
       signal: AbortSignal.timeout(config.proxyTimeoutMs),
     });
@@ -142,7 +175,7 @@ export async function executeProxyRequest(
       method: input.method,
       resolvedUrl: targetUrl.toString(),
       headers: requestHeaders,
-      ...(canSendBody ? { body: input.body } : {}),
+      ...(canSendBody && !localC ? { body: input.body } : {}),
     },
     response: {
       ok: res.ok,

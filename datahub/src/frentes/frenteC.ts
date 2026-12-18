@@ -1,12 +1,12 @@
 import { config } from "../config";
 import type { AttachedEndpoint, FrenteDefinition } from "../types";
 import { createFrenteRouter } from "./createFrenteRouter";
+import { catalogoC } from "./catalogoC";
 
-/**
- * Endpoints anexados futuramente à Frente C.
- * Adicione aqui os contratos e rotas quando conectar APIs desta frente.
- */
-const attachedEndpoints: AttachedEndpoint[] = [];
+const attachedEndpoints: AttachedEndpoint[] = catalogoC.map((endpoint) => ({
+  ...endpoint,
+  frenteId: "frente_c",
+}));
 
 export const frenteCDefinition: FrenteDefinition = {
   id: "frente_c",
