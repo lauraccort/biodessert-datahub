@@ -4,23 +4,26 @@ Plataforma de dados e exploração de APIs do **BioDessert DataHub**, projeto de
 
 O repositório reúne:
 1. **Motor de Dados e API da Frente B (`app/`, `scripts/`, `data/` — Python / FastAPI):** extrai dados de bases públicas e planilhas curadas, estrutura-os em JSON preservando a fonte de cada informação, calcula funções tecnológicas, restrições alimentares e indicadores de qualidade, e disponibiliza tudo via API REST e interface de apresentação.
-2. **DataHub API Workbench (`datahub/` — TypeScript / Node.js / Express + Gemini AI):** ambiente web modular que integra as **3 Frentes do projeto (A, B e C)**, permitindo executar requisições HTTP via proxy local (sem bloqueio de CORS) e utilizar a **Gemini AI (`@google/genai`)** estritamente como leitora técnica individual de cada resposta retornada.
+2. **DataHub API Workbench (`datahub/` — TypeScript / Node.js / Express + Gemini AI):** ambiente web modular que integra as **3 Frentes do projeto (A, B e C)**, permitindo executar requisições HTTP via proxy local (sem bloqueio de CORS) e ler cada resposta individualmente por IA (`@google/genai`) ou pelo inspetor estrutural determinístico local.
 
 ---
 
 ## Visão Geral das 3 Frentes e Integração
 
-A integração das frentes fica centralizada em `datahub/src/frentes/`, onde cada frente possui seu próprio módulo, definição de domínio e roteador Express (`/api/frentes/*`):
+A integração das frentes fica centralizada em `datahub/src/frentes/`, onde cada frente possui seu próprio módulo, catálogo de operações, regras de segurança e roteador Express (`/api/frentes/*`):
 
 | Frente | Domínio | Status Atual no Repositório | Implementação |
 |---|---|---|---|
-| **Frente A** | **Microbiologia e Probióticos** — Cepas probióticas, meios de cultivo, soluções, ingredientes de cultivo e segurança genômica | **Funcional via APIs externas conectadas** (11 endpoints anexados no Workbench: **10** da API REST do *MediaDive / DSMZ* e **1** do portal *ProbioMinDB / NSYSU*) | `datahub/src/frentes/frenteA.ts` |
-| **Frente B** | **Ingredientes e Formulações** — Composição nutricional, ingredientes funcionais, aditivos INS, funções tecnológicas, formulações, qualidade e restrições alimentares | **API própria 100% funcional no repositório** (FastAPI em Python na porta `8000`, com **159 ingredientes**, **753 formulações**, **36 funções padronizadas**, **14 rotas** e interface em `/interface`) | `app/`, `scripts/`, `data/` e `datahub/src/frentes/frenteB.ts` |
-| **Frente C** | **Consumo e Mercado** — Preferências de consumidores, aceitação sensorial, comportamento alimentar, produtos de mercado e fontes científicas | **Estrutura modular pronta no Workbench**, aguardando anexação dos endpoints/URL da API da Frente C (já aceita requisições avulsas e atalhos locais) | `datahub/src/frentes/frenteC.ts` |
+| **Frente A** | **Microbiologia e Probióticos** — Cepas probióticas, meios de cultivo, soluções, ingredientes de cultivo e segurança genômica | **Funcional via APIs externas conectadas** (**11 endpoints** anexados no Workbench: **10** da API REST do *MediaDive / DSMZ* e **1** do portal *ProbioMinDB / NSYSU*) | `datahub/src/frentes/frenteA.ts` |
+| **Frente B** | **Ingredientes e Formulações** — Composição nutricional, ingredientes funcionais, aditivos INS, funções tecnológicas, formulações, qualidade e restrições alimentares | **API própria 100% funcional neste repositório** (FastAPI em Python na porta `8000`, com **159 ingredientes**, **753 formulações**, **36 funções padronizadas**, **14 rotas REST** e interface em `/interface`) | `app/`, `scripts/`, `data/` e `datahub/src/frentes/frenteB.ts` |
+| **Frente C** | **Consumo e Mercado** — Preferências de consumidores, aceitação sensorial, comportamento alimentar, aquisições (POF/IBGE), banco científico e pesquisa AI4Dairy / NECTAR | **115 operações integradas no Workbench** (`114 GET` + `1 POST /avaliacoes`), conectadas ao FastAPI local da Frente C (`http://127.0.0.1:8007`, repositório vizinho `FrenteC_Biodessert`), com inicializador conjunto (`npm run dev:frente-c`) e proteção estrita de origem local | `datahub/src/frentes/frenteC.ts`, `catalogoC.ts` e `datahub/scripts/iniciarFrenteC.ts` |
 
-### Como funciona o Workbench e o Leitor Individual por IA (`datahub/`)
+### Como funciona o Workbench, a Segurança e o Leitor Individual (`datahub/`)
 - **Proxy HTTP (`src/services/httpProxy.ts`):** executa as chamadas HTTP pelo servidor Node.js em nome da interface web, evitando restrições de CORS do navegador e capturando status, headers, tempo de resposta, tamanho e JSON bruto.
-- **Leitura Isolada por Requisição (`src/services/aiReader.ts`):** utiliza o modelo `gemini-2.5-flash` (`temperature: 0.1`) com schema JSON estruturado e regras invioláveis: analisa **exclusivamente** o payload da única requisição enviada, sem cruzar dados entre frentes, sem combinar consultas anteriores e sem gerar recomendações de produto. Caso `GEMINI_API_KEY` não esteja configurada no `.env`, o sistema ativa automaticamente um **Inspetor Estrutural Determinístico Local**.
+- **Leitura Isolada por Requisição (`src/services/aiReader.ts`):** utiliza o modelo `gemini-2.5-flash` (`temperature: 0.1`) com schema JSON estruturado e regras invioláveis: analisa **exclusivamente** o payload da única requisição enviada, sem cruzar dados entre frentes, sem combinar consultas anteriores e sem gerar recomendações de produto. Caso `GEMINI_API_KEY` não esteja configurada no `.env`, ativa automaticamente o **Inspetor Estrutural Determinístico Local**.
+- **Privacidade e Governança Local da Frente C:**
+  - **Sem envio externo para IA:** respostas da `frente_c` **nunca** são enviadas para a API externa do Gemini; utilizam sempre o inspetor estrutural local (*"Acervo local da Frente C. Leitura estrutural sem envio ao Gemini."*).
+  - **Restrição de loopback e allowlist:** requisições da `frente_c` no Workbench só são aceitas a partir da origem local (`127.0.0.1` / `localhost` / `::1`, sem cabeçalhos `Forwarded`/`X-Forwarded-*` e com `Cache-Control: no-store`), destinadas exclusivamente a `http://127.0.0.1:8007` e validadas contra a allowlist exata das **115 operações** do catálogo OpenAPI (`catalogoC.ts`).
 
 ---
 
@@ -41,11 +44,18 @@ app/                        API da Frente B (Python / FastAPI)
 datahub/                    Explorador de APIs e Integrador das 3 Frentes (TypeScript / Node.js / Express)
   src/
     server.ts               servidor Express (porta 3000), arquivos estáticos e montagem das rotas
-    config.ts               leitura de variáveis de ambiente (.env)
+    config.ts               leitura de variáveis de ambiente (.env) e URLs padrão por frente
     types.ts                contratos TypeScript e schemas de validação (Zod)
-    frentes/                módulos frenteA.ts, frenteB.ts, frenteC.ts, createFrenteRouter.ts e registry.ts
-    routes/hub.ts           rotas centrais do Workbench (/api/health, /api/frentes, /api/proxy/request, /api/ai/read)
-    services/               httpProxy.ts (proxy anti-CORS) e aiReader.ts (leitor técnico Gemini / fallback local)
+    frentes/                frenteA.ts, frenteB.ts, frenteC.ts, catalogoC.ts (115 rotas),
+                            createFrenteRouter.ts e registry.ts
+    routes/hub.ts           rotas centrais (/api/health, /api/frentes, /api/proxy/request, /api/ai/read)
+                            e trava de segurança local da Frente C
+    services/               httpProxy.ts (proxy anti-CORS + allowlist Frente C) e aiReader.ts
+  scripts/
+    iniciarFrenteC.ts       sobe o FastAPI local da Frente C (porta 8007) e o Workbench (porta 3000) juntos
+    catalogo_frente_c.py    gera src/frentes/catalogoC.ts a partir dos 2 contratos OpenAPI da Frente C
+  tests/
+    frenteC.test.ts         testes automatizados (node:test) do catálogo, segurança e integração da Frente C
   public/                   SPA web (index.html, app.js, styles.css) com painel das 3 frentes e histórico
 
 scripts/                    Pipeline de dados da Frente B (extrair -> estruturar -> analisar)
@@ -96,11 +106,11 @@ npm install
 copy .env.example .env
 ```
 
-Edite o arquivo `datahub/.env` conforme necessário (a chave da Gemini é opcional; sem ela o Workbench usa o inspetor estrutural local, e `FRENTE_B_API_URL` já pode apontar para a API Python local):
+Configuração do arquivo `datahub/.env`:
 
 ```env
 PORT=3000
-GEMINI_API_KEY=sua-chave-gemini-aqui
+GEMINI_API_KEY=
 GEMINI_MODEL=gemini-2.5-flash
 AI_TEMPERATURE=0.1
 AI_MAX_TOKENS=4096
@@ -108,7 +118,11 @@ PROXY_TIMEOUT_MS=20000
 
 FRENTE_A_API_URL=
 FRENTE_B_API_URL=http://127.0.0.1:8000
-FRENTE_C_API_URL=
+# Frente C (FastAPI local, porta padrão 8007)
+FRENTE_C_API_URL=http://127.0.0.1:8007
+# Caminho opcional do repositório vizinho da Frente C e do Python da .venv dele:
+# FRENTE_C_DIR=../../FrenteC_Biodessert
+# FRENTE_C_PYTHON=
 ```
 
 ---
@@ -129,7 +143,7 @@ python -m uvicorn app.main:app --reload
 
 ### 2. Rodar o DataHub Workbench das 3 Frentes (Porta `3000`)
 
-Em outro terminal, dentro da pasta `datahub/`:
+Dentro da pasta `datahub/`:
 
 ```powershell
 npm run typecheck
@@ -137,13 +151,21 @@ npm run dev
 ```
 *(Para build de produção: `npm run build` seguido de `npm start`).*
 
-- **Explorador Web das 3 Frentes:** http://localhost:3000 — permite navegar entre **Frente A**, **Frente B** e **Frente C**, clicar nos endpoints anexados, definir a *Base URL* de cada frente, salvar atalhos locais no navegador, inspecionar o JSON bruto e acionar a leitura individual por IA.
+### 3. Rodar o DataHub Workbench + API Local da Frente C Juntos (`porta 8007` + `porta 3000`)
+
+Se você tiver o repositório vizinho da Frente C clonado (por padrão em `../../FrenteC_Biodessert`, com sua `.venv` preparada), basta executar dentro de `datahub/`:
+
+```powershell
+npm run dev:frente-c
+```
+
+Esse comando (`scripts/iniciarFrenteC.ts`) inicializa automaticamente o FastAPI da Frente C em `http://127.0.0.1:8007`, valida os contratos `/openapi.json` e em seguida sobe o DataHub Workbench em **http://localhost:3000**.
 
 ---
 
 ## Catálogo de Rotas
 
-### Rotas da API da Frente B (`http://127.0.0.1:8000`)
+### 1. Rotas da API da Frente B (`http://127.0.0.1:8000`)
 
 | Rota | O que faz |
 |---|---|
@@ -163,19 +185,19 @@ npm run dev
 | `GET /restricoes` | Critérios legais, fontes e contagens das restrições alimentares em ingredientes e formulações (`?a_conferir=true` lista os itens pendentes de conferência) |
 | `GET /fontes` | Todas as fontes e referências bibliográficas vinculadas a cada registro (`?base=...`) |
 
-### Rotas do DataHub Workbench (`http://localhost:3000`)
+### 2. Rotas do DataHub Workbench (`http://localhost:3000`)
 
 | Rota | O que faz |
 |---|---|
 | `GET /api/health` | Status do Workbench, modo do leitor de IA (`gemini_ai` ou `local_inspector`) e contagem de endpoints por frente |
-| `GET /api/frentes` | Lista as definições completas das 3 Frentes (`frente_a`, `frente_b`, `frente_c`) e seus endpoints anexados |
-| `GET /api/frentes/frente-a/info` e `/endpoints` | Informações e catálogo dos 11 endpoints anexados à Frente A (*MediaDive DSMZ* e *ProbioMinDB*) |
+| `GET /api/frentes` | Lista as definições completas das 3 Frentes (`frente_a`, `frente_b`, `frente_c`) e seus catálogos de endpoints |
+| `GET /api/frentes/frente-a/info` e `/endpoints` | Informações e catálogo dos **11 endpoints** anexados à Frente A (*MediaDive DSMZ* e *ProbioMinDB*) |
 | `GET /api/frentes/frente-b/info` e `/endpoints` | Informações e catálogo anexado ao módulo da Frente B |
-| `GET /api/frentes/frente-c/info` e `/endpoints` | Informações e catálogo anexado ao módulo da Frente C |
-| `POST /api/proxy/request` | Executa uma requisição HTTP externa ou local via backend (sem bloqueio de CORS) e retorna metadados + payload bruto |
-| `POST /api/ai/read` | Executa a leitura técnica isolada do retorno de uma única chamada de API via Gemini 2.5 Flash (ou inspetor local) |
+| `GET /api/frentes/frente-c/info` e `/endpoints` | Informações e catálogo das **115 operações** anexadas à Frente C |
+| `POST /api/proxy/request` | Executa uma requisição HTTP via backend (sem bloqueio de CORS, aplicando allowlist local na Frente C) e retorna metadados + payload bruto |
+| `POST /api/ai/read` | Executa a leitura técnica isolada do retorno de uma única chamada de API (via Gemini 2.5 Flash para Frentes A/B ou inspetor local obrigatório para Frente C) |
 
-### Endpoints Externos Já Conectados na Frente A (`frenteA.ts`)
+### 3. Endpoints Conectados na Frente A (`frenteA.ts` — 11 operações)
 - **ProbioMinDB (NSYSU):** `GET https://probiomindb.imst.nsysu.edu.tw`
 - **MediaDive (DSMZ REST API):**
   - `GET https://mediadive.dsmz.de/rest/stats` (estatísticas gerais da base)
@@ -185,6 +207,21 @@ npm run dev
   - `GET https://mediadive.dsmz.de/rest/solutions` e `/rest/solution/:id` (soluções químicas/estoque)
   - `GET https://mediadive.dsmz.de/rest/ingredients` e `/rest/ingredient/:id` (ingredientes de cultivo e propriedades)
   - `GET https://mediadive.dsmz.de/rest/strain/:type/:identifier` (dados de cultivo por coleção e identificador, ex.: `dsm` / `1030`)
+
+### 4. Operações Integradas na Frente C (`catalogoC.ts` — 115 operações em `http://127.0.0.1:8007`)
+
+Geradas por `datahub/scripts/catalogo_frente_c.py` a partir dos dois contratos OpenAPI da Frente C (`app` principal + `/pesquisa` AI4Dairy), cobrindo 8 bases locais (`pof`, `freire`, `kowalska`, `fcq`, `amazon`, `solid`, `avila` e `ai4dairy`) divididas em **8 grupos funcionais**:
+
+| Grupo na Frente C | Operações | Exemplos de Rotas |
+|---|---:|---|
+| **Dados, fontes e metodologia** | **36** | `GET /fontes`, `GET /dicionario`, `GET /pof/metadados`, `GET /frente-c/banco-unico/qualidade`, `GET /frente-c/banco-unico/fontes/:id_fonte` |
+| **Comportamento e percepções** | **30** | Consultas de comportamento alimentar, percepção sensorial, atitudes e recortes populacionais (FCQ, Kowalska, Ávila, SOLID, Amazon) |
+| **Aquisição e mercado** | **16** | `GET /pof/publico`, `GET /pof/aquisicoes`, `GET /pof/classificacao-incerta`, `GET /pof/perfil`, `GET /pof/:indicador` |
+| **Banco Único — consultas científicas** | **11** | `GET /frente-c/banco-unico/cientifico/resumo`, `/busca`, `/temas/:tema`, `/fichas/:id_ficha`, `/sinteses`, `/comparacoes`, `/lacunas`, `/exportar` |
+| **Visão geral** | **10** | `GET /frente-c/visao-geral`, `GET /frente-c/banco-unico/resumo`, `GET /frente-c/banco-unico/analise`, `GET /pof/painel` |
+| **AI4Dairy / NECTAR** | **5** | Rotas integradas sob `GET /pesquisa/api/...` |
+| **Preferências dos consumidores** | **4** | `GET /preferencias` (tabelas agregadas de Freire et al.) e recortes associados |
+| **Desenvolvimento de produtos** | **3** | Incluindo `POST /avaliacoes` (avaliação com payload sintético homologado) |
 
 ---
 
@@ -242,7 +279,7 @@ python scripts/gerar_json/formulacoes.py             # 5. Gera data/processed/fo
 
 ---
 
-## Cadastro de Ingredientes, Aditivos e Funções Tecnológicas
+## Cadastro de Ingredientes, Aditivos e Funções Tecnológicas (Frente B)
 
 O endpoint `/ingredientes` unifica atualmente **159 ingredientes** de três origens complementares:
 
@@ -271,7 +308,7 @@ Como cada fonte escreve de um jeito (*"dulçor"*, *"edulcorante"*, *"espessantes
 
 ---
 
-## Formulações, Classificação Legal e Ligação de Ingredientes
+## Formulações, Classificação Legal e Ligação de Ingredientes (Frente B)
 
 O arquivo `data/processed/formulacoes.json` consolida atualmente **753 formulações** de três origens, diferenciadas por `tipo_fonte`, `base` e `nivel_detalhe`:
 
@@ -302,7 +339,7 @@ Cada linha de ingrediente de uma formulação recebe os campos `ingrediente_id` 
 
 ---
 
-## Restrições Alimentares e Alergênicos
+## Restrições Alimentares e Alergênicos (Frente B)
 
 Geradas para os **159 ingredientes** por `scripts/gerar_json/restricoes.py` (`data/processed/restricoes.json`) e calculadas dinamicamente para as **753 formulações** ao iniciar a API (`app/restricoes.py`):
 
@@ -342,18 +379,21 @@ Além dos artigos, `GET /qualidade` monitora toda a saúde do cadastro:
 
 ## Testes Automatizados
 
-Os testes da Frente B utilizam dados fictícios mínimos em arquivos temporários (não dependem de chaves de API nem das extrações brutas) e validam rotas, filtros sem acento, CORS, padronização de funções, regras de qualidade, algoritmo de ligação e cálculo de restrições:
+### 1. Testes da API da Frente B (Python `unittest`)
+Utilizam dados fictícios mínimos em arquivos temporários (não dependem de chaves de API nem das extrações brutas):
 
 ```powershell
 pip install httpx
 python -m unittest discover -s tests -v
 ```
 
-Para validar a tipagem estática do **DataHub Workbench** (`datahub/`):
+### 2. Tipagem e Testes da Frente C no DataHub Workbench (Node.js)
+Validam os 115 contratos de `catalogoC.ts`, o bloqueio de destinos/rotas fora da allowlist e, opcionalmente (`TESTAR_FRENTE_C=1`), a paridade fim a fim com o FastAPI local da Frente C:
 
 ```powershell
 cd datahub
 npm run typecheck
+node --import tsx --test tests/frenteC.test.ts
 ```
 
 ---
@@ -366,6 +406,7 @@ npm run typecheck
 | **Open Food Facts** | Open Database License (ODbL) | Citar `"Open Food Facts contributors"`; bases derivadas publicadas devem manter a mesma licença |
 | **FooDB** | Uso acadêmico livre; uso comercial exige permissão dos autores | Dados brutos do FooDB não são distribuídos neste repositório |
 | **MediaDive (DSMZ) & ProbioMinDB (NSYSU)** | Bases públicas científicas consultadas sob demanda (Frente A) | Consultadas em tempo real pelo proxy do Workbench |
+| **Acervo Frente C (POF/IBGE, Freire, Kowalska, FCQ, Amazon, SOLID, Ávila, AI4Dairy)** | Microdados públicos, literatura científica e bases locais protegidas | Servidos localmente (`127.0.0.1:8007`) sem envio a modelos externos de IA |
 | **Codex Alimentarius (CXG 36-1989)** | FAO/OMS | Referência das classes funcionais de aditivos pelo número INS |
 | **RDC Anvisa 727/2022, RDC 713/2022, Lei 10.674/2003, Decreto 4.680/2003 e normas MAPA** | Atos oficiais públicos, sem direito autoral (Lei 9.610/1998, art. 8º, IV) | Critérios de classificação láctea e restrições alimentares |
 
