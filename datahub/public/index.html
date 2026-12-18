@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BioDessert DataHub — Explorador de APIs (3 Frentes)</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-title">BioDessert</div>
+        <div class="brand-sub">DATAHUB · EXPLORADOR DE APIS</div>
+      </div>
+
+      <nav class="side-nav">
+        <button id="nav-overview" class="nav-item active" data-view="overview">
+          <span>Visão geral</span>
+        </button>
+
+        <div class="nav-section">3 FRENTES DE API</div>
+
+        <button id="nav-frente_a" class="nav-item" data-frente="frente_a">
+          <span class="dot dot-frente-a"></span>
+          <span class="nav-label">Frente A</span>
+          <span id="badge-frente_a" class="nav-badge">0</span>
+        </button>
+
+        <button id="nav-frente_b" class="nav-item" data-frente="frente_b">
+          <span class="dot dot-frente-b"></span>
+          <span class="nav-label">Frente B</span>
+          <span id="badge-frente_b" class="nav-badge">0</span>
+        </button>
+
+        <button id="nav-frente_c" class="nav-item" data-frente="frente_c">
+          <span class="dot dot-frente-c"></span>
+          <span class="nav-label">Frente C</span>
+          <span id="badge-frente_c" class="nav-badge">0</span>
+        </button>
+
+        <div class="nav-section">SESSÃO</div>
+
+        <button id="nav-history" class="nav-item" data-view="history">
+          <span class="nav-label">Histórico de requisições</span>
+          <span id="history-count" class="nav-badge">0</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div id="server-status" class="status-line">Servidor: verificando...</div>
+        <div id="ai-mode-status" class="status-line muted">IA: verificando...</div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <!-- VISÃO GERAL -->
+      <section id="view-overview" class="view active">
+        <header class="page-header">
+          <div>
+            <div class="eyebrow">Plataforma modular · 3 Frentes</div>
+            <h1>Visão geral do ambiente de APIs</h1>
+            <p class="lead">
+              Ambiente separado nas 3 frentes do <strong>BioDessert DataHub</strong> para realizar requisições HTTP individuais e ler o conteúdo retornado por cada API isoladamente.
+            </p>
+          </div>
+          <span class="pill">Leitura isolada por requisição</span>
+        </header>
+
+        <div class="stats-grid" id="overview-stats"></div>
+
+        <h2 class="section-title">Frentes de API</h2>
+        <div class="frentes-grid" id="overview-frentes-grid"></div>
+
+        <div class="card info-card">
+          <h3>Como funciona a anexação futura de APIs</h3>
+          <p>
+            Cada frente possui seu módulo e roteador próprios no servidor (<code>src/frentes/</code>). Quando você enviar os dados de uma API no chat informando a qual frente ela pertence (<strong>Frente A</strong>, <strong>Frente B</strong> ou <strong>Frente C</strong>), ela será conectada diretamente àquela frente. Enquanto isso, você já pode enviar requisições para qualquer URL em cada frente e pedir para a IA ler o conteúdo de cada retorno individualmente.
+          </p>
+        </div>
+      </section>
+
+      <!-- WORKBENCH DE UMA FRENTE -->
+      <section id="view-frente" class="view">
+        <div id="frente-banner" class="card frente-banner">
+          <div class="frente-banner-top">
+            <div>
+              <span id="frente-code-badge" class="frente-badge">FRENTE</span>
+              <h1 id="frente-title">Frente</h1>
+              <p id="frente-description" class="lead"></p>
+            </div>
+            <div id="frente-domains" class="domains-row"></div>
+          </div>
+
+          <div class="base-url-bar">
+            <label for="frente-base-url">Base URL desta frente (opcional, salva no navegador):</label>
+            <div class="base-url-controls">
+              <input
+                id="frente-base-url"
+                type="text"
+                placeholder="Ex.: http://127.0.0.1:8000 ou https://api.exemplo.com"
+              />
+              <button id="btn-save-base-url" class="btn-secondary">Salvar Base URL</button>
+            </div>
+            <span id="base-url-feedback" class="helper-text"></span>
+          </div>
+        </div>
+
+        <div class="card endpoints-card">
+          <div class="card-header-row">
+            <div>
+              <h2>Endpoints da frente</h2>
+              <p class="helper-text">
+                Rotas anexadas ao módulo desta frente e atalhos salvos localmente para testes rápidos.
+              </p>
+            </div>
+          </div>
+          <div class="endpoints-group-container" id="attached-endpoints-list"></div>
+          <div id="local-shortcuts-section" class="shortcuts-block">
+            <div class="shortcuts-title">Atalhos salvos localmente nesta frente</div>
+            <div id="local-shortcuts-list" class="endpoints-list"></div>
+          </div>
+        </div>
+
+        <div class="card requester-card">
+          <div class="card-header-row">
+            <h2>Fazer requisição nesta frente</h2>
+            <span class="helper-text">Executa via proxy local para evitar bloqueio de CORS</span>
+          </div>
+
+          <div class="url-bar">
+            <select id="req-method" aria-label="Método HTTP">
+              <option value="GET">GET</option>
+              <option value="POST">POST</option>
+              <option value="PUT">PUT</option>
+              <option value="PATCH">PATCH</option>
+              <option value="DELETE">DELETE</option>
+            </select>
+            <input
+              id="req-url"
+              type="text"
+              placeholder="URL completa (https://...) ou caminho relativo (/rota)"
+            />
+            <button id="btn-send-only" class="btn-secondary">Enviar Requisição</button>
+            <button id="btn-send-and-read" class="btn-primary">Enviar e Ler com IA</button>
+          </div>
+
+          <div id="path-params-bar" class="path-params-bar hidden"></div>
+          <div id="resolved-url-preview" class="resolved-preview"></div>
+
+          <div class="subtabs">
+            <button class="subtab active" data-subtab="panel-params">Query Params</button>
+            <button class="subtab" data-subtab="panel-headers">Headers (JSON)</button>
+            <button class="subtab" data-subtab="panel-body">Body (JSON)</button>
+          </div>
+
+          <div id="panel-params" class="subpanel active">
+            <div id="query-params-list" class="kv-list"></div>
+            <button id="btn-add-param" class="btn-ghost">+ Adicionar parâmetro</button>
+          </div>
+
+          <div id="panel-headers" class="subpanel">
+            <textarea id="req-headers" rows="4" spellcheck="false">{}</textarea>
+          </div>
+
+          <div id="panel-body" class="subpanel">
+            <textarea id="req-body" rows="5" spellcheck="false" placeholder='{"chave": "valor"}'></textarea>
+          </div>
+
+          <div class="shortcut-saver">
+            <input
+              id="shortcut-name"
+              type="text"
+              placeholder="Nome opcional para salvar esta requisição como atalho local"
+            />
+            <button id="btn-save-shortcut" class="btn-ghost">Salvar atalho</button>
+          </div>
+
+          <div id="req-error-banner" class="error-banner hidden"></div>
+        </div>
+
+        <div id="response-workspace" class="response-workspace hidden">
+          <div class="card response-meta-bar">
+            <div class="meta-pills">
+              <span id="resp-status-badge" class="status-badge">200</span>
+              <span id="resp-time-badge" class="meta-pill">0 ms</span>
+              <span id="resp-size-badge" class="meta-pill">0 B</span>
+              <span id="resp-type-badge" class="meta-pill">application/json</span>
+            </div>
+            <button id="btn-read-ai" class="btn-primary">Ler apenas esta resposta com IA</button>
+          </div>
+
+          <div class="response-grid">
+            <div class="card raw-panel">
+              <div class="panel-header">
+                <h3>Conteúdo Bruto da Resposta</h3>
+                <div class="raw-actions">
+                  <input
+                    id="raw-filter"
+                    type="text"
+                    placeholder="Filtrar linhas..."
+                  />
+                  <button id="btn-copy-raw" class="btn-ghost">Copiar</button>
+                </div>
+              </div>
+              <pre id="raw-output" class="code-viewer"></pre>
+            </div>
+
+            <div class="card ai-panel">
+              <div class="panel-header">
+                <div>
+                  <h3>Leitura da IA (Resposta Única)</h3>
+                  <div class="helper-text">Descreve apenas o conteúdo retornado por esta chamada</div>
+                </div>
+                <span id="ai-mode-badge" class="pill">Aguardando</span>
+              </div>
+              <div id="ai-output" class="ai-output-body">
+                <p class="muted">
+                  Clique em <strong>Ler apenas esta resposta com IA</strong> (ou use <strong>Enviar e Ler com IA</strong>) para inspecionar o conteúdo desta resposta.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HISTÓRICO -->
+      <section id="view-history" class="view">
+        <header class="page-header">
+          <div>
+            <div class="eyebrow">Sessão atual</div>
+            <h1>Histórico de requisições</h1>
+            <p class="lead">
+              Cada chamada fica isolada com sua resposta bruta e sua respectiva leitura da IA.
+            </p>
+          </div>
+          <button id="btn-clear-history" class="btn-secondary">Limpar histórico</button>
+        </header>
+
+        <div id="history-list" class="history-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
