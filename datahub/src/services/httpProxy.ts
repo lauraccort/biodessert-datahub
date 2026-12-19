@@ -95,6 +95,21 @@ function buildRequestHeaders(
   return headers;
 }
 
+function isNcbiDatasetsRequest(frenteId: string, targetUrl: URL): boolean {
+  return frenteId === "frente_a" &&
+    targetUrl.hostname === "api.ncbi.nlm.nih.gov" &&
+    targetUrl.pathname.startsWith("/datasets/v2/");
+}
+
+function redactApiKey(headers: Record<string, string>): Record<string, string> {
+  return Object.fromEntries(
+    Object.entries(headers).map(([key, value]) => [
+      key,
+      key.toLowerCase() === "api-key" ? "[REDACTED]" : value,
+    ])
+  );
+}
+
 function parseResponseData(rawText: string, contentType: string): { isJson: boolean; data: unknown } {
   const looksLikeJson =
     contentType.toLowerCase().includes("json") ||
@@ -133,6 +148,13 @@ export async function executeProxyRequest(
     : undefined;
 
   const requestHeaders = buildRequestHeaders(input.headers, canSendBody);
+  const usesNcbiDatasetsKey = isNcbiDatasetsRequest(input.frenteId, targetUrl);
+  if (usesNcbiDatasetsKey && config.ncbiApiKey) {
+    for (const key of Object.keys(requestHeaders)) {
+      if (key.toLowerCase() === "api-key") delete requestHeaders[key];
+    }
+    requestHeaders["api-key"] = config.ncbiApiKey;
+  }
   const startedAt = performance.now();
 
   let res: Response;
@@ -140,7 +162,7 @@ export async function executeProxyRequest(
     res = await fetch(targetUrl.toString(), {
       method: input.method,
       headers: requestHeaders,
-      redirect: localC ? "error" : "follow",
+      redirect: localC || usesNcbiDatasetsKey ? "error" : "follow",
       body: serializedBody,
       signal: AbortSignal.timeout(config.proxyTimeoutMs),
     });
@@ -174,7 +196,7 @@ export async function executeProxyRequest(
     request: {
       method: input.method,
       resolvedUrl: targetUrl.toString(),
-      headers: requestHeaders,
+      headers: usesNcbiDatasetsKey ? redactApiKey(requestHeaders) : requestHeaders,
       ...(canSendBody && !localC ? { body: input.body } : {}),
     },
     response: {

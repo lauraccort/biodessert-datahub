@@ -1,5 +1,6 @@
 import { config } from "../config";
 import type { AttachedEndpoint, FrenteDefinition } from "../types";
+import { catalogoNcbi } from "./catalogoNcbi";
 import { createFrenteRouter } from "./createFrenteRouter";
 
 /**
@@ -162,6 +163,7 @@ const attachedEndpoints: AttachedEndpoint[] = [
       },
     ],
   },
+  ...catalogoNcbi.map((endpoint) => ({ ...endpoint, frenteId: "frente_a" as const })),
 ];
 
 export const frenteADefinition: FrenteDefinition = {
@@ -177,6 +179,7 @@ export const frenteADefinition: FrenteDefinition = {
     "Meios de cultivo (MediaDive)",
     "Soluções e ingredientes",
     "ProbioMinDB",
+    "Genomas, genes e taxonomia (NCBI Datasets v2)",
   ],
   defaultBaseUrl: config.frenteUrls.frente_a,
   endpoints: attachedEndpoints,
