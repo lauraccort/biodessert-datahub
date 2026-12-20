@@ -31,7 +31,7 @@ app/                        API da Frente B (Python / FastAPI)
   main.py                   cria a aplicação FastAPI, configura CORS (GET) e registra as rotas
   config.py                 caminhos dos JSONs e listas CSV (configuráveis por variáveis de ambiente)
   dados.py                  leitura dos JSONs, unificação dos ingredientes e busca textual sem acentos
-  funcoes.py                reúne e padroniza as funções tecnológicas (fichas, Codex e artigos)
+  funcoes.py                reúne e padroniza as funções tecnológicas (fichas, IN Anvisa 211/2023 e artigos)
   restricoes.py             carrega restrições dos ingredientes e calcula restrições das formulações
   qualidade.py              auditoria e verificações de qualidade dos dados (somente leitura)
   routes/                   módulos de rotas: geral, ingredientes, formulacoes, funcoes, qualidade e restricoes
@@ -233,7 +233,7 @@ Execute **nesta exata ordem**, pois as restrições e as formulações dependem 
 ```powershell
 python scripts/gerar_json/ingredientes_fdc.py        # 1. Gera data/processed/ingredientes_fdc.json (ING-xxxx)
 python scripts/gerar_json/ingredientes_funcionais.py # 2. Gera data/processed/ingredientes_funcionais.json (FUN-xxx)
-python scripts/gerar_json/aditivos_ins.py            # 3. Gera data/processed/aditivos_ins.json (ADI-xxx e vínculos Codex)
+python scripts/gerar_json/aditivos_ins.py            # 3. Gera data/processed/aditivos_ins.json (ADI-xxx e funções da IN Anvisa 211/2023)
 python scripts/gerar_json/restricoes.py              # 4. Gera data/processed/restricoes.json
 python scripts/gerar_json/formulacoes.py             # 5. Gera data/processed/formulacoes.json e relatorio_ligacao.csv
 ```
@@ -252,10 +252,12 @@ O endpoint `/ingredientes` unifica atualmente **159 ingredientes** de três orig
 2. **Fichas de ingredientes funcionais (`ingredientes_funcionais.json`, 17 registros `FUN-001` a `FUN-017`):**
    - Curadas na planilha `data/funcionais/fichas_ingredientes_funcionais.xlsx` (abas `fichas` e `fontes`), cobrindo ingredientes ausentes do FDC analítico: **polióis** (eritritol, xilitol, maltitol, sorbitol, lactitol), **açúcar raro** (alulose), **edulcorantes** (sucralose, glicosídeos de esteviol/estévia), **fibras/agentes de corpo** (polidextrose, inulina/FOS, maltodextrina, psyllium) e **gelificantes/gomas** (pectina, carragena, goma guar, goma xantana, goma jataí/alfarroba). Códigos de referência (`F01`, `F02`…) são expandidos para a citação completa.
 3. **Aditivos pelo número INS (`aditivos_ins.json`, 18 novos registros `ADI-xxx` + 14 vínculos):**
-   - `data/ingredientes/aditivos_ins.csv` lista 32 aditivos com número INS e **classes funcionais do Codex Alimentarius** (*CXG 36-1989, Seção 3*), com indicação da página do documento.
+   - `data/ingredientes/aditivos_ins.csv` lista 32 aditivos pelo número INS com o que a **IN Anvisa nº 211/2023** (Anexo III, texto compilado até a IN nº 481/2026) diz sobre eles na categoria **19.2 "Outras sobremesas (com ou sem gelatina, com ou sem amidos, com ou sem gelificantes)"**, onde entram as sobremesas lácteas: `situacao_19_2` (`autorizado`, `não autorizado` ou `não consta na IN 211/2023`), `funcoes_19_2` (funções autorizadas), `condicoes_19_2` (limites máximos e notas) e `edulcorante_categorias` (categorias 15.4 a 15.7 em que o aditivo é edulcorante).
    - Aditivos que ainda não existiam no cadastro tornam-se registros `ADI-<INS>` (ex.: `ADI-202` sorbato de potássio, `ADI-466` CMC, `ADI-14XX` amidos modificados), cujo código vem do INS e não muda.
-   - Para os 14 aditivos que já possuem ficha ou registro FDC (carragena, gomas, polióis, sucralose, estévia, gelatina…), a coluna `ingrediente_cadastro` anexa as classes do Codex diretamente ao ingrediente existente.
-   - *Observação regulatória:* classe funcional descreve o uso **possível** do aditivo segundo o Codex (lido na versão em espanhol; conferir página antes de uso em relatório), não o propósito específico num rótulo nem a permissão legal na categoria no Brasil (*IN Anvisa 211/2023, Anexo III*).
+   - Para os 14 aditivos que já possuem ficha ou registro FDC (carragena, gomas, polióis, sucralose, estévia, gelatina…), a coluna `ingrediente_cadastro` anexa as funções da IN 211 diretamente ao ingrediente existente.
+   - O número INS é o do sistema do Codex, que a própria Anvisa usa para identificar aditivos (RDC 727/2022, art. 12).
+   - **Edulcorantes** (acessulfame de potássio, aspartame, sucralose, glicosídeos de esteviol) **não são autorizados na 19.2**: só nas categorias 15.4 a 15.7 (controle de peso, ingestão controlada ou restrição de açúcares, alegação de substituição de açúcares), com limites que variam por categoria e alegação. **Polióis** entram na 19.2 com outras funções (espessante, estabilizante, umectante). **Amidos modificados** (INS 1400 a 1452) não constam no Anexo III. **Fosfatos 339(ii) e 340(ii)** como espessantes: 1500 mg/kg, somente para sobremesas lácteas (IN 395/2025).
+   - *Observação regulatória:* função autorizada é o uso **permitido** no Brasil naquela categoria, não o propósito num rótulo específico. Os valores foram lidos no texto compilado, em que o trecho riscado das alterações não aparece separado do texto em vigor; confira no PDF antes de usar em relatório.
 
 ### Funções Tecnológicas Padronizadas (`app/funcoes.py` — 36 funções)
 
@@ -264,7 +266,7 @@ O campo `funcoes` de cada ingrediente reúne evidências de **três fontes**, se
 | Fonte da função | De onde vem |
 |---|---|
 | **Ficha de ingrediente funcional** | Coluna `funcao_tecnologica` de `fichas_ingredientes_funcionais.xlsx` |
-| **Codex Alimentarius** | Classes funcionais pelo número INS em `aditivos_ins.csv` (*CXG 36-1989*) |
+| **IN Anvisa 211/2023** | Funções autorizadas pelo número INS na categoria 19.2 e edulcorantes nas 15.4 a 15.7, em `aditivos_ins.csv` |
 | **Artigo científico** | Coluna `funcao_no_produto` da aba `ingredientes` de `formulacoes_artigos.xlsx` (com ID da formulação e DOI; linhas com quantidade `0` são ignoradas) |
 
 Como cada fonte escreve de um jeito (*"dulçor"*, *"edulcorante"*, *"espessantes"*), o vocabulário controlado `data/ingredientes/funcoes.csv` mapeia cada termo para uma das **36 funções padrão** mantendo o texto original preservado. Termos novos fora da lista são apontados automaticamente em `GET /qualidade`. Nas formulações comerciais, a função indica que o produto **contém** um ingrediente/aditivo com aquela função conhecida, não necessariamente a finalidade tecnológica escolhida pelo fabricante nem comprovação de efeito fisiológico (ex.: *"prebiótico"*).
@@ -366,7 +368,6 @@ npm run typecheck
 | **Open Food Facts** | Open Database License (ODbL) | Citar `"Open Food Facts contributors"`; bases derivadas publicadas devem manter a mesma licença |
 | **FooDB** | Uso acadêmico livre; uso comercial exige permissão dos autores | Dados brutos do FooDB não são distribuídos neste repositório |
 | **MediaDive (DSMZ) & ProbioMinDB (NSYSU)** | Bases públicas científicas consultadas sob demanda (Frente A) | Consultadas em tempo real pelo proxy do Workbench |
-| **Codex Alimentarius (CXG 36-1989)** | FAO/OMS | Referência das classes funcionais de aditivos pelo número INS |
-| **RDC Anvisa 727/2022, RDC 713/2022, Lei 10.674/2003, Decreto 4.680/2003 e normas MAPA** | Atos oficiais públicos, sem direito autoral (Lei 9.610/1998, art. 8º, IV) | Critérios de classificação láctea e restrições alimentares |
+| **IN Anvisa 211/2023, RDC Anvisa 727/2022, RDC 713/2022, Lei 10.674/2003, Decreto 4.680/2003 e normas MAPA** | Atos oficiais públicos, sem direito autoral (Lei 9.610/1998, art. 8º, IV) | Funções e limites dos aditivos, critérios de classificação láctea e restrições alimentares |
 
 Cada registro nos arquivos JSON de `data/processed/` preserva a base de origem, o identificador externo, o link/DOI e a data da consulta.

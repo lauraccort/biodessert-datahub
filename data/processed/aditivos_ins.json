@@ -1,13 +1,14 @@
 {
-  "descricao": "Aditivos identificados pelo número INS, com as classes funcionais do Codex Alimentarius (CXG 36-1989).",
-  "observacao": "Classe funcional é o uso possível do aditivo, não o uso num produto específico. A permissão de uso no Brasil depende da categoria do alimento (IN Anvisa 211/2023, Anexo III) e não foi conferida aqui.",
-  "gerado_em": "2026-12-14",
+  "descricao": "Aditivos identificados pelo número INS, com as funções, limites e notas da IN Anvisa nº 211/2023 para a categoria 19.2 (outras sobremesas, onde entram as sobremesas lácteas).",
+  "observacao": "Função autorizada é o uso permitido no Brasil nessa categoria, não o uso num produto específico. Edulcorantes (acessulfame, aspartame, sucralose, esteviol) não são autorizados na 19.2: só em alimentos das categorias 15.4 a 15.7.",
+  "categoria": "19.2 Outras sobremesas (com ou sem gelatina, com ou sem amidos, com ou sem gelificantes)",
+  "gerado_em": "2026-12-20",
   "fonte": {
-    "id_fonte": "CODEX-INS",
-    "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
-    "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
-    "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
-    "data_consulta": "2026-12-14"
+    "id_fonte": "IN-ANVISA-211-2023",
+    "referencia": "BRASIL. Anvisa. Instrução Normativa - IN nº 211, de 1º de março de 2023. Estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos. Texto compilado (AnvisaLegis), com alterações até a IN nº 481, de 16/12/2026. Anexo III.",
+    "link": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&num_ato=00000211&sgl_tipo=INM&sgl_orgao=DC%2FANVISA%2FMS&vlr_ano=2023&seq_ato=000&cod_modulo=134&cod_menu=1696",
+    "data_consulta": "2026-12-20",
+    "licenca": "Ato normativo oficial, sem proteção de direito autoral (Lei 9.610/1998, art. 8º, IV)"
   },
   "total": 18,
   "aditivos": [
@@ -23,24 +24,26 @@
         "vermelho 40"
       ],
       "ins": "129",
-      "classes_funcionais_codex": [
+      "nome_in211": "Vermelho allura AC",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
         "corante"
       ],
-      "nome_no_codex": "Rojo allura AC",
-      "pagina_codex": "5",
+      "condicoes_19_2": "corante: 150 mg/kg",
+      "edulcorante_categorias": [],
       "observacao": null,
       "fontes": [
         {
-          "id_fonte": "CODEX-INS",
-          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
-          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
-          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
-          "data_consulta": "2026-12-14",
-          "pagina": "CXG 36-1989, p. 5"
+          "id_fonte": "IN-ANVISA-211-2023",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa - IN nº 211, de 1º de março de 2023. Estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos. Texto compilado (AnvisaLegis), com alterações até a IN nº 481, de 16/12/2026. Anexo III.",
+          "link": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&num_ato=00000211&sgl_tipo=INM&sgl_orgao=DC%2FANVISA%2FMS&vlr_ano=2023&seq_ato=000&cod_modulo=134&cod_menu=1696",
+          "data_consulta": "2026-12-20",
+          "licenca": "Ato normativo oficial, sem proteção de direito autoral (Lei 9.610/1998, art. 8º, IV)",
+          "local": "Anexo III, categoria 19.2 Outras sobremesas (com ou sem gelatina, com ou sem amidos, com ou sem gelificantes)"
         }
       ],
       "curadoria": {
-        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+        "situacao_conferencia": "lido no texto compilado da IN 211/2023 (categorias 19.2 e 15.4 a 15.7) em 20/12/2026; conferir no PDF antes de usar em relatório: no texto compilado, o trecho riscado das alterações não aparece separado do texto em vigor"
       }
     },
     {
@@ -51,24 +54,26 @@
         "caramelo iv"
       ],
       "ins": "150d",
-      "classes_funcionais_codex": [
+      "nome_in211": "Caramelo IV - caramelo processo sulfito-amônia",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
         "corante"
       ],
-      "nome_no_codex": "Caramelo IV - caramelo al sulfito amónico",
-      "pagina_codex": "6",
-      "observacao": "Só o caramelo IV. \"Caramel color\" sem número pode ser I, II, III ou IV: não ligar.",
+      "condicoes_19_2": "corante: quantum satis",
+      "edulcorante_categorias": [],
+      "observacao": null,
       "fontes": [
         {
-          "id_fonte": "CODEX-INS",
-          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
-          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
-          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
-          "data_consulta": "2026-12-14",
-          "pagina": "CXG 36-1989, p. 6"
+          "id_fonte": "IN-ANVISA-211-2023",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa - IN nº 211, de 1º de março de 2023. Estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos. Texto compilado (AnvisaLegis), com alterações até a IN nº 481, de 16/12/2026. Anexo III.",
+          "link": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&num_ato=00000211&sgl_tipo=INM&sgl_orgao=DC%2FANVISA%2FMS&vlr_ano=2023&seq_ato=000&cod_modulo=134&cod_menu=1696",
+          "data_consulta": "2026-12-20",
+          "licenca": "Ato normativo oficial, sem proteção de direito autoral (Lei 9.610/1998, art. 8º, IV)",
+          "local": "Anexo III, categoria 19.2 Outras sobremesas (com ou sem gelatina, com ou sem amidos, com ou sem gelificantes)"
         }
       ],
       "curadoria": {
-        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+        "situacao_conferencia": "lido no texto compilado da IN 211/2023 (categorias 19.2 e 15.4 a 15.7) em 20/12/2026; conferir no PDF antes de usar em relatório: no texto compilado, o trecho riscado das alterações não aparece separado do texto em vigor"
       }
     },
     {
@@ -80,24 +85,26 @@
         "sorbato de potassio"
       ],
       "ins": "202",
-      "classes_funcionais_codex": [
-        "conservador"
+      "nome_in211": "Sorbato de potássio",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
+        "conservante"
       ],
-      "nome_no_codex": "Sorbato de potasio",
-      "pagina_codex": "8",
+      "condicoes_19_2": "conservante: 500 mg/kg, expresso como ácido sórbico, para INS 200 a 203 sozinhos ou combinados",
+      "edulcorante_categorias": [],
       "observacao": null,
       "fontes": [
         {
-          "id_fonte": "CODEX-INS",
-          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
-          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
-          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
-          "data_consulta": "2026-12-14",
-          "pagina": "CXG 36-1989, p. 8"
+          "id_fonte": "IN-ANVISA-211-2023",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa - IN nº 211, de 1º de março de 2023. Estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos. Texto compilado (AnvisaLegis), com alterações até a IN nº 481, de 16/12/2026. Anexo III.",
+          "link": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&num_ato=00000211&sgl_tipo=INM&sgl_orgao=DC%2FANVISA%2FMS&vlr_ano=2023&seq_ato=000&cod_modulo=134&cod_menu=1696",
+          "data_consulta": "2026-12-20",
+          "licenca": "Ato normativo oficial, sem proteção de direito autoral (Lei 9.610/1998, art. 8º, IV)",
+          "local": "Anexo III, categoria 19.2 Outras sobremesas (com ou sem gelatina, com ou sem amidos, com ou sem gelificantes)"
         }
       ],
       "curadoria": {
-        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+        "situacao_conferencia": "lido no texto compilado da IN 211/2023 (categorias 19.2 e 15.4 a 15.7) em 20/12/2026; conferir no PDF antes de usar em relatório: no texto compilado, o trecho riscado das alterações não aparece separado do texto em vigor"
       }
     },
     {
@@ -110,24 +117,27 @@
         "acido lactico"
       ],
       "ins": "270",
-      "classes_funcionais_codex": [
+      "nome_in211": "Ácido lático (L-, D- e DL-)",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
+        "acidulante",
         "regulador de acidez"
       ],
-      "nome_no_codex": "Ácido láctico, L-, D-, y DL-",
-      "pagina_codex": "12",
+      "condicoes_19_2": "acidulante e regulador de acidez: quantum satis",
+      "edulcorante_categorias": [],
       "observacao": null,
       "fontes": [
         {
-          "id_fonte": "CODEX-INS",
-          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
-          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
-          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
-          "data_consulta": "2026-12-14",
-          "pagina": "CXG 36-1989, p. 12"
+          "id_fonte": "IN-ANVISA-211-2023",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa - IN nº 211, de 1º de março de 2023. Estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos. Texto compilado (AnvisaLegis), com alterações até a IN nº 481, de 16/12/2026. Anexo III.",
+          "link": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&num_ato=00000211&sgl_tipo=INM&sgl_orgao=DC%2FANVISA%2FMS&vlr_ano=2023&seq_ato=000&cod_modulo=134&cod_menu=1696",
+          "data_consulta": "2026-12-20",
+          "licenca": "Ato normativo oficial, sem proteção de direito autoral (Lei 9.610/1998, art. 8º, IV)",
+          "local": "Anexo III, categoria 19.2 Outras sobremesas (com ou sem gelatina, com ou sem amidos, com ou sem gelificantes)"
         }
       ],
       "curadoria": {
-        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+        "situacao_conferencia": "lido no texto compilado da IN 211/2023 (categorias 19.2 e 15.4 a 15.7) em 20/12/2026; conferir no PDF antes de usar em relatório: no texto compilado, o trecho riscado das alterações não aparece separado do texto em vigor"
       }
     },
     {
@@ -139,27 +149,28 @@
         "acido citrico"
       ],
       "ins": "330",
-      "classes_funcionais_codex": [
-        "retentor de cor",
+      "nome_in211": "Ácido cítrico",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
+        "acidulante",
         "antioxidante",
-        "regulador de acidez",
-        "sequestrante"
+        "regulador de acidez"
       ],
-      "nome_no_codex": "Ácido cítrico",
-      "pagina_codex": "14",
+      "condicoes_19_2": "acidulante, antioxidante e regulador de acidez: quantum satis",
+      "edulcorante_categorias": [],
       "observacao": null,
       "fontes": [
         {
-          "id_fonte": "CODEX-INS",
-          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
-          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
-          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
-          "data_consulta": "2026-12-14",
-          "pagina": "CXG 36-1989, p. 14"
+          "id_fonte": "IN-ANVISA-211-2023",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa - IN nº 211, de 1º de março de 2023. Estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos. Texto compilado (AnvisaLegis), com alterações até a IN nº 481, de 16/12/2026. Anexo III.",
+          "link": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&num_ato=00000211&sgl_tipo=INM&sgl_orgao=DC%2FANVISA%2FMS&vlr_ano=2023&seq_ato=000&cod_modulo=134&cod_menu=1696",
+          "data_consulta": "2026-12-20",
+          "licenca": "Ato normativo oficial, sem proteção de direito autoral (Lei 9.610/1998, art. 8º, IV)",
+          "local": "Anexo III, categoria 19.2 Outras sobremesas (com ou sem gelatina, com ou sem amidos, com ou sem gelificantes)"
         }
       ],
       "curadoria": {
-        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+        "situacao_conferencia": "lido no texto compilado da IN 211/2023 (categorias 19.2 e 15.4 a 15.7) em 20/12/2026; conferir no PDF antes de usar em relatório: no texto compilado, o trecho riscado das alterações não aparece separado do texto em vigor"
       }
     },
     {
@@ -174,28 +185,27 @@
         "citrato trissodico"
       ],
       "ins": "331",
-      "classes_funcionais_codex": [
-        "emulsificante",
-        "estabilizante",
+      "nome_in211": "Citratos de sódio: di-hidrogenocitrato de sódio [331(i)] e citrato trissódico [331(iii)]",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
         "regulador de acidez",
-        "sal emulsificante",
-        "sequestrante"
+        "espessante"
       ],
-      "nome_no_codex": "331(i) Citrato diácido sódico e 331(iii) Citrato trisódico",
-      "pagina_codex": "14-15",
-      "observacao": "Classes comuns a 331(i) e 331(iii), conferidas (331(ii) não conferido). Rótulos não dizem qual dos citratos é.",
+      "condicoes_19_2": "331(i) e 331(iii) regulador de acidez: quantum satis; 331(iii) espessante: quantum satis",
+      "edulcorante_categorias": [],
+      "observacao": "331(ii) não conferido. Rótulos não dizem qual citrato é; a função espessante é só do 331(iii).",
       "fontes": [
         {
-          "id_fonte": "CODEX-INS",
-          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
-          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
-          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
-          "data_consulta": "2026-12-14",
-          "pagina": "CXG 36-1989, p. 14-15"
+          "id_fonte": "IN-ANVISA-211-2023",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa - IN nº 211, de 1º de março de 2023. Estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos. Texto compilado (AnvisaLegis), com alterações até a IN nº 481, de 16/12/2026. Anexo III.",
+          "link": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&num_ato=00000211&sgl_tipo=INM&sgl_orgao=DC%2FANVISA%2FMS&vlr_ano=2023&seq_ato=000&cod_modulo=134&cod_menu=1696",
+          "data_consulta": "2026-12-20",
+          "licenca": "Ato normativo oficial, sem proteção de direito autoral (Lei 9.610/1998, art. 8º, IV)",
+          "local": "Anexo III, categoria 19.2 Outras sobremesas (com ou sem gelatina, com ou sem amidos, com ou sem gelificantes)"
         }
       ],
       "curadoria": {
-        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+        "situacao_conferencia": "lido no texto compilado da IN 211/2023 (categorias 19.2 e 15.4 a 15.7) em 20/12/2026; conferir no PDF antes de usar em relatório: no texto compilado, o trecho riscado das alterações não aparece separado do texto em vigor"
       }
     },
     {
@@ -208,30 +218,27 @@
         "fosfato de sodio dibasico"
       ],
       "ins": "339ii",
-      "classes_funcionais_codex": [
-        "emulsificante",
-        "espessante",
-        "estabilizante",
-        "umectante",
+      "nome_in211": "Hidrogenofosfato de dissódio",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
         "regulador de acidez",
-        "sal emulsificante",
-        "sequestrante"
+        "espessante"
       ],
-      "nome_no_codex": "Hidrogenofosfato disódico",
-      "pagina_codex": "17",
+      "condicoes_19_2": "regulador de acidez: 2000 mg/kg, expresso como P2O5; espessante: 1500 mg/kg, somente para sobremesas lácteas, expresso como fósforo para o grupo de fosfatos (incluído pela IN 395/2025)",
+      "edulcorante_categorias": [],
       "observacao": null,
       "fontes": [
         {
-          "id_fonte": "CODEX-INS",
-          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
-          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
-          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
-          "data_consulta": "2026-12-14",
-          "pagina": "CXG 36-1989, p. 17"
+          "id_fonte": "IN-ANVISA-211-2023",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa - IN nº 211, de 1º de março de 2023. Estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos. Texto compilado (AnvisaLegis), com alterações até a IN nº 481, de 16/12/2026. Anexo III.",
+          "link": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&num_ato=00000211&sgl_tipo=INM&sgl_orgao=DC%2FANVISA%2FMS&vlr_ano=2023&seq_ato=000&cod_modulo=134&cod_menu=1696",
+          "data_consulta": "2026-12-20",
+          "licenca": "Ato normativo oficial, sem proteção de direito autoral (Lei 9.610/1998, art. 8º, IV)",
+          "local": "Anexo III, categoria 19.2 Outras sobremesas (com ou sem gelatina, com ou sem amidos, com ou sem gelificantes)"
         }
       ],
       "curadoria": {
-        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+        "situacao_conferencia": "lido no texto compilado da IN 211/2023 (categorias 19.2 e 15.4 a 15.7) em 20/12/2026; conferir no PDF antes de usar em relatório: no texto compilado, o trecho riscado das alterações não aparece separado do texto em vigor"
       }
     },
     {
@@ -243,30 +250,26 @@
         "fosfato dipotassico"
       ],
       "ins": "340ii",
-      "classes_funcionais_codex": [
-        "emulsificante",
-        "espessante",
-        "estabilizante",
-        "umectante",
-        "regulador de acidez",
-        "sal emulsificante",
-        "sequestrante"
+      "nome_in211": "Hidrogenofosfato de dipotássio",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
+        "espessante"
       ],
-      "nome_no_codex": "Hidrogenofosfato dipotásico",
-      "pagina_codex": "18",
+      "condicoes_19_2": "espessante: 1500 mg/kg, somente para sobremesas lácteas, expresso como fósforo para o grupo de fosfatos (incluído pela IN 395/2025)",
+      "edulcorante_categorias": [],
       "observacao": null,
       "fontes": [
         {
-          "id_fonte": "CODEX-INS",
-          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
-          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
-          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
-          "data_consulta": "2026-12-14",
-          "pagina": "CXG 36-1989, p. 18"
+          "id_fonte": "IN-ANVISA-211-2023",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa - IN nº 211, de 1º de março de 2023. Estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos. Texto compilado (AnvisaLegis), com alterações até a IN nº 481, de 16/12/2026. Anexo III.",
+          "link": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&num_ato=00000211&sgl_tipo=INM&sgl_orgao=DC%2FANVISA%2FMS&vlr_ano=2023&seq_ato=000&cod_modulo=134&cod_menu=1696",
+          "data_consulta": "2026-12-20",
+          "licenca": "Ato normativo oficial, sem proteção de direito autoral (Lei 9.610/1998, art. 8º, IV)",
+          "local": "Anexo III, categoria 19.2 Outras sobremesas (com ou sem gelatina, com ou sem amidos, com ou sem gelificantes)"
         }
       ],
       "curadoria": {
-        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+        "situacao_conferencia": "lido no texto compilado da IN 211/2023 (categorias 19.2 e 15.4 a 15.7) em 20/12/2026; conferir no PDF antes de usar em relatório: no texto compilado, o trecho riscado das alterações não aparece separado do texto em vigor"
       }
     },
     {
@@ -278,33 +281,28 @@
         "alginato de sodio"
       ],
       "ins": "401",
-      "classes_funcionais_codex": [
-        "gelificante",
-        "glaceante",
+      "nome_in211": "Alginato de sódio",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
         "emulsificante",
         "espessante",
-        "espumante",
-        "estabilizante",
-        "umectante",
-        "agente de corpo",
-        "sequestrante",
-        "veículo"
+        "gelificante"
       ],
-      "nome_no_codex": "Alginato de sodio",
-      "pagina_codex": "23",
+      "condicoes_19_2": "quantum satis; Alginato, carragena e gomas: não permitidos em produtos gelificados em mini-cápsulas, mini-taças ou mini-copos ingeridos de uma só vez",
+      "edulcorante_categorias": [],
       "observacao": null,
       "fontes": [
         {
-          "id_fonte": "CODEX-INS",
-          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
-          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
-          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
-          "data_consulta": "2026-12-14",
-          "pagina": "CXG 36-1989, p. 23"
+          "id_fonte": "IN-ANVISA-211-2023",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa - IN nº 211, de 1º de março de 2023. Estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos. Texto compilado (AnvisaLegis), com alterações até a IN nº 481, de 16/12/2026. Anexo III.",
+          "link": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&num_ato=00000211&sgl_tipo=INM&sgl_orgao=DC%2FANVISA%2FMS&vlr_ano=2023&seq_ato=000&cod_modulo=134&cod_menu=1696",
+          "data_consulta": "2026-12-20",
+          "licenca": "Ato normativo oficial, sem proteção de direito autoral (Lei 9.610/1998, art. 8º, IV)",
+          "local": "Anexo III, categoria 19.2 Outras sobremesas (com ou sem gelatina, com ou sem amidos, com ou sem gelificantes)"
         }
       ],
       "curadoria": {
-        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+        "situacao_conferencia": "lido no texto compilado da IN 211/2023 (categorias 19.2 e 15.4 a 15.7) em 20/12/2026; conferir no PDF antes de usar em relatório: no texto compilado, o trecho riscado das alterações não aparece separado do texto em vigor"
       }
     },
     {
@@ -317,26 +315,27 @@
         "gelana"
       ],
       "ins": "418",
-      "classes_funcionais_codex": [
-        "gelificante",
+      "nome_in211": "Goma gelana",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
         "espessante",
-        "estabilizante"
+        "gelificante"
       ],
-      "nome_no_codex": "Gelán",
-      "pagina_codex": "27",
+      "condicoes_19_2": "quantum satis; Alginato, carragena e gomas: não permitidos em produtos gelificados em mini-cápsulas, mini-taças ou mini-copos ingeridos de uma só vez",
+      "edulcorante_categorias": [],
       "observacao": null,
       "fontes": [
         {
-          "id_fonte": "CODEX-INS",
-          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
-          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
-          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
-          "data_consulta": "2026-12-14",
-          "pagina": "CXG 36-1989, p. 27"
+          "id_fonte": "IN-ANVISA-211-2023",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa - IN nº 211, de 1º de março de 2023. Estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos. Texto compilado (AnvisaLegis), com alterações até a IN nº 481, de 16/12/2026. Anexo III.",
+          "link": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&num_ato=00000211&sgl_tipo=INM&sgl_orgao=DC%2FANVISA%2FMS&vlr_ano=2023&seq_ato=000&cod_modulo=134&cod_menu=1696",
+          "data_consulta": "2026-12-20",
+          "licenca": "Ato normativo oficial, sem proteção de direito autoral (Lei 9.610/1998, art. 8º, IV)",
+          "local": "Anexo III, categoria 19.2 Outras sobremesas (com ou sem gelatina, com ou sem amidos, com ou sem gelificantes)"
         }
       ],
       "curadoria": {
-        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+        "situacao_conferencia": "lido no texto compilado da IN 211/2023 (categorias 19.2 e 15.4 a 15.7) em 20/12/2026; conferir no PDF antes de usar em relatório: no texto compilado, o trecho riscado das alterações não aparece separado do texto em vigor"
       }
     },
     {
@@ -348,24 +347,27 @@
         "polissorbato 80"
       ],
       "ins": "433",
-      "classes_funcionais_codex": [
-        "emulsificante"
+      "nome_in211": "Monooleato de polioxietileno (20) sorbitana, polisorbato 80",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
+        "emulsificante",
+        "estabilizante"
       ],
-      "nome_no_codex": "Polioxietileno (20), monooleato de sorbitán",
-      "pagina_codex": "29",
+      "condicoes_19_2": "emulsificante e estabilizante: 3000 mg/kg",
+      "edulcorante_categorias": [],
       "observacao": null,
       "fontes": [
         {
-          "id_fonte": "CODEX-INS",
-          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
-          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
-          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
-          "data_consulta": "2026-12-14",
-          "pagina": "CXG 36-1989, p. 29"
+          "id_fonte": "IN-ANVISA-211-2023",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa - IN nº 211, de 1º de março de 2023. Estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos. Texto compilado (AnvisaLegis), com alterações até a IN nº 481, de 16/12/2026. Anexo III.",
+          "link": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&num_ato=00000211&sgl_tipo=INM&sgl_orgao=DC%2FANVISA%2FMS&vlr_ano=2023&seq_ato=000&cod_modulo=134&cod_menu=1696",
+          "data_consulta": "2026-12-20",
+          "licenca": "Ato normativo oficial, sem proteção de direito autoral (Lei 9.610/1998, art. 8º, IV)",
+          "local": "Anexo III, categoria 19.2 Outras sobremesas (com ou sem gelatina, com ou sem amidos, com ou sem gelificantes)"
         }
       ],
       "curadoria": {
-        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+        "situacao_conferencia": "lido no texto compilado da IN 211/2023 (categorias 19.2 e 15.4 a 15.7) em 20/12/2026; conferir no PDF antes de usar em relatório: no texto compilado, o trecho riscado das alterações não aparece separado do texto em vigor"
       }
     },
     {
@@ -378,31 +380,28 @@
         "celulose microcristalina"
       ],
       "ins": "460i",
-      "classes_funcionais_codex": [
-        "glaceante",
-        "antiumectante",
+      "nome_in211": "Celulose microcristalina (gel de celulose)",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
         "emulsificante",
-        "espessante",
-        "espumante",
         "estabilizante",
-        "agente de corpo",
-        "veículo"
+        "antiumectante"
       ],
-      "nome_no_codex": "Celulosa microcristalina",
-      "pagina_codex": "35",
+      "condicoes_19_2": "emulsificante e estabilizante: quantum satis; antiumectante: quantum satis, somente para pós para o preparo de outras sobremesas",
+      "edulcorante_categorias": [],
       "observacao": null,
       "fontes": [
         {
-          "id_fonte": "CODEX-INS",
-          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
-          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
-          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
-          "data_consulta": "2026-12-14",
-          "pagina": "CXG 36-1989, p. 35"
+          "id_fonte": "IN-ANVISA-211-2023",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa - IN nº 211, de 1º de março de 2023. Estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos. Texto compilado (AnvisaLegis), com alterações até a IN nº 481, de 16/12/2026. Anexo III.",
+          "link": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&num_ato=00000211&sgl_tipo=INM&sgl_orgao=DC%2FANVISA%2FMS&vlr_ano=2023&seq_ato=000&cod_modulo=134&cod_menu=1696",
+          "data_consulta": "2026-12-20",
+          "licenca": "Ato normativo oficial, sem proteção de direito autoral (Lei 9.610/1998, art. 8º, IV)",
+          "local": "Anexo III, categoria 19.2 Outras sobremesas (com ou sem gelatina, com ou sem amidos, com ou sem gelificantes)"
         }
       ],
       "curadoria": {
-        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+        "situacao_conferencia": "lido no texto compilado da IN 211/2023 (categorias 19.2 e 15.4 a 15.7) em 20/12/2026; conferir no PDF antes de usar em relatório: no texto compilado, o trecho riscado das alterações não aparece separado do texto em vigor"
       }
     },
     {
@@ -418,31 +417,28 @@
         "cmc"
       ],
       "ins": "466",
-      "classes_funcionais_codex": [
-        "glaceante",
-        "agente de firmeza",
-        "gelificante",
+      "nome_in211": "Carboximetilcelulose sódica (goma de celulose)",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
         "emulsificante",
-        "estabilizante",
         "espessante",
-        "umectante",
-        "agente de corpo"
+        "estabilizante"
       ],
-      "nome_no_codex": "Carboximetilcelulosa sódica",
-      "pagina_codex": "37",
+      "condicoes_19_2": "quantum satis",
+      "edulcorante_categorias": [],
       "observacao": null,
       "fontes": [
         {
-          "id_fonte": "CODEX-INS",
-          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
-          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
-          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
-          "data_consulta": "2026-12-14",
-          "pagina": "CXG 36-1989, p. 37"
+          "id_fonte": "IN-ANVISA-211-2023",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa - IN nº 211, de 1º de março de 2023. Estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos. Texto compilado (AnvisaLegis), com alterações até a IN nº 481, de 16/12/2026. Anexo III.",
+          "link": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&num_ato=00000211&sgl_tipo=INM&sgl_orgao=DC%2FANVISA%2FMS&vlr_ano=2023&seq_ato=000&cod_modulo=134&cod_menu=1696",
+          "data_consulta": "2026-12-20",
+          "licenca": "Ato normativo oficial, sem proteção de direito autoral (Lei 9.610/1998, art. 8º, IV)",
+          "local": "Anexo III, categoria 19.2 Outras sobremesas (com ou sem gelatina, com ou sem amidos, com ou sem gelificantes)"
         }
       ],
       "curadoria": {
-        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+        "situacao_conferencia": "lido no texto compilado da IN 211/2023 (categorias 19.2 e 15.4 a 15.7) em 20/12/2026; conferir no PDF antes de usar em relatório: no texto compilado, o trecho riscado das alterações não aparece separado do texto em vigor"
       }
     },
     {
@@ -457,27 +453,26 @@
         "mono e diglicerideos de acidos graxos"
       ],
       "ins": "471",
-      "classes_funcionais_codex": [
-        "antiespumante",
-        "emulsificante",
-        "glaceante",
-        "estabilizante"
+      "nome_in211": "Mono e diglicerídeos de ácidos graxos",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
+        "emulsificante"
       ],
-      "nome_no_codex": "Mono- y di-glicéridos de ácidos grasos",
-      "pagina_codex": "37",
+      "condicoes_19_2": "emulsificante: quantum satis",
+      "edulcorante_categorias": [],
       "observacao": null,
       "fontes": [
         {
-          "id_fonte": "CODEX-INS",
-          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
-          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
-          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
-          "data_consulta": "2026-12-14",
-          "pagina": "CXG 36-1989, p. 37"
+          "id_fonte": "IN-ANVISA-211-2023",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa - IN nº 211, de 1º de março de 2023. Estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos. Texto compilado (AnvisaLegis), com alterações até a IN nº 481, de 16/12/2026. Anexo III.",
+          "link": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&num_ato=00000211&sgl_tipo=INM&sgl_orgao=DC%2FANVISA%2FMS&vlr_ano=2023&seq_ato=000&cod_modulo=134&cod_menu=1696",
+          "data_consulta": "2026-12-20",
+          "licenca": "Ato normativo oficial, sem proteção de direito autoral (Lei 9.610/1998, art. 8º, IV)",
+          "local": "Anexo III, categoria 19.2 Outras sobremesas (com ou sem gelatina, com ou sem amidos, com ou sem gelificantes)"
         }
       ],
       "curadoria": {
-        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+        "situacao_conferencia": "lido no texto compilado da IN 211/2023 (categorias 19.2 e 15.4 a 15.7) em 20/12/2026; conferir no PDF antes de usar em relatório: no texto compilado, o trecho riscado das alterações não aparece separado do texto em vigor"
       }
     },
     {
@@ -489,29 +484,27 @@
         "sulfato de calcio"
       ],
       "ins": "516",
-      "classes_funcionais_codex": [
-        "melhorador de farinha",
+      "nome_in211": "Sulfato de cálcio",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
         "agente de firmeza",
-        "corante",
-        "estabilizante",
-        "regulador de acidez",
-        "sequestrante"
+        "corante"
       ],
-      "nome_no_codex": "Sulfato de calcio",
-      "pagina_codex": "42",
+      "condicoes_19_2": "agente de firmeza: quantum satis; corante: quantum satis (incluído pela IN 369/2025)",
+      "edulcorante_categorias": [],
       "observacao": null,
       "fontes": [
         {
-          "id_fonte": "CODEX-INS",
-          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
-          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
-          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
-          "data_consulta": "2026-12-14",
-          "pagina": "CXG 36-1989, p. 42"
+          "id_fonte": "IN-ANVISA-211-2023",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa - IN nº 211, de 1º de março de 2023. Estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos. Texto compilado (AnvisaLegis), com alterações até a IN nº 481, de 16/12/2026. Anexo III.",
+          "link": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&num_ato=00000211&sgl_tipo=INM&sgl_orgao=DC%2FANVISA%2FMS&vlr_ano=2023&seq_ato=000&cod_modulo=134&cod_menu=1696",
+          "data_consulta": "2026-12-20",
+          "licenca": "Ato normativo oficial, sem proteção de direito autoral (Lei 9.610/1998, art. 8º, IV)",
+          "local": "Anexo III, categoria 19.2 Outras sobremesas (com ou sem gelatina, com ou sem amidos, com ou sem gelificantes)"
         }
       ],
       "curadoria": {
-        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+        "situacao_conferencia": "lido no texto compilado da IN 211/2023 (categorias 19.2 e 15.4 a 15.7) em 20/12/2026; conferir no PDF antes de usar em relatório: no texto compilado, o trecho riscado das alterações não aparece separado do texto em vigor"
       }
     },
     {
@@ -526,25 +519,29 @@
         "acesulfame de potassio"
       ],
       "ins": "950",
-      "classes_funcionais_codex": [
-        "realçador de sabor",
-        "edulcorante"
+      "nome_in211": "Acesulfame de potássio",
+      "situacao_19_2": "não autorizado",
+      "funcoes_19_2": [],
+      "condicoes_19_2": null,
+      "edulcorante_categorias": [
+        "15.4",
+        "15.5",
+        "15.6",
+        "15.7"
       ],
-      "nome_no_codex": "Acesulfame potásico",
-      "pagina_codex": "50",
-      "observacao": null,
+      "observacao": "Não está na categoria 19.2. Na IN 211 é edulcorante só nas categorias 15.4 a 15.7 (controle de peso, ingestão controlada ou restrição de açúcares, alegação de substituição de açúcares), com limites que variam por categoria e alegação.",
       "fontes": [
         {
-          "id_fonte": "CODEX-INS",
-          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
-          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
-          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
-          "data_consulta": "2026-12-14",
-          "pagina": "CXG 36-1989, p. 50"
+          "id_fonte": "IN-ANVISA-211-2023",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa - IN nº 211, de 1º de março de 2023. Estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos. Texto compilado (AnvisaLegis), com alterações até a IN nº 481, de 16/12/2026. Anexo III.",
+          "link": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&num_ato=00000211&sgl_tipo=INM&sgl_orgao=DC%2FANVISA%2FMS&vlr_ano=2023&seq_ato=000&cod_modulo=134&cod_menu=1696",
+          "data_consulta": "2026-12-20",
+          "licenca": "Ato normativo oficial, sem proteção de direito autoral (Lei 9.610/1998, art. 8º, IV)",
+          "local": "Anexo III, categoria 19.2 Outras sobremesas (com ou sem gelatina, com ou sem amidos, com ou sem gelificantes)"
         }
       ],
       "curadoria": {
-        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+        "situacao_conferencia": "lido no texto compilado da IN 211/2023 (categorias 19.2 e 15.4 a 15.7) em 20/12/2026; conferir no PDF antes de usar em relatório: no texto compilado, o trecho riscado das alterações não aparece separado do texto em vigor"
       }
     },
     {
@@ -555,25 +552,29 @@
         "aspartame"
       ],
       "ins": "951",
-      "classes_funcionais_codex": [
-        "realçador de sabor",
-        "edulcorante"
+      "nome_in211": "Aspartame",
+      "situacao_19_2": "não autorizado",
+      "funcoes_19_2": [],
+      "condicoes_19_2": null,
+      "edulcorante_categorias": [
+        "15.4",
+        "15.5",
+        "15.6",
+        "15.7"
       ],
-      "nome_no_codex": "Aspartamo",
-      "pagina_codex": "50",
-      "observacao": null,
+      "observacao": "Não está na categoria 19.2. Na IN 211 é edulcorante só nas categorias 15.4 a 15.7, com limites que variam por categoria e alegação. Exige a advertência \"Contém fenilalanina\" (RDC 727/2022, art. 26).",
       "fontes": [
         {
-          "id_fonte": "CODEX-INS",
-          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
-          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
-          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
-          "data_consulta": "2026-12-14",
-          "pagina": "CXG 36-1989, p. 50"
+          "id_fonte": "IN-ANVISA-211-2023",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa - IN nº 211, de 1º de março de 2023. Estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos. Texto compilado (AnvisaLegis), com alterações até a IN nº 481, de 16/12/2026. Anexo III.",
+          "link": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&num_ato=00000211&sgl_tipo=INM&sgl_orgao=DC%2FANVISA%2FMS&vlr_ano=2023&seq_ato=000&cod_modulo=134&cod_menu=1696",
+          "data_consulta": "2026-12-20",
+          "licenca": "Ato normativo oficial, sem proteção de direito autoral (Lei 9.610/1998, art. 8º, IV)",
+          "local": "Anexo III, categoria 19.2 Outras sobremesas (com ou sem gelatina, com ou sem amidos, com ou sem gelificantes)"
         }
       ],
       "curadoria": {
-        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+        "situacao_conferencia": "lido no texto compilado da IN 211/2023 (categorias 19.2 e 15.4 a 15.7) em 20/12/2026; conferir no PDF antes de usar em relatório: no texto compilado, o trecho riscado das alterações não aparece separado do texto em vigor"
       }
     },
     {
@@ -591,214 +592,239 @@
         "amido de tapioca modificado"
       ],
       "ins": "14xx",
-      "classes_funcionais_codex": [
-        "emulsificante",
-        "espessante",
-        "estabilizante"
-      ],
-      "nome_no_codex": "Lista complementaria - Almidones modificados (1400-1452)",
-      "pagina_codex": "56-58",
-      "observacao": "Classes comuns aos amidos conferidos (1404, 1412, 1414, 1420, 1422, 1440, 1442, 1450). Rótulos raramente dizem qual amido modificado é.",
+      "nome_in211": "Amidos modificados",
+      "situacao_19_2": "não consta na IN 211/2023",
+      "funcoes_19_2": [],
+      "condicoes_19_2": null,
+      "edulcorante_categorias": [],
+      "observacao": "Os amidos modificados (INS 1400 a 1452) não aparecem no Anexo III da IN 211/2023. A RDC 727/2022 (Anexo II) prevê o nome genérico \"amido modificado\" na lista de ingredientes.",
       "fontes": [
         {
-          "id_fonte": "CODEX-INS",
-          "referencia": "FAO/OMS. Codex Alimentarius. CXG 36-1989 – Nombres genéricos y Sistema Internacional de Numeración de Aditivos Alimentarios (adotado em 1989, revisado em 2008, emendado em 2018, 2019, 2021, 2023 e 2024), Seção 3.",
-          "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
-          "copia_consultada": "https://proe.info/files/docs/2508/CXG-36-1989-es.pdf",
-          "data_consulta": "2026-12-14",
-          "pagina": "CXG 36-1989, p. 56-58"
+          "id_fonte": "IN-ANVISA-211-2023",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa - IN nº 211, de 1º de março de 2023. Estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos. Texto compilado (AnvisaLegis), com alterações até a IN nº 481, de 16/12/2026. Anexo III.",
+          "link": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&num_ato=00000211&sgl_tipo=INM&sgl_orgao=DC%2FANVISA%2FMS&vlr_ano=2023&seq_ato=000&cod_modulo=134&cod_menu=1696",
+          "data_consulta": "2026-12-20",
+          "licenca": "Ato normativo oficial, sem proteção de direito autoral (Lei 9.610/1998, art. 8º, IV)",
+          "local": "Anexo III, categoria 19.2 Outras sobremesas (com ou sem gelatina, com ou sem amidos, com ou sem gelificantes)"
         }
       ],
       "curadoria": {
-        "situacao_conferencia": "classes lidas na versão em espanhol do documento; conferir a página indicada antes de usar em relatório"
+        "situacao_conferencia": "lido no texto compilado da IN 211/2023 (categorias 19.2 e 15.4 a 15.7) em 20/12/2026; conferir no PDF antes de usar em relatório: no texto compilado, o trecho riscado das alterações não aparece separado do texto em vigor"
       }
     }
   ],
-  "classes_para_ingredientes_ja_cadastrados": [
+  "funcoes_para_ingredientes_ja_cadastrados": [
     {
       "ingrediente_cadastro": "FUN-014",
       "ins": "407",
-      "classes_funcionais_codex": [
-        "glaceante",
-        "gelificante",
+      "nome_in211": "Carragena",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
         "emulsificante",
         "espessante",
-        "estabilizante",
-        "umectante",
-        "agente de corpo",
-        "veículo"
+        "gelificante"
       ],
-      "nome_no_codex": "Carragenina",
-      "pagina_codex": "25",
+      "condicoes_19_2": "quantum satis; Alginato, carragena e gomas: não permitidos em produtos gelificados em mini-cápsulas, mini-taças ou mini-copos ingeridos de uma só vez",
+      "edulcorante_categorias": [],
       "observacao": null
     },
     {
       "ingrediente_cadastro": "FUN-017",
       "ins": "410",
-      "classes_funcionais_codex": [
-        "gelificante",
+      "nome_in211": "Goma garrofina, goma caroba, goma alfarroba, goma jataí",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
         "emulsificante",
-        "espessante",
-        "estabilizante"
+        "espessante"
       ],
-      "nome_no_codex": "Goma de semillas de algarrobo",
-      "pagina_codex": "26",
+      "condicoes_19_2": "quantum satis; Alginato, carragena e gomas: não permitidos em produtos gelificados em mini-cápsulas, mini-taças ou mini-copos ingeridos de uma só vez",
+      "edulcorante_categorias": [],
       "observacao": null
     },
     {
       "ingrediente_cadastro": "FUN-015",
       "ins": "412",
-      "classes_funcionais_codex": [
+      "nome_in211": "Goma guar",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
         "emulsificante",
-        "espessante",
-        "estabilizante"
+        "espessante"
       ],
-      "nome_no_codex": "Goma guar",
-      "pagina_codex": "26",
+      "condicoes_19_2": "quantum satis; Alginato, carragena e gomas: não permitidos em produtos gelificados em mini-cápsulas, mini-taças ou mini-copos ingeridos de uma só vez",
+      "edulcorante_categorias": [],
       "observacao": null
     },
     {
       "ingrediente_cadastro": "FUN-016",
       "ins": "415",
-      "classes_funcionais_codex": [
+      "nome_in211": "Goma xantana",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
         "emulsificante",
-        "espessante",
-        "espumante",
-        "estabilizante"
+        "espessante"
       ],
-      "nome_no_codex": "Goma xantán",
-      "pagina_codex": "26",
+      "condicoes_19_2": "quantum satis; Alginato, carragena e gomas: não permitidos em produtos gelificados em mini-cápsulas, mini-taças ou mini-copos ingeridos de uma só vez",
+      "edulcorante_categorias": [],
       "observacao": null
     },
     {
       "ingrediente_cadastro": "FUN-004",
       "ins": "420",
-      "classes_funcionais_codex": [
-        "edulcorante",
+      "nome_in211": "Sorbitol [420(i)] e xarope de sorbitol [420(ii)]",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
         "espessante",
-        "estabilizante",
-        "umectante",
-        "agente de corpo",
-        "sequestrante"
+        "umectante"
       ],
-      "nome_no_codex": "420(i) Sorbitol",
-      "pagina_codex": "27",
+      "condicoes_19_2": "espessante: quantum satis; umectante: quantum satis, somente para pós para o preparo de outras sobremesas",
+      "edulcorante_categorias": [
+        "15.4",
+        "15.5",
+        "15.6",
+        "15.7"
+      ],
       "observacao": null
     },
     {
       "ingrediente_cadastro": "Gelatina em pó",
       "ins": "428",
-      "classes_funcionais_codex": [
-        "gelificante",
+      "nome_in211": "Gelatina",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
         "emulsificante",
         "espessante",
         "estabilizante",
-        "veículo"
+        "gelificante"
       ],
-      "nome_no_codex": "Gelatina",
-      "pagina_codex": "29",
+      "condicoes_19_2": "quantum satis",
+      "edulcorante_categorias": [],
       "observacao": null
     },
     {
       "ingrediente_cadastro": "FUN-013",
       "ins": "440",
-      "classes_funcionais_codex": [
-        "glaceante",
-        "gelificante",
+      "nome_in211": "Pectinas",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
         "emulsificante",
         "espessante",
-        "estabilizante"
+        "estabilizante",
+        "gelificante"
       ],
-      "nome_no_codex": "Pectinas",
-      "pagina_codex": "29",
+      "condicoes_19_2": "quantum satis",
+      "edulcorante_categorias": [],
       "observacao": null
     },
     {
       "ingrediente_cadastro": "FUN-007",
       "ins": "955",
-      "classes_funcionais_codex": [
-        "realçador de sabor",
-        "edulcorante"
+      "nome_in211": "Sucralose",
+      "situacao_19_2": "não autorizado",
+      "funcoes_19_2": [],
+      "condicoes_19_2": null,
+      "edulcorante_categorias": [
+        "15.4",
+        "15.5",
+        "15.6",
+        "15.7"
       ],
-      "nome_no_codex": "Sucralosa",
-      "pagina_codex": "50",
-      "observacao": null
+      "observacao": "Não está na categoria 19.2. Na IN 211 é edulcorante só nas categorias 15.4 a 15.7, com limites que variam por categoria e alegação."
     },
     {
       "ingrediente_cadastro": "FUN-008",
       "ins": "960a",
-      "classes_funcionais_codex": [
-        "edulcorante"
+      "nome_in211": "Glicosídeos de esteviol",
+      "situacao_19_2": "não autorizado",
+      "funcoes_19_2": [],
+      "condicoes_19_2": null,
+      "edulcorante_categorias": [
+        "15.4",
+        "15.5",
+        "15.6",
+        "15.7"
       ],
-      "nome_no_codex": "Glicósidos de esteviol de Stevia rebaudiana Bertoni",
-      "pagina_codex": "51",
-      "observacao": "A ficha FUN-008 traz INS 960, e no Codex o número é 960a."
+      "observacao": "Não está na categoria 19.2. Na IN 211 é edulcorante só nas categorias 15.4 a 15.7, com limites que variam por categoria e alegação. A ficha FUN-008 traz INS 960; a IN 211 usa 960a."
     },
     {
       "ingrediente_cadastro": "FUN-003",
       "ins": "965",
-      "classes_funcionais_codex": [
-        "edulcorante",
-        "emulsificante",
-        "espessante",
-        "estabilizante",
-        "umectante",
-        "agente de corpo"
+      "nome_in211": "Maltitol [965(i)] e xarope de maltitol [965(ii)]",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
+        "estabilizante"
       ],
-      "nome_no_codex": "Maltitoles",
-      "pagina_codex": "51",
+      "condicoes_19_2": "estabilizante: quantum satis",
+      "edulcorante_categorias": [
+        "15.4",
+        "15.5",
+        "15.6",
+        "15.7"
+      ],
       "observacao": null
     },
     {
       "ingrediente_cadastro": "FUN-005",
       "ins": "966",
-      "classes_funcionais_codex": [
-        "edulcorante",
-        "emulsificante",
+      "nome_in211": "Lactitol",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
         "espessante"
       ],
-      "nome_no_codex": "Lactitol",
-      "pagina_codex": "51",
+      "condicoes_19_2": "espessante: quantum satis",
+      "edulcorante_categorias": [
+        "15.4",
+        "15.5",
+        "15.6",
+        "15.7"
+      ],
       "observacao": null
     },
     {
       "ingrediente_cadastro": "FUN-002",
       "ins": "967",
-      "classes_funcionais_codex": [
-        "edulcorante",
-        "emulsificante",
-        "espessante",
-        "estabilizante",
+      "nome_in211": "Xilitol",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
         "umectante"
       ],
-      "nome_no_codex": "Xilitol",
-      "pagina_codex": "51",
+      "condicoes_19_2": "umectante: quantum satis, somente para pós para o preparo de outras sobremesas",
+      "edulcorante_categorias": [
+        "15.4",
+        "15.5",
+        "15.6",
+        "15.7"
+      ],
       "observacao": null
     },
     {
       "ingrediente_cadastro": "FUN-001",
       "ins": "968",
-      "classes_funcionais_codex": [
-        "realçador de sabor",
-        "edulcorante",
+      "nome_in211": "Eritritol",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
         "umectante"
       ],
-      "nome_no_codex": "Eritritol",
-      "pagina_codex": "52",
+      "condicoes_19_2": "umectante: quantum satis, somente para pós para o preparo de outras sobremesas",
+      "edulcorante_categorias": [
+        "15.4",
+        "15.5",
+        "15.6",
+        "15.7"
+      ],
       "observacao": null
     },
     {
       "ingrediente_cadastro": "FUN-009",
       "ins": "1200",
-      "classes_funcionais_codex": [
-        "glaceante",
+      "nome_in211": "Polidextroses",
+      "situacao_19_2": "autorizado",
+      "funcoes_19_2": [
         "espessante",
         "estabilizante",
-        "umectante",
-        "agente de corpo"
+        "umectante"
       ],
-      "nome_no_codex": "Polidextrosas",
-      "pagina_codex": "53",
+      "condicoes_19_2": "espessante e estabilizante: quantum satis; umectante: quantum satis, somente para pós para o preparo de outras sobremesas",
+      "edulcorante_categorias": [],
       "observacao": null
     }
   ]

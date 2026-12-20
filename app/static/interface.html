@@ -147,7 +147,7 @@
         <option value="">Todas as origens</option>
         <option value="FoodData Central">Composição (USDA)</option>
         <option value="ficha de ingrediente funcional">Fichas funcionais</option>
-        <option value="aditivo (INS, Codex Alimentarius)">Aditivos (INS)</option>
+        <option value="aditivo (INS, IN Anvisa 211/2023)">Aditivos (INS)</option>
       </select>
       <select id="ing-funcao" aria-label="Função"><option value="">Qualquer função</option></select>
       <select id="ing-categoria" aria-label="Categoria"><option value="">Todas as categorias</option></select>
@@ -214,7 +214,7 @@
 
   <section id="aba-funcoes" hidden>
     <p class="ajuda">Para que servem os ingredientes: espessante, adoçante, prebiótico… A função vem da
-      ficha, do Codex Alimentarius (pelo número INS) ou de como os autores do artigo descreveram.
+      ficha, da IN Anvisa 211/2023 (pelo número INS) ou de como os autores do artigo descreveram.
       Clique numa função para ver os ingredientes e as formulações.</p>
     <p class="aviso">Função é o uso descrito pela fonte e não comprova efeito no produto. Nos rótulos, quer
       dizer que o produto tem um ingrediente com essa função, não para que o fabricante o usou.</p>
@@ -250,8 +250,8 @@
 <script>
 "use strict";
 const DADOS = { geral: null, ingredientes: [], formulacoes: [], aditivos: null, funcoes: [], qualidade: null };
-const ORIGEM_ADITIVO = "aditivo (INS, Codex Alimentarius)";
-const ORIGEM_CURTA = { "ficha de ingrediente funcional": "ficha", "Codex Alimentarius (classe funcional do INS)": "Codex",
+const ORIGEM_ADITIVO = "aditivo (INS, IN Anvisa 211/2023)";
+const ORIGEM_CURTA = { "ficha de ingrediente funcional": "ficha", "IN Anvisa 211/2023 (função autorizada)": "Anvisa",
                        "artigo científico (como os autores descreveram)": "artigo" };
 
 // ---------- utilidades
@@ -409,7 +409,7 @@ function cartaoIngrediente(i) {
   const sub = aditivo ? (i.funcoes || []).map(f => f.funcao).join(", ")
             : ficha ? (i.descricao_uso || "") : (i.descricao_original || "");
   const conj = (i.fontes || []).map(f => f.conjunto).filter(Boolean).join(" + ");
-  const selo = aditivo ? `<span class="etq ambar">Codex</span>`
+  const selo = aditivo ? `<span class="etq ambar">${esc(i.situacao_19_2 === "autorizado" ? "IN 211 · sobremesas" : i.situacao_19_2 || "IN 211")}</span>`
              : ficha ? `<span class="etq ambar">ficha funcional</span>`
              : `<span class="etq azul">USDA · ${esc(conj)}</span>`;
   return `<button class="cartao" data-id="${esc(i.id)}">
@@ -428,13 +428,14 @@ function blocoFuncoes(i) {
       const dica = [x.referencia, x.doi && x.doi.length ? "DOI " + x.doi.join(", ") : "",
                     x.formulacoes ? x.formulacoes.length + " formulação(ões)" : "",
                     "texto: " + [].concat(x.texto_original).join(" | ")].filter(Boolean).join(" · ");
-      return `<span class="etq ${curta === "artigo" ? "" : curta === "Codex" ? "azul" : "ambar"}" title="${esc(dica)}">${esc(curta)}</span>`;
+      return `<span class="etq ${curta === "artigo" ? "" : curta === "Anvisa" ? "azul" : "ambar"}" title="${esc(dica)}">${esc(curta)}</span>`;
     }).join("");
     return `<tr><th>${esc(f.funcao)}</th><td><div class="fontes-funcao">${fontes}</div></td></tr>`;
   }).join("");
   return `<h4>Funções (e quem diz)</h4><table class="tabela-funcoes">${linhas}</table>
-    <p class="ajuda" style="margin-top:6px">Passe o mouse sobre a etiqueta para ver a referência. "Codex" é o uso
-      possível do aditivo; "artigo" é como os autores descreveram o uso naquela formulação.</p>`;
+    <p class="ajuda" style="margin-top:6px">Passe o mouse sobre a etiqueta para ver a referência. "Anvisa" é a função
+      autorizada pela IN 211/2023 para sobremesas (categoria 19.2) ou, no caso dos edulcorantes, para as categorias
+      15.4 a 15.7; "artigo" é como os autores descreveram o uso naquela formulação.</p>`;
 }
 function filtrarIngredientes() {
   const busca = $("ing-busca").value.trim(), origem = $("ing-origem").value, cat = $("ing-categoria").value;
@@ -501,13 +502,17 @@ function detalheFicha(i) {
 }
 function detalheAditivo(i) {
   abrir(i.nome,
-    `<span class="etq">aditivo</span><span class="etq">INS ${esc(i.ins)}</span><span class="etq ambar">Codex Alimentarius</span>`,
-    `<p class="aviso">As funções do Codex são os usos possíveis do aditivo. Não dizem para que ele foi usado num
-       produto, nem se é permitido no Brasil naquela categoria de alimento (IN Anvisa 211/2023, a conferir).</p>
+    `<span class="etq">aditivo</span><span class="etq">INS ${esc(i.ins)}</span><span class="etq ambar">IN Anvisa 211/2023</span>`,
+    `<p class="aviso">Funções, limites e notas da IN Anvisa 211/2023 (Anexo III) para a categoria 19.2, "outras
+       sobremesas", onde entram as sobremesas lácteas. Dizem o que é permitido no Brasil, não para que o aditivo
+       foi usado num produto.</p>
      <table>
-       <tr><th>Nome no Codex</th><td>${esc(i.nome_no_codex)}</td></tr>
+       <tr><th>Nome na IN 211</th><td>${esc(i.nome_in211 || "—")}</td></tr>
+       <tr><th>Em sobremesas (19.2)</th><td>${esc(i.situacao_19_2 || "—")}</td></tr>
+       <tr><th>Funções autorizadas</th><td>${esc((i.funcoes_19_2 || []).join(", ") || "—")}</td></tr>
+       <tr><th>Limites e notas</th><td>${esc(i.condicoes_19_2 || "—")}</td></tr>
+       ${(i.edulcorante_categorias || []).length ? `<tr><th>Edulcorante em</th><td>categorias ${esc(i.edulcorante_categorias.join(", "))}</td></tr>` : ""}
        <tr><th>Outros nomes</th><td>${esc((i.sinonimos || []).join(", ") || "—")}</td></tr>
-       <tr><th>Página do documento</th><td>CXG 36-1989, p. ${esc(i.pagina_codex)}</td></tr>
        ${i.observacao ? `<tr><th>Observação</th><td>${esc(i.observacao)}</td></tr>` : ""}
        <tr><th>Conferência</th><td>${esc((i.curadoria || {}).situacao_conferencia || "—")}</td></tr>
      </table>${blocoRestricoesIng(i)}${blocoFuncoes(i)}${blocoFontes(i.fontes)}`);
@@ -618,7 +623,7 @@ async function detalheFuncao(nome) {
   const ings = j.ingredientes.map(i => `<tr><th><button class="botao-link" data-id="${esc(i.id)}">${esc(i.nome)}</button></th>
       <td><div class="fontes-funcao">${i.fontes_da_funcao.map(x => {
         const curta = ORIGEM_CURTA[x.origem] || x.origem;
-        return `<span class="etq ${curta === "artigo" ? "" : curta === "Codex" ? "azul" : "ambar"}" title="${esc(x.referencia || (x.doi || []).join(", "))}">${esc(curta)}</span>`;
+        return `<span class="etq ${curta === "artigo" ? "" : curta === "Anvisa" ? "azul" : "ambar"}" title="${esc(x.referencia || (x.doi || []).join(", "))}">${esc(curta)}</span>`;
       }).join("")}</div></td></tr>`).join("");
   const artigos = j.formulacoes.lista.filter(f => f.como_se_sabe.includes("descrita no artigo"));
   abrir(j.funcao,
@@ -723,12 +728,12 @@ function mostrarSobre() {
         Agricultura dos EUA), dados de domínio público. Atualizado em ${data(fdc.gerado_em)}.</li>
       <li><b>${fun.total ?? "—"} fichas de ingredientes funcionais</b> (adoçantes, fibras, gomas), montadas pela equipe
         com legislação brasileira e literatura. Atualizado em ${data(fun.gerado_em)}.</li>
-      <li><b>${(ing.aditivos_ins || {}).total ?? "—"} aditivos identificados pelo número INS</b>, com as classes
-        funcionais do Codex Alimentarius (CXG 36-1989). Atualizado em ${data((ing.aditivos_ins || {}).gerado_em)}.</li>
+      <li><b>${(ing.aditivos_ins || {}).total ?? "—"} aditivos identificados pelo número INS</b>, com as funções,
+        limites e notas da IN Anvisa 211/2023 para sobremesas (categoria 19.2). Atualizado em ${data((ing.aditivos_ins || {}).gerado_em)}.</li>
     </ul>
     <h3>Funções dos ingredientes</h3>
-    <p>Cada ingrediente mostra suas funções e quem as descreve: a ficha da equipe, o Codex Alimentarius (uso possível
-      do aditivo) ou os autores do artigo (uso naquela formulação). Os nomes foram padronizados ("dulçor" e
+    <p>Cada ingrediente mostra suas funções e quem as descreve: a ficha da equipe, a IN Anvisa 211/2023 (função
+      autorizada para o aditivo) ou os autores do artigo (uso naquela formulação). Os nomes foram padronizados ("dulçor" e
       "edulcorante" viram "adoçante"), e o texto original fica guardado.</p>
     <h3>Formulações</h3>
     <ul>${Object.entries(form.por_origem_e_nivel_de_detalhe || {}).map(([k, v]) => `<li>${esc(k)}: <b>${v}</b></li>`).join("")}</ul>

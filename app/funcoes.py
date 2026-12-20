@@ -1,9 +1,10 @@
 """Funções dos ingredientes (espessante, adoçante, prebiótico...), reunidas de três fontes.
 
 1. Fichas de ingredientes funcionais: coluna funcao_tecnologica (planilha das colegas).
-2. Codex Alimentarius: classes funcionais do aditivo pelo número INS (CXG 36-1989), vindas de
-   data/ingredientes/aditivos_ins.csv. Para os aditivos ADI-xxx e para as fichas ou
-   ingredientes do FDC indicados na coluna ingrediente_cadastro.
+2. IN Anvisa nº 211/2023: funções autorizadas para o aditivo (pelo número INS) na categoria
+   19.2 "Outras sobremesas", onde entram as sobremesas lácteas, e a função edulcorante nas
+   categorias 15.4 a 15.7, vindas de data/ingredientes/aditivos_ins.csv. Para os aditivos
+   ADI-xxx e para as fichas ou ingredientes do FDC indicados na coluna ingrediente_cadastro.
 3. Artigos científicos: coluna funcao_no_produto da aba ingredientes, como os autores
    descreveram, ligada ao ingrediente cadastrado pela ligação de ingredientes. Linhas com
    quantidade 0 (ingrediente não usado naquela formulação) não contam.
@@ -24,7 +25,7 @@ from app.config import ARQUIVO_VOCABULARIO_FUNCOES
 from app.dados import DADOS_ADI, FORMULACOES, FUNCIONAIS, INGREDIENTES, simplificar
 
 ORIGEM_FICHA = "ficha de ingrediente funcional"
-ORIGEM_CODEX = "Codex Alimentarius (classe funcional do INS)"
+ORIGEM_IN211 = "IN Anvisa 211/2023 (função autorizada)"
 ORIGEM_ARTIGO = "artigo científico (como os autores descreveram)"
 
 COMO_ARTIGO = "descrita no artigo"
@@ -110,21 +111,30 @@ for ficha in FUNCIONAIS:
                 "referencia": f"ficha {ficha['id']}",
                 "situacao": (ficha.get("curadoria") or {}).get("situacao_conferencia")})
 
-_codex = ([(a["id"], a) for a in DADOS_ADI.get("aditivos", [])]
+_in211 = ([(a["id"], a) for a in DADOS_ADI.get("aditivos", [])]
           + [(a["ingrediente_cadastro"], a)
-             for a in DADOS_ADI.get("classes_para_ingredientes_ja_cadastrados", [])])
-for destino, aditivo in _codex:
+             for a in DADOS_ADI.get("funcoes_para_ingredientes_ja_cadastrados", [])])
+for destino, aditivo in _in211:
     id_ing = destino if destino in POR_ID else _ID_POR_NOME.get(_norm(destino))
     if not id_ing:
         NAO_PADRONIZADOS[f"INS {aditivo['ins']}: '{destino}' não está no cadastro"].add(
             "aditivos_ins.csv")
         continue
     ID_POR_INS[_ins(aditivo["ins"])] = id_ing
-    for classe in aditivo.get("classes_funcionais_codex", []):
+    for classe in aditivo.get("funcoes_19_2", []):
         for funcao in padronizar(classe, f"INS {aditivo['ins']}"):
             _evidencia(id_ing, funcao, {
-                "origem": ORIGEM_CODEX, "texto_original": classe,
-                "referencia": f"INS {aditivo['ins']} – CXG 36-1989, p. {aditivo['pagina_codex']}"})
+                "origem": ORIGEM_IN211, "texto_original": classe,
+                "referencia": f"INS {aditivo['ins']} – IN 211/2023, Anexo III, categoria 19.2",
+                "condicoes": aditivo.get("condicoes_19_2")})
+    if aditivo.get("edulcorante_categorias"):
+        cats = ", ".join(aditivo["edulcorante_categorias"])
+        for funcao in padronizar("edulcorante", f"INS {aditivo['ins']}"):
+            _evidencia(id_ing, funcao, {
+                "origem": ORIGEM_IN211, "texto_original": "edulcorante",
+                "referencia": f"INS {aditivo['ins']} – IN 211/2023, Anexo III, categorias {cats} "
+                              "(não na 19.2)",
+                "condicoes": "somente em alimentos das categorias " + cats})
 
 
 def _usado(linha):

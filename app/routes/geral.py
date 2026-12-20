@@ -26,7 +26,7 @@ def inicio():
                 "observacao": DADOS_FUN.get("observacao"),
             },
             "aditivos_ins": {
-                "fonte": "Codex Alimentarius, CXG 36-1989 (classes funcionais pelo número INS)",
+                "fonte": "IN Anvisa nº 211/2023, Anexo III: funções autorizadas na categoria 19.2 (outras sobremesas) e edulcorantes nas categorias 15.4 a 15.7",
                 "total": len(ADITIVOS_INS),
                 "gerado_em": DADOS_ADI.get("gerado_em"),
                 "observacao": DADOS_ADI.get("observacao"),

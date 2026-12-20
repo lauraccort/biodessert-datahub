@@ -28,7 +28,7 @@ app = FastAPI(
     description="Ingredientes básicos (FoodData Central) e formulações de produtos comerciais "
                 "(Open Food Facts e FDC Branded) e de artigos científicos, com a fonte e o nível "
                 "de detalhe da composição de cada registro. Funções dos ingredientes (fichas, "
-                "Codex e artigos) e relatório de qualidade dos dados.",
+                "IN Anvisa 211/2023 e artigos) e relatório de qualidade dos dados.",
     version="0.5",
 )
 

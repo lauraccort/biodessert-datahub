@@ -8,7 +8,7 @@
   },
   "ligacao_ingredientes": "ingrediente_id e ligacao indicam o ingrediente cadastrado (FDC ou ficha funcional) que corresponde ao texto, pela lista data/ingredientes/sinonimos.csv. Termos genéricos (ex.: leite, cream) não são ligados de propósito. Ligação feita pelo nome não garante a mesma composição (ex.: cacau alcalino x cacau natural).",
   "observacao": "Percentuais estimados pelo Open Food Facts são cálculos da plataforma e não contam como quantidade. Culturas citadas em rótulos não comprovam efeito probiótico. tipo_produto segue as categorias da legislação brasileira de produtos lácteos; base_legal indica a norma da categoria, mas o DataHub não verifica se o produto a cumpre, e origem_classificacao diz de onde veio a categoria (nos produtos estrangeiros, é só uma equivalência aproximada).",
-  "gerado_em": "2026-12-17",
+  "gerado_em": "2026-12-20",
   "total": 753,
   "resumo": {
     "Open Food Facts | sem lista de ingredientes": 357,

@@ -58,9 +58,9 @@ FUNCIONAIS = {
 }
 ADITIVOS = {
     "gerado_em": "2026-01-01", "aditivos": [],
-    "classes_para_ingredientes_ja_cadastrados": [{
-        "ingrediente_cadastro": "FUN-001", "ins": "960a", "pagina_codex": "51",
-        "classes_funcionais_codex": ["edulcorante"]}],
+    "funcoes_para_ingredientes_ja_cadastrados": [{
+        "ingrediente_cadastro": "FUN-001", "ins": "960a", "situacao_19_2": "não autorizado",
+        "funcoes_19_2": [], "edulcorante_categorias": ["15.4", "15.5", "15.6", "15.7"]}],
 }
 (PASTA / "aditivos.json").write_text(json.dumps(ADITIVOS), encoding="utf-8")
 os.environ["BIODESSERT_B_ADITIVOS"] = str(PASTA / "aditivos.json")
@@ -162,7 +162,7 @@ class TestAPI(unittest.TestCase):
     # ------------------------------------------------------------ funções e qualidade
     def test_funcoes(self):
         nomes = [f["funcao"] for f in cliente.get("/funcoes").json()["funcoes"]]
-        self.assertIn("adoçante", nomes)   # classe do Codex anexada à ficha FUN-001
+        self.assertIn("adoçante", nomes)   # edulcorante da IN 211 (categorias 15.x) anexado à ficha FUN-001
         self.assertIn("prebiótico", nomes)  # descrita no artigo FORM-ART-X
         j = cliente.get("/funcoes/dulçor").json()  # termo da fonte vira a função padrão
         self.assertEqual(j["funcao"], "adoçante")
