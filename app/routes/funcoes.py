@@ -11,7 +11,7 @@ from app.funcoes import (COMO_ARTIGO, FORMULACOES_POR_FUNCAO, FUNCOES, NOTAS, PO
 router = APIRouter(prefix="/funcoes", tags=["Funções dos ingredientes"])
 
 FORM_POR_ID = {f["id"]: f for f in FORMULACOES}
-AVISO = ("Função é o uso descrito pela fonte (ficha, Codex ou autores do artigo). Não comprova "
+AVISO = ("Função é o uso descrito pela fonte (ficha, IN Anvisa 211/2023 ou autores do artigo). Não comprova "
          "efeito no produto. Em rótulos, a função vem do ingrediente ligado ou do código INS: "
          "diz que o produto tem um ingrediente com essa função, não para que o fabricante o usou.")
 

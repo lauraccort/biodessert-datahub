@@ -26,7 +26,7 @@ DADOS_ADI, ADITIVOS_INS = carregar(ARQUIVO_ADITIVOS, "aditivos")
 # O campo "origem" diz de onde veio cada um.
 ORIGEM_FDC = "FoodData Central"
 ORIGEM_FICHA = "ficha de ingrediente funcional"
-ORIGEM_ADITIVO = "aditivo (INS, Codex Alimentarius)"
+ORIGEM_ADITIVO = "aditivo (INS, IN Anvisa 211/2023)"
 INGREDIENTES = ([dict(i, origem=ORIGEM_FDC) for i in INGREDIENTES_FDC]
                 + [dict(i, origem=ORIGEM_FICHA) for i in FUNCIONAIS]
                 + [dict(i, origem=ORIGEM_ADITIVO) for i in ADITIVOS_INS])

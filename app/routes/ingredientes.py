@@ -19,7 +19,7 @@ def listar_ingredientes(
     origem: str | None = Query(None, description="FoodData Central, ficha de ingrediente "
                                                  "funcional ou aditivo (basta parte: fdc, ficha, "
                                                  "aditivo)"),
-    funcao: str | None = Query(None, description="Função em alguma fonte (ficha, Codex ou "
+    funcao: str | None = Query(None, description="Função em alguma fonte (ficha, IN 211/2023 ou "
                                                  "artigo). Ex.: espessante, adoçante, prebiótico"),
     componente: str | None = Query(None, description="Mostrar só os componentes que contêm "
                                                      "este texto. Ex.: calcium, vitamin c"),

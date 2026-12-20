@@ -89,3 +89,29 @@ class TestQualidadeArtigo(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestAditivosIN211(unittest.TestCase):
+    """A lista de aditivos segue a IN Anvisa 211/2023 (categoria 19.2), não o Codex."""
+
+    def setUp(self):
+        import csv
+        caminho = Path(__file__).resolve().parent.parent / "data" / "ingredientes" / "aditivos_ins.csv"
+        with open(caminho, encoding="utf-8-sig", newline="") as f:
+            self.linhas = {l["ins"]: l for l in csv.DictReader(f, delimiter=";")}
+
+    def test_sem_colunas_do_codex(self):
+        colunas = next(iter(self.linhas.values())).keys()
+        self.assertNotIn("nome_no_codex", colunas)
+        self.assertIn("situacao_19_2", colunas)
+
+    def test_edulcorantes_nao_autorizados_em_sobremesas(self):
+        for ins in ("950", "951", "955", "960a"):
+            self.assertEqual(self.linhas[ins]["situacao_19_2"], "não autorizado")
+            self.assertEqual(self.linhas[ins]["funcoes_19_2"], "")
+            self.assertIn("15.7", self.linhas[ins]["edulcorante_categorias"])
+
+    def test_autorizado_tem_funcao(self):
+        for ins, l in self.linhas.items():
+            if l["situacao_19_2"] == "autorizado":
+                self.assertTrue(l["funcoes_19_2"], ins)
