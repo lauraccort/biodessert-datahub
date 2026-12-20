@@ -48,14 +48,13 @@ datahub/                    Explorador de APIs e Integrador das 3 Frentes (TypeS
     services/               httpProxy.ts (proxy anti-CORS) e aiReader.ts (leitor técnico Gemini / fallback local)
   public/                   SPA web (index.html, app.js, styles.css) com painel das 3 frentes e histórico
 
-scripts/                    Pipeline de dados da Frente B (extrair -> estruturar -> analisar)
-  extracao/                 fdc.py (USDA), off.py (API OFF), off_dump.py (dump completo OFF) e foodb.py (FooDB)
+scripts/                    Pipeline de dados da Frente B (extrair -> estruturar)
+  extracao/                 fdc.py (USDA), off.py (API OFF), e off_dump.py (dump completo OFF)
   gerar_json/               ingredientes_fdc.py, ingredientes_funcionais.py, aditivos_ins.py,
                             restricoes.py, ligacao_ingredientes.py e formulacoes.py
-  analises/                 comparacao_fdc_foodb.py (compara origem dos valores entre FooDB e FDC)
 
 data/                       Bases brutas, planilhas de curadoria e JSONs processados (Frente B)
-  raw/                      saídas brutas das extrações (fdc/, off/, foodb/)
+  raw/                      saídas brutas das extrações (fdc/, off/)
   artigos/                  modelo_formulacoes_artigos.xlsx e formulacoes_artigos.xlsx (18 formulações de artigos)
   funcionais/               fichas_ingredientes_funcionais.xlsx (polióis, edulcorantes, fibras e gomas)
   ingredientes/             CSVs curados (;): sinonimos.csv, aditivos_ins.csv, funcoes.csv, regras_restricoes.csv,
@@ -220,11 +219,6 @@ python scripts/extracao/off.py
   ```powershell
   python scripts/extracao/off_dump.py
   ```
-- **FooDB e comparação FDC x FooDB (opcional):** baixe o pacote CSV (`.tar.gz`) em `https://foodb.ca/downloads`, salve em `data/raw/foodb/` e execute:
-  ```powershell
-  python scripts/extracao/foodb.py
-  python scripts/analises/comparacao_fdc_foodb.py
-  ```
 
 ### 2. Gerar os JSONs processados (`data/processed/`)
 
@@ -366,7 +360,6 @@ npm run typecheck
 |---|---|---|
 | **FoodData Central (USDA)** | Domínio público (CC0) | Citar `"FoodData Central (USDA)"` |
 | **Open Food Facts** | Open Database License (ODbL) | Citar `"Open Food Facts contributors"`; bases derivadas publicadas devem manter a mesma licença |
-| **FooDB** | Uso acadêmico livre; uso comercial exige permissão dos autores | Dados brutos do FooDB não são distribuídos neste repositório |
 | **MediaDive (DSMZ) & ProbioMinDB (NSYSU)** | Bases públicas científicas consultadas sob demanda (Frente A) | Consultadas em tempo real pelo proxy do Workbench |
 | **IN Anvisa 211/2023, RDC Anvisa 727/2022, RDC 713/2022, Lei 10.674/2003, Decreto 4.680/2003 e normas MAPA** | Atos oficiais públicos, sem direito autoral (Lei 9.610/1998, art. 8º, IV) | Funções e limites dos aditivos, critérios de classificação láctea e restrições alimentares |
 
