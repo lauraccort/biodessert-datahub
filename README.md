@@ -6,6 +6,8 @@ O repositório reúne:
 1. **Motor de Dados e API da Frente B (`app/`, `scripts/`, `data/` — Python / FastAPI):** extrai dados de bases públicas e planilhas curadas, estrutura-os em JSON preservando a fonte de cada informação, calcula funções tecnológicas, restrições alimentares e indicadores de qualidade, e disponibiliza tudo via API REST e interface de apresentação.
 2. **DataHub API Workbench (`datahub/` — TypeScript / Node.js / Express + Gemini AI):** ambiente web modular que integra as **3 Frentes do projeto (A, B e C)**, permitindo executar requisições HTTP via proxy local (sem bloqueio de CORS) e utilizar a **Gemini AI (`@google/genai`)** estritamente como leitora técnica individual de cada resposta retornada.
 
+> **Documentação consolidada de governança:** [stack, proposta Docker, dicionário de dados, fontes/licenças, validação científica, duplicidades e privacidade da IA](docs/governanca_dados_stack.md). A proposta de stack/Docker ainda aguarda aprovação formal da equipe.
+
 ---
 
 ## Visão Geral das 3 Frentes e Integração
@@ -14,9 +16,13 @@ A integração das frentes fica centralizada em `datahub/src/frentes/`, onde cad
 
 | Frente | Domínio | Status Atual no Repositório | Implementação |
 |---|---|---|---|
-| **Frente A** | **Microbiologia e Probióticos** — Cepas probióticas, meios de cultivo, soluções, ingredientes de cultivo e segurança genômica | **Funcional via APIs externas conectadas** (11 endpoints anexados no Workbench: **10** da API REST do *MediaDive / DSMZ* e **1** do portal *ProbioMinDB / NSYSU*) | `datahub/src/frentes/frenteA.ts` |
-| **Frente B** | **Ingredientes e Formulações** — Composição nutricional, ingredientes funcionais, aditivos INS, funções tecnológicas, formulações, qualidade e restrições alimentares | **API própria 100% funcional no repositório** (FastAPI em Python na porta `8000`, com **159 ingredientes**, **753 formulações**, **36 funções padronizadas**, **14 rotas** e interface em `/interface`) | `app/`, `scripts/`, `data/` e `datahub/src/frentes/frenteB.ts` |
-| **Frente C** | **Consumo e Mercado** — Preferências de consumidores, aceitação sensorial, comportamento alimentar, produtos de mercado e fontes científicas | **Estrutura modular pronta no Workbench**, aguardando anexação dos endpoints/URL da API da Frente C (já aceita requisições avulsas e atalhos locais) | `datahub/src/frentes/frenteC.ts` |
+| **Frente A** | **Microbiologia e Probióticos** — Cepas probióticas, meios de cultivo, soluções, ingredientes de cultivo e segurança genômica | **22 entradas no catálogo do Workbench:** 10 endpoints MediaDive, 1 portal ProbioMinDB e 11 consultas NCBI Datasets v2. A consulta do portal ProbioMinDB retorna uma página HTML; respostas e disponibilidade externas não são snapshots validados. | `datahub/src/frentes/frenteA.ts`, `datahub/src/frentes/catalogoNcbi.ts` |
+| **Frente B** | **Ingredientes e Formulações** — Composição nutricional, ingredientes funcionais, aditivos INS, funções tecnológicas, formulações, qualidade e restrições alimentares | **API própria implementada no repositório** (FastAPI em Python, rotas de dados/qualidade e interface em `/interface`). Totais dependem dos JSONs processados presentes e não representam assinatura científica. | `app/`, `scripts/`, `data/` e `datahub/src/frentes/frenteB.ts` |
+| **Frente C** | **Consumo e Mercado** — Preferências de consumidores, aceitação sensorial, comportamento alimentar, produtos de mercado e fontes científicas | **Catálogo de contratos no Workbench**, com serviço de dados apontado para `127.0.0.1:8007`; a implementação e as bases desse serviço não estão neste checkout e não são homologadas por este catálogo. | `datahub/src/frentes/frenteC.ts`, `datahub/src/frentes/catalogoC.ts` |
+
+**Papel recomendado das stacks (aprovação pendente):** Node.js/TypeScript como Workbench e camada central de integração; FastAPI como API de dados da Frente B. Não há registro de homologação formal nem configuração Docker no repositório. Ver [documentação consolidada](docs/governanca_dados_stack.md).
+
+Os quantitativos apresentados nas seções abaixo descrevem snapshots dos arquivos processados deste checkout. Consulte o campo `gerado_em` e as fontes de cada registro; totais podem mudar após nova extração e não equivalem a validação ou assinatura da equipe.
 
 ### Como funciona o Workbench e o Leitor Individual por IA (`datahub/`)
 - **Proxy HTTP (`src/services/httpProxy.ts`):** executa as chamadas HTTP pelo servidor Node.js em nome da interface web, evitando restrições de CORS do navegador e capturando status, headers, tempo de resposta, tamanho e JSON bruto.
@@ -169,7 +175,7 @@ npm run dev
 |---|---|
 | `GET /api/health` | Status do Workbench, modo do leitor de IA (`gemini_ai` ou `local_inspector`) e contagem de endpoints por frente |
 | `GET /api/frentes` | Lista as definições completas das 3 Frentes (`frente_a`, `frente_b`, `frente_c`) e seus endpoints anexados |
-| `GET /api/frentes/frente-a/info` e `/endpoints` | Informações e catálogo dos 11 endpoints anexados à Frente A (*MediaDive DSMZ* e *ProbioMinDB*) |
+| `GET /api/frentes/frente-a/info` e `/endpoints` | Informações e catálogo das 22 entradas da Frente A (*MediaDive DSMZ*, portal *ProbioMinDB* e NCBI Datasets v2) |
 | `GET /api/frentes/frente-b/info` e `/endpoints` | Informações e catálogo anexado ao módulo da Frente B |
 | `GET /api/frentes/frente-c/info` e `/endpoints` | Informações e catálogo anexado ao módulo da Frente C |
 | `POST /api/proxy/request` | Executa uma requisição HTTP externa ou local via backend (sem bloqueio de CORS) e retorna metadados + payload bruto |
@@ -185,6 +191,7 @@ npm run dev
   - `GET https://mediadive.dsmz.de/rest/solutions` e `/rest/solution/:id` (soluções químicas/estoque)
   - `GET https://mediadive.dsmz.de/rest/ingredients` e `/rest/ingredient/:id` (ingredientes de cultivo e propriedades)
   - `GET https://mediadive.dsmz.de/rest/strain/:type/:identifier` (dados de cultivo por coleção e identificador, ex.: `dsm` / `1030`)
+- **NCBI Datasets v2** (`datahub/src/frentes/catalogoNcbi.ts`): 11 consultas GET para versão da API, relatórios/prévias de genomas, genes, taxonomia, BioSample, vírus e organelas. `NCBI_API_KEY` é opcional e deve ser configurada somente no ambiente do servidor; veja `datahub/.env.example`.
 
 ---
 

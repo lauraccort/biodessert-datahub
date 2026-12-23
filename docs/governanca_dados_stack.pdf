@@ -1,0 +1,876 @@
+%PDF-1.4
+%BioDessert
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 13460 >>
+stream
+BT /F2 7.20 Tf 0.282 0.396 0.506 rg 1 0 0 1 42.00 810.69 Tm (BIODESSERT DATAHUB  |  GOVERNANCA E VALIDACAO) Tj ET
+q 0.843 0.871 0.906 RG 0.60 w 42.00 798.89 m 553.28 798.89 l S Q
+BT /F2 19.00 Tf 0.090 0.196 0.302 rg 1 0 0 1 42.00 748.89 Tm (Governan\347a de dados, homologa\347\343o da stack e Docker) Tj ET
+q 0.722 0.784 0.847 RG 0.65 w 42.00 742.89 m 553.28 742.89 l S Q
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 727.49 Tm (Estado deste documento: invent\341rio t\351cnico do reposit\363rio e proposta de homologa\347\343o. Aprova\347\343o formal: pendente. O reposit\363rio n\343o cont\351m) Tj ET
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 716.29 Tm (ata, respons\341vel aprovador ou registro de assinatura para a stack nem para a valida\347\343o cient\355fica das bases.) Tj ET
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 701.09 Tm (Este documento separa evid\352ncia que pode ser verificada no c\363digo/arquivos de decis\365es que precisam ser confirmadas pela equipe. N\372meros) Tj ET
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 689.89 Tm (em relat\363rios de execu\347\343o e testes s\343o snapshots ou fixtures; n\343o substituem valida\347\343o atual nem assinatura.) Tj ET
+BT /F2 13.00 Tf 0.090 0.196 0.302 rg 1 0 0 1 42.00 665.09 Tm (1. Stack central: situa\347\343o e proposta) Tj ET
+q 0.722 0.784 0.847 RG 0.65 w 42.00 661.09 m 553.28 661.09 l S Q
+BT /F2 10.00 Tf 0.090 0.196 0.302 rg 1 0 0 1 42.00 639.09 Tm (O que est\341 implementado) Tj ET
+q 0.722 0.784 0.847 RG 0.65 w 42.00 636.09 m 553.28 636.09 l S Q
+q 0.141 0.278 0.388 rg 42.00 612.09 511.28 17.00 re f Q
+BT /F2 7.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 46.50 618.59 Tm (Componente) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 150.00 629.09 m 150.00 612.09 l S Q
+BT /F2 7.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 154.50 618.59 Tm (Implementa\347\343o no reposit\363rio) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 338.00 629.09 m 338.00 612.09 l S Q
+BT /F2 7.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 342.50 618.59 Tm (Papel atual) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 612.09 m 553.28 612.09 l S Q
+q 1.000 1.000 1.000 rg 42.00 578.99 511.28 33.10 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 601.59 Tm (Workbench/integra\347\343o central) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 150.00 612.09 m 150.00 578.99 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 601.59 Tm (TypeScript, Node.js, Express \050datahub/\051) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 338.00 612.09 m 338.00 578.99 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 601.59 Tm (Serve a interface das tr\352s frentes, cat\341logo/registro de frentes,) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 592.89 Tm (proxy HTTP e leitor opcional de uma resposta com Gemini. Porta) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 584.19 Tm (padr\343o 3000.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 578.99 m 553.28 578.99 l S Q
+q 0.949 0.965 0.980 rg 42.00 554.59 511.28 24.40 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 568.49 Tm (API de dados da Frente B) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 150.00 578.99 m 150.00 554.59 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 568.49 Tm (Python, FastAPI \050app/\051) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 338.00 578.99 m 338.00 554.59 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 568.49 Tm (Carrega os JSONs processados, fornece rotas de ingredientes,) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 559.79 Tm (formula\347\365es, fun\347\365es, qualidade e restri\347\365es. Porta padr\343o 8000.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 554.59 m 553.28 554.59 l S Q
+q 1.000 1.000 1.000 rg 42.00 521.49 511.28 33.10 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 544.09 Tm (Servi\347o da Frente C) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 150.00 554.59 m 150.00 521.49 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 544.09 Tm (Referenciado pelo Workbench em http://127.0.0.1:8007) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 338.00 554.59 m 338.00 521.49 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 544.09 Tm (O cat\341logo de contratos est\341 em) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 535.39 Tm (datahub/src/frentes/catalogoC.ts; a implementa\347\343o do servi\347o e) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 526.69 Tm (seus arquivos de dados n\343o est\343o neste reposit\363rio.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 521.49 m 553.28 521.49 l S Q
+BT /F2 10.00 Tf 0.090 0.196 0.302 rg 1 0 0 1 42.00 497.49 Tm (Proposta para aprova\347\343o) Tj ET
+q 0.722 0.784 0.847 RG 0.65 w 42.00 494.49 m 553.28 494.49 l S Q
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 479.09 Tm (Manter Node.js/TypeScript como camada central de integra\347\343o e interface; manter FastAPI como servi\347o de dom\355nio/dados da Frente B. N\343o) Tj ET
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 467.89 Tm (s\343o duas implementa\347\365es concorrentes da mesma API: o Workbench Node.js j\341 registra as frentes e faz proxy, enquanto FastAPI fornece os) Tj ET
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 456.69 Tm (dados pr\363prios da Frente B. A proposta evita reescrever o motor de dados existente e define um \372nico ponto de entrada para a integra\347\343o.) Tj ET
+q 0.141 0.278 0.388 rg 42.00 432.89 511.28 17.00 re f Q
+BT /F2 7.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 46.50 439.39 Tm (Decis\343o) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 150.00 449.89 m 150.00 432.89 l S Q
+BT /F2 7.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 154.50 439.39 Tm (Estado) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 338.00 449.89 m 338.00 432.89 l S Q
+BT /F2 7.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 342.50 439.39 Tm (Evid\352ncia/a\347\343o para fechar) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 432.89 m 553.28 432.89 l S Q
+q 1.000 1.000 1.000 rg 42.00 408.49 511.28 24.40 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 422.39 Tm (Node.js/TypeScript ser\341 a) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 413.69 Tm (camada central de integra\347\343o?) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 150.00 432.89 m 150.00 408.49 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 422.39 Tm (Proposta \227 aprova\347\343o pendente) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 338.00 432.89 m 338.00 408.49 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 422.39 Tm (Aprova\347\343o do respons\341vel t\351cnico/produto registrada com nome,) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 413.69 Tm (data e vers\343o.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 408.49 m 553.28 408.49 l S Q
+q 0.949 0.965 0.980 rg 42.00 384.09 511.28 24.40 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 397.99 Tm (FastAPI continuar\341 como API de) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 389.29 Tm (dados da Frente B?) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 150.00 408.49 m 150.00 384.09 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 397.99 Tm (Implementado \227 homologa\347\343o formal pendente) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 338.00 408.49 m 338.00 384.09 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 397.99 Tm (Confirmar contrato, opera\347\343o e ciclo de vida do servi\347o.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 384.09 m 553.28 384.09 l S Q
+q 1.000 1.000 1.000 rg 42.00 359.69 511.28 24.40 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 373.59 Tm (FastAPI ou Node.js \351 a stack) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 364.89 Tm (central homologada?) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 150.00 384.09 m 150.00 359.69 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 373.59 Tm (N\343o h\341 homologa\347\343o formal registrada) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 338.00 384.09 m 338.00 359.69 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 373.59 Tm (N\343o apresentar esta proposta como decis\343o assinada at\351 a) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 364.89 Tm (aprova\347\343o.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 359.69 m 553.28 359.69 l S Q
+BT /F2 13.00 Tf 0.090 0.196 0.302 rg 1 0 0 1 42.00 332.69 Tm (2. Empacotamento Docker) Tj ET
+q 0.722 0.784 0.847 RG 0.65 w 42.00 328.69 m 553.28 328.69 l S Q
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 313.29 Tm (Estado atual: n\343o h\341 Dockerfile, compose.yaml/docker-compose.yml nem .dockerignore no reposit\363rio. Portanto, a arquitetura abaixo \351 a) Tj ET
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 302.09 Tm (proposta de empacotamento, n\343o uma imagem j\341 constru\355da ou homologada.) Tj ET
+BT /F2 10.00 Tf 0.090 0.196 0.302 rg 1 0 0 1 42.00 280.29 Tm (Topologia proposta) Tj ET
+q 0.722 0.784 0.847 RG 0.65 w 42.00 277.29 m 553.28 277.29 l S Q
+q 0.141 0.278 0.388 rg 42.00 253.29 511.28 17.00 re f Q
+BT /F2 7.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 46.50 259.79 Tm (Servi\347o Compose) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 150.00 270.29 m 150.00 253.29 l S Q
+BT /F2 7.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 154.50 259.79 Tm (Imagem/conte\372do) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 338.00 270.29 m 338.00 253.29 l S Q
+BT /F2 7.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 342.50 259.79 Tm (Rede e configura\347\343o) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 253.29 m 553.28 253.29 l S Q
+q 1.000 1.000 1.000 rg 42.00 220.19 511.28 33.10 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 242.79 Tm (datahub) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 150.00 253.29 m 150.00 220.19 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 242.79 Tm (Node.js/TypeScript: compilar datahub/src e servir) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 234.09 Tm (datahub/public no mesmo servi\347o. Instalar a partir de) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 225.39 Tm (datahub/package-lock.json com npm ci.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 338.00 253.29 m 338.00 220.19 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 242.79 Tm (Publicar a porta 3000. Configurar FRENTE B API) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 234.09 Tm (URL=http://api-frente-b:8000. Segredos \050GEMINI API KEY, NCBI API) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 225.39 Tm (KEY\051 somente por secret store/ambiente de execu\347\343o.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 220.19 m 553.28 220.19 l S Q
+q 0.949 0.965 0.980 rg 42.00 195.79 511.28 24.40 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 209.69 Tm (api-frente-b) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 150.00 220.19 m 150.00 195.79 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 209.69 Tm (Python/FastAPI: instalar requirements.txt e iniciar python) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 200.99 Tm (-m app.main.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 338.00 220.19 m 338.00 195.79 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 209.69 Tm (Escutar em 0.0.0.0:8000 dentro da rede Compose; n\343o publicar a porta) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 200.99 Tm (no host por padr\343o. Montar data/ como somente leitura.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 195.79 m 553.28 195.79 l S Q
+q 1.000 1.000 1.000 rg 42.00 145.29 511.28 50.50 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 185.29 Tm (frente-c) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 150.00 195.79 m 150.00 145.29 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 185.29 Tm (N\343o inclu\355do at\351 incorporar e revisar a implementa\347\343o de) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 176.59 Tm (Frente C.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 338.00 195.79 m 338.00 145.29 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 185.29 Tm (O endere\347o 127.0.0.1:8007 configurado hoje \351 loopback do pr\363prio) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 176.59 Tm (container e n\343o alcan\347ar\341 outro servi\347o. Se a Frente C for) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 167.89 Tm (empacotada, usar nome DNS Compose, por exemplo) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 159.19 Tm (http://frente-c:8007, ap\363s validar sua API e suas prote\347\365es de) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 150.49 Tm (origem.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 145.29 m 553.28 145.29 l S Q
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 127.89 Tm (O navegador acessa o Workbench; o Node.js acessa o FastAPI e os servi\347os externos pela rede. N\343o se deve tentar usar localhost entre) Tj ET
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 116.69 Tm (containers para referenciar outro container. Os arquivos data/processed/.json e entradas locais necess\341rias devem ser inclu\355dos na imagem) Tj ET
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 105.49 Tm (ou montados como volume de dados somente leitura. Segredos n\343o entram em imagem, camada de build, JSON, atalhos ou Git. Recomenda-se) Tj ET
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 94.29 Tm (executar como usu\341rio n\343o-root, fixar vers\365es de runtime/depend\352ncias, adicionar health checks e documentar backup/atualiza\347\343o dos) Tj ET
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 83.09 Tm (dados.) Tj ET
+q 0.843 0.871 0.906 RG 0.60 w 42.00 39.00 m 553.28 39.00 l S Q
+BT /F1 7.00 Tf 0.384 0.490 0.596 rg 1 0 0 1 42.00 24.00 Tm (Documento consolidado  |  22 dez 2026) Tj ET
+BT /F2 7.00 Tf 0.384 0.490 0.596 rg 1 0 0 1 539.28 24.00 Tm (1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 22843 >>
+stream
+BT /F2 7.20 Tf 0.282 0.396 0.506 rg 1 0 0 1 42.00 810.69 Tm (BIODESSERT DATAHUB  |  GOVERNANCA E VALIDACAO) Tj ET
+q 0.843 0.871 0.906 RG 0.60 w 42.00 798.89 m 553.28 798.89 l S Q
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 771.49 Tm (Crit\351rios m\355nimos antes de chamar Docker de homologado: build reproduz\355vel das duas imagens; teste de sa\372de e comunica\347\343o Node -> FastAPI;) Tj ET
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 760.29 Tm (confirma\347\343o de que consultas externas funcionam; valida\347\343o de volume somente leitura; confirma\347\343o de que nenhuma chave aparece em) Tj ET
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 749.09 Tm (logs/respostas/imagens; e decis\343o documentada sobre incluir ou n\343o a Frente C.) Tj ET
+BT /F2 13.00 Tf 0.090 0.196 0.302 rg 1 0 0 1 42.00 724.29 Tm (3. Dicion\341rio de dados m\355nimo) Tj ET
+q 0.722 0.784 0.847 RG 0.65 w 42.00 720.29 m 553.28 720.29 l S Q
+q 0.141 0.278 0.388 rg 42.00 696.29 511.28 17.00 re f Q
+BT /F2 7.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 46.50 702.79 Tm (Entidade/registro) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 150.00 713.29 m 150.00 696.29 l S Q
+BT /F2 7.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 154.50 702.79 Tm (Chaves e campos de rastreabilidade) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 338.00 713.29 m 338.00 696.29 l S Q
+BT /F2 7.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 342.50 702.79 Tm (Interpreta\347\343o e limite) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 696.29 m 553.28 696.29 l S Q
+q 1.000 1.000 1.000 rg 42.00 663.19 511.28 33.10 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 685.79 Tm (Ingrediente FDC) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 150.00 696.29 m 150.00 663.19 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 685.79 Tm (id \050ING-####\051, fontes[].fdc id, ndb number,) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 677.09 Tm (composicao[].componente, valor, unidade, fonte fdc id;) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 668.39 Tm (composi\347\343o por 100 g.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 338.00 696.29 m 338.00 663.19 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 685.79 Tm (O ID interno sequencial pode mudar quando o JSON \351 regenerado. Usar) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 677.09 Tm (o identificador USDA para rastreabilidade; Foundation/SR Legacy s\343o) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 668.39 Tm (unidos por ndb number, com prioridade documentada para Foundation.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 663.19 m 553.28 663.19 l S Q
+q 0.949 0.965 0.980 rg 42.00 621.39 511.28 41.80 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 652.69 Tm (Ingrediente funcional) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 150.00 663.19 m 150.00 621.39 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 652.69 Tm (id \050FUN-xxx\051, fontes[].id fonte,) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 643.99 Tm (fontes[].referencia/link/data consulta,) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 635.29 Tm (curadoria.situacao conferencia; fatos como energia, IDA e) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 626.59 Tm (situa\347\343o legal guardam valor e fonte.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 338.00 663.19 m 338.00 621.39 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 652.69 Tm ("a pesquisar", "a conferir" e "parcialmente conferido" s\343o estados) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 643.99 Tm (expl\355citos, n\343o valores confirmados. Faixas de artigos s\343o contexto) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 635.29 Tm (daquele estudo, n\343o recomenda\347\343o geral.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 621.39 m 553.28 621.39 l S Q
+q 1.000 1.000 1.000 rg 42.00 588.29 511.28 33.10 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 610.89 Tm (Aditivo INS) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 150.00 621.39 m 150.00 588.29 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 610.89 Tm (id \050ADI-<INS> quando novo\051, n\372mero INS, classes funcionais) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 602.19 Tm (e refer\352ncia Codex.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 338.00 621.39 m 338.00 588.29 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 610.89 Tm (Classe funcional poss\355vel do Codex n\343o prova uso no produto,) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 602.19 Tm (autoriza\347\343o para uma categoria brasileira nem conformidade) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 593.49 Tm (regulat\363ria.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 588.29 m 553.28 588.29 l S Q
+q 0.949 0.965 0.980 rg 42.00 546.49 511.28 41.80 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 577.79 Tm (Formula\347\343o/produto) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 150.00 588.29 m 150.00 546.49 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 577.79 Tm (id \050FORM-OFF-<c\363digo>, FORM-FDC-<id> ou FORM-ART-<id>\051,) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 569.09 Tm (tipo fonte, base, fontes[]; ingredientes preservam texto,) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 560.39 Tm (quantidade/unidade e origem da quantidade.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 338.00 588.29 m 338.00 546.49 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 577.79 Tm (R\363tulo, artigo e estimativa da plataforma s\343o evid\352ncias diferentes.) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 569.09 Tm (percentual estimado off n\343o \351 quantidade declarada nem medida) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 560.39 Tm (experimental. Correspond\352ncia por sin\364nimo n\343o prova identidade) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 551.69 Tm (qu\355mica/composicional.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 546.49 m 553.28 546.49 l S Q
+q 1.000 1.000 1.000 rg 42.00 513.39 511.28 33.10 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 535.99 Tm (Dado de API externa) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 150.00 546.49 m 150.00 513.39 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 535.99 Tm (URL/rota consultada, identificador aceito pelo endpoint,) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 527.29 Tm (resposta e data da consulta no Workbench.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 338.00 546.49 m 338.00 513.39 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 535.99 Tm (O cat\341logo n\343o congela o conte\372do da fonte. Para reprodutibilidade,) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 527.29 Tm (registrar endpoint, par\342metros n\343o secretos, instante,) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 518.59 Tm (vers\343o/data da base e licen\347a/termos aplic\341veis.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 513.39 m 553.28 513.39 l S Q
+q 0.949 0.965 0.980 rg 42.00 471.59 511.28 41.80 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 502.89 Tm (Tabelas da Frente C) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 150.00 513.39 m 150.00 471.59 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 502.89 Tm (O cat\341logo menciona POF, Freire, Kowalska, FCQ, Amazon) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 494.19 Tm (Reviews 2023, SOLID, \301vila e AI4Dairy; contratos incluem) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 154.50 485.49 Tm (/fontes, /dicionario e metodologias espec\355ficas.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 338.00 513.39 m 338.00 471.59 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 502.89 Tm (A implementa\347\343o e os arquivos dessas bases n\343o est\343o neste) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 494.19 Tm (checkout. A fonte exata, vers\343o, licen\347a e estado de cada coluna) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 485.49 Tm (devem ser confirmados no servi\347o da Frente C e registrados aqui) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 342.50 476.79 Tm (antes de homologar seus resultados.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 471.59 m 553.28 471.59 l S Q
+BT /F2 13.00 Tf 0.090 0.196 0.302 rg 1 0 0 1 42.00 444.59 Tm (4. Invent\341rio de origem, rastreabilidade e licen\347a) Tj ET
+q 0.722 0.784 0.847 RG 0.65 w 42.00 440.59 m 553.28 440.59 l S Q
+q 0.141 0.278 0.388 rg 42.00 416.59 511.28 17.00 re f Q
+BT /F2 6.40 Tf 1.000 1.000 1.000 rg 1 0 0 1 46.50 423.69 Tm (Arquivo/tabela ou servi\347o) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 433.59 m 136.00 416.59 l S Q
+BT /F2 6.40 Tf 1.000 1.000 1.000 rg 1 0 0 1 140.50 423.69 Tm (Origem rastre\341vel no reposit\363rio) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 433.59 m 273.00 416.59 l S Q
+BT /F2 6.40 Tf 1.000 1.000 1.000 rg 1 0 0 1 277.50 423.69 Tm (Licen\347a/condi\347\343o documentada) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 433.59 m 401.00 416.59 l S Q
+BT /F2 6.40 Tf 1.000 1.000 1.000 rg 1 0 0 1 405.50 423.69 Tm (Pend\352ncia) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 416.59 m 553.28 416.59 l S Q
+q 1.000 1.000 1.000 rg 42.00 369.09 511.28 47.50 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 406.69 Tm (data/raw/fdc/produtos.csv,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 398.59 Tm (nutrientes.csv,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 390.49 Tm (ingredientes.csv, produtos) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 382.39 Tm (excluidos.csv; amostra fdc) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 374.29 Tm (amostra.xlsx; resumo.txt) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 416.59 m 136.00 369.09 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 406.69 Tm (Extra\347\343o da API USDA FoodData Central; script) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 398.59 Tm (scripts/extracao/fdc.py. O resumo registra) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 390.49 Tm (data da extra\347\343o, buscas, IDs divergentes e) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 382.39 Tm (filtros.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 416.59 m 273.00 369.09 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 406.69 Tm (Documentada no README como dom\355nio) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 398.59 Tm (p\372blico/CC0; registros derivados guardam) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 390.49 Tm (fdc id, link e data.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 416.59 m 401.00 369.09 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 406.69 Tm (Confirmar os IDs divergentes anotados no resumo) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 398.59 Tm (antes de republicar os valores afetados. Atualizar) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 390.49 Tm (snapshots na pr\363xima extra\347\343o controlada.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 369.09 m 553.28 369.09 l S Q
+q 0.949 0.965 0.980 rg 42.00 337.79 511.28 31.30 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 359.19 Tm (data/processed/ingredientes) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 351.09 Tm (fdc.json) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 369.09 m 136.00 337.79 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 359.19 Tm (Gerado por scripts/gerar json/ingredientes) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 351.09 Tm (fdc.py a partir dos CSVs FDC; cada componente) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 342.99 Tm (aponta fonte fdc id.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 369.09 m 273.00 337.79 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 359.19 Tm (Herdada da fonte USDA.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 369.09 m 401.00 337.79 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 359.19 Tm (Conferir resultado do processo e preservar) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 351.09 Tm (resumo/vers\343o da extra\347\343o usada na gera\347\343o.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 337.79 m 553.28 337.79 l S Q
+q 1.000 1.000 1.000 rg 42.00 290.29 511.28 47.50 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 327.89 Tm (data/raw/off/produtos.csv,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 319.79 Tm (ingredientes.csv, aditivos.csv,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 311.69 Tm (produtos excluidos.csv, off) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 303.59 Tm (amostra.xlsx, resumo.txt,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 295.49 Tm (resumo off.txt) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 337.79 m 136.00 290.29 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 327.89 Tm (Open Food Facts; extra\347\365es por) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 319.79 Tm (scripts/extracao/off.py e/ou dump por) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 311.69 Tm (scripts/extracao/off dump.py. Os registros) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 303.59 Tm (de formula\347\343o preservam c\363digo, URL e data de) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 295.49 Tm (consulta.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 337.79 m 273.00 290.29 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 327.89 Tm (ODbL; atribuir a Open Food Facts) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 319.79 Tm (contributors e avaliar compartilhamento) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 311.69 Tm (pela mesma licen\347a para bases derivadas) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 303.59 Tm (publicadas.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 337.79 m 401.00 290.29 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 327.89 Tm (Registrar vers\343o/data do dump efetivamente usado) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 319.79 Tm (em cada JSON. N\343o misturar amostras de API com) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 311.69 Tm (dump integral sem identificar o m\351todo.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 290.29 m 553.28 290.29 l S Q
+q 0.949 0.965 0.980 rg 42.00 267.09 511.28 23.20 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 280.39 Tm (data/raw/off/dump/) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 290.29 m 136.00 267.09 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 280.39 Tm (Dump completo Open Food Facts utilizado por) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 272.29 Tm (off dump.py.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 290.29 m 273.00 267.09 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 280.39 Tm (Mesmos termos ODbL.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 290.29 m 401.00 267.09 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 280.39 Tm (Ignorado no Git; registrar URL, data e checksum do) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 272.29 Tm (arquivo em cada execu\347\343o de produ\347\343o.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 267.09 m 553.28 267.09 l S Q
+q 1.000 1.000 1.000 rg 42.00 211.49 511.28 55.60 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 257.19 Tm (data/processed/formulacoes.j) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 249.09 Tm (son) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 267.09 m 136.00 211.49 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 257.19 Tm (Derivado por scripts/gerar) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 249.09 Tm (json/formulacoes.py de Open Food Facts, USDA) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 240.99 Tm (FDC Branded e data/artigos/formulacoes) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 232.89 Tm (artigos.xlsx; metadados de cada registro) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 224.79 Tm (identificam base/DOI/URL/data quando) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 216.69 Tm (aplic\341vel.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 267.09 m 273.00 211.49 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 257.19 Tm (Combina licen\347as distintas; aplicar) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 249.09 Tm (atribui\347\343o e obriga\347\365es por registro/base.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 267.09 m 401.00 211.49 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 257.19 Tm (Fazer revis\343o de licen\347a e compatibilidade antes de) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 249.09 Tm (redistribuir o JSON agregado, especialmente para) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 240.99 Tm (artigos e cada fonte de produto.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 211.49 m 553.28 211.49 l S Q
+q 0.949 0.965 0.980 rg 42.00 172.09 511.28 39.40 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 201.59 Tm (data/artigos/formulacoes) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 193.49 Tm (artigos.xlsx, modelo) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 185.39 Tm (formulacoes artigos.xlsx) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 211.49 m 136.00 172.09 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 201.59 Tm (Transcri\347\343o de estudos publicados; as abas) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 193.49 Tm (guardam autores, ano, t\355tulo, DOI, link,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 185.39 Tm (p\341gina/tabela e data da consulta para cada) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 177.29 Tm (formula\347\343o.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 211.49 m 273.00 172.09 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 201.59 Tm (N\343o h\341 uma licen\347a \372nica documentada para) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 193.49 Tm (os artigos; copyright e permiss\365es) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 185.39 Tm (dependem de cada publica\347\343o e do uso dos) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 177.29 Tm (dados extra\355dos.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 211.49 m 401.00 172.09 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 201.59 Tm (Publicar um manifesto por estudo com DOI, p\341ginas,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 193.49 Tm (quem transcreveu, revis\343o, licen\347a/termo e) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 185.39 Tm (permiss\343o de redistribui\347\343o.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 172.09 m 553.28 172.09 l S Q
+q 1.000 1.000 1.000 rg 42.00 116.49 511.28 55.60 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 162.19 Tm (data/funcionais/fichas) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 154.09 Tm (ingredientes funcionais.xlsx e) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 145.99 Tm (data/processed/ingredientes) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 137.89 Tm (funcionais.json) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 172.09 m 136.00 116.49 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 162.19 Tm (Planilha interna de curadoria \050abas fichas e) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 154.09 Tm (fontes\051; sa\355da de scripts/gerar) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 145.99 Tm (json/ingredientes funcionais.py. Algumas) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 137.89 Tm (fontes oficiais aparecem em fontes;) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 129.79 Tm (descri\347\365es/valores de levantamento interno) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 121.69 Tm (s\343o explicitamente marcados como a conferir.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 172.09 m 273.00 116.49 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 162.19 Tm (Planilha e conte\372do interno: titularidade,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 154.09 Tm (autoriza\347\343o e condi\347\365es de) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 145.99 Tm (compartilhamento n\343o est\343o formalizadas) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 137.89 Tm (no reposit\363rio. Fontes externas obedecem) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 129.79 Tm (aos respectivos termos.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 172.09 m 401.00 116.49 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 162.19 Tm (Identificar autor\050es\051/respons\341vel, confirmar as) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 154.09 Tm (informa\347\365es sem fonte e obter assinatura de) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 145.99 Tm (revis\343o. O JSON j\341 marca parte dos registros como) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 137.89 Tm (parcialmente conferida.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 116.49 m 553.28 116.49 l S Q
+q 0.949 0.965 0.980 rg 42.00 77.09 511.28 39.40 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 106.59 Tm (data/ingredientes/aditivos) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 98.49 Tm (ins.csv,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 90.39 Tm (data/processed/aditivos) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 82.29 Tm (ins.json) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 116.49 m 136.00 77.09 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 106.59 Tm (Curadoria de n\372meros INS e classes da) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 98.49 Tm (refer\352ncia Codex; transforma\347\343o por) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 90.39 Tm (scripts/gerar json/aditivos ins.py.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 116.49 m 273.00 77.09 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 106.59 Tm (Refer\352ncia FAO/OMS/Codex; licen\347a de) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 98.49 Tm (reutiliza\347\343o do documento n\343o est\341) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 90.39 Tm (registrada em detalhe.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 116.49 m 401.00 77.09 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 106.59 Tm (Registrar vers\343o oficial consultada, p\341gina e) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 98.49 Tm (avalia\347\343o de reutiliza\347\343o. N\343o inferir autoriza\347\343o) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 90.39 Tm (brasileira a partir da classe Codex.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 77.09 m 553.28 77.09 l S Q
+q 0.843 0.871 0.906 RG 0.60 w 42.00 39.00 m 553.28 39.00 l S Q
+BT /F1 7.00 Tf 0.384 0.490 0.596 rg 1 0 0 1 42.00 24.00 Tm (Documento consolidado  |  22 dez 2026) Tj ET
+BT /F2 7.00 Tf 0.384 0.490 0.596 rg 1 0 0 1 539.28 24.00 Tm (2) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 23334 >>
+stream
+BT /F2 7.20 Tf 0.282 0.396 0.506 rg 1 0 0 1 42.00 810.69 Tm (BIODESSERT DATAHUB  |  GOVERNANCA E VALIDACAO) Tj ET
+q 0.843 0.871 0.906 RG 0.60 w 42.00 798.89 m 553.28 798.89 l S Q
+q 0.141 0.278 0.388 rg 42.00 762.89 511.28 17.00 re f Q
+BT /F2 6.40 Tf 1.000 1.000 1.000 rg 1 0 0 1 46.50 769.99 Tm (Arquivo/tabela ou servi\347o) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 779.89 m 136.00 762.89 l S Q
+BT /F2 6.40 Tf 1.000 1.000 1.000 rg 1 0 0 1 140.50 769.99 Tm (Origem rastre\341vel no reposit\363rio) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 779.89 m 273.00 762.89 l S Q
+BT /F2 6.40 Tf 1.000 1.000 1.000 rg 1 0 0 1 277.50 769.99 Tm (Licen\347a/condi\347\343o documentada) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 779.89 m 401.00 762.89 l S Q
+BT /F2 6.40 Tf 1.000 1.000 1.000 rg 1 0 0 1 405.50 769.99 Tm (Pend\352ncia) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 762.89 m 553.28 762.89 l S Q
+q 1.000 1.000 1.000 rg 42.00 707.29 511.28 55.60 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 752.99 Tm (data/ingredientes/funcoes.cs) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 744.89 Tm (v, sinonimos.csv, regras) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 736.79 Tm (restricoes.csv, restricoes) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 728.69 Tm (revisadas.csv, restricoes) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 720.59 Tm (para conferir.csv, relatorio) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 712.49 Tm (ligacao.csv) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 762.89 m 136.00 707.29 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 752.99 Tm (Vocabul\341rio, sin\364nimos, regras e decis\365es) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 744.89 Tm (locais de curadoria; gerados/consumidos por) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 736.79 Tm (scripts/gerar json/ e app/.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 762.89 m 273.00 707.29 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 752.99 Tm (Material curado pelo projeto; autor,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 744.89 Tm (aprovador e licen\347a de redistribui\347\343o n\343o) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 736.79 Tm (est\343o consistentes em todos os arquivos.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 762.89 m 401.00 707.29 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 752.99 Tm (Identificar respons\341vel, data, fonte da decis\343o e) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 744.89 Tm (estado de revis\343o para cada linha/vers\343o. Linhas "a) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 736.79 Tm (conferir" n\343o podem ser promovidas silenciosamente) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 728.69 Tm (a aprovadas.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 707.29 m 553.28 707.29 l S Q
+q 0.949 0.965 0.980 rg 42.00 667.89 511.28 39.40 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 697.39 Tm (data/processed/restricoes.js) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 689.29 Tm (on) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 707.29 m 136.00 667.89 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 697.39 Tm (Derivado de ingredientes, fichas, CSVs e) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 689.29 Tm (regras por scripts/gerar json/restricoes.py;) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 681.19 Tm (c\341lculos de formula\347\343o em app/restricoes.py.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 707.29 m 273.00 667.89 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 697.39 Tm (Herdada das fontes; textos legais devem) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 689.29 Tm (manter refer\352ncia normativa.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 707.29 m 401.00 667.89 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 697.39 Tm (Tratar como apoio de pesquisa. Confer\352ncia) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 689.29 Tm (automatizada ou regras conservadoras n\343o) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 681.19 Tm (equivalem a parecer legal nem a valida\347\343o) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 673.09 Tm (laboratorial.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 667.89 m 553.28 667.89 l S Q
+q 1.000 1.000 1.000 rg 42.00 644.69 511.28 23.20 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 657.99 Tm (docs/lista nutrientes) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 649.89 Tm (relevancia.xlsx) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 667.89 m 136.00 644.69 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 657.99 Tm (Planilha de apoio presente no checkout.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 667.89 m 273.00 644.69 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 657.99 Tm (N\343o informada no reposit\363rio.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 667.89 m 401.00 644.69 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 657.99 Tm (Registrar origem, autor, licen\347a e v\355nculo com os) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 649.89 Tm (campos da API.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 644.69 m 553.28 644.69 l S Q
+q 0.949 0.965 0.980 rg 42.00 605.29 511.28 39.40 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 634.79 Tm (FooDB) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 626.69 Tm (\050scripts/extracao/foodb.py,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 618.59 Tm (scripts/analises/comparacao) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 610.49 Tm (fdc foodb.py\051) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 644.69 m 136.00 605.29 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 634.79 Tm (Pipeline opcional; data/raw/foodb/ cont\351m) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 626.69 Tm (apenas .gitkeep no reposit\363rio.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 644.69 m 273.00 605.29 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 634.79 Tm (README registra uso acad\352mico livre e) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 626.69 Tm (permiss\343o dos autores para uso comercial.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 644.69 m 401.00 605.29 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 634.79 Tm (Nenhum dado FooDB \351 distribu\355do aqui; n\343o) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 626.69 Tm (usar/redistribuir sem validar os termos atuais.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 605.29 m 553.28 605.29 l S Q
+q 1.000 1.000 1.000 rg 42.00 557.79 511.28 47.50 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 595.39 Tm (MediaDive/DSMZ,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 587.29 Tm (ProbioMinDB/NSYSU e NCBI) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 579.19 Tm (Datasets v2) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 571.09 Tm (\050datahub/src/frentes/frente) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 562.99 Tm (A.ts, catalogoNcbi.ts\051) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 605.29 m 136.00 557.79 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 595.39 Tm (Consultas ao vivo pelo Workbench; o) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 587.29 Tm (endpoint/URL est\341 no cat\341logo. NCBI inclui) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 579.19 Tm (metadados de genomas, genes, taxonomia,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 571.09 Tm (BioSample, v\355rus e organelas.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 605.29 m 273.00 557.79 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 595.39 Tm (Consultar e registrar os termos/licen\347as) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 587.29 Tm (aplic\341veis de cada provedor e produto de) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 579.19 Tm (dados.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 605.29 m 401.00 557.79 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 595.39 Tm (Resposta ao vivo n\343o \351 snapshot validado. Registrar) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 587.29 Tm (data, vers\343o e par\342metros para qualquer resultado) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 579.19 Tm (citado.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 557.79 m 553.28 557.79 l S Q
+q 0.949 0.965 0.980 rg 42.00 510.29 511.28 47.50 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 547.89 Tm (POF, Freire, Kowalska, FCQ,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 539.79 Tm (Amazon Reviews 2023, SOLID,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 531.69 Tm (\301vila e AI4Dairy) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 557.79 m 136.00 510.29 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 547.89 Tm (Referenciados em) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 539.79 Tm (datahub/src/frentes/catalogoC.ts; os testes) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 531.69 Tm (validam contratos contra servi\347o configurado) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 523.59 Tm (localmente. Arquivos/implementa\347\343o de dados) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 515.49 Tm (n\343o est\343o presentes neste reposit\363rio.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 557.79 m 273.00 510.29 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 547.89 Tm (N\343o estabelecida neste checkout; algumas) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 539.79 Tm (fontes podem ter condi\347\365es pr\363prias ou) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 531.69 Tm (dados pessoais.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 557.79 m 401.00 510.29 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 547.89 Tm (Dono da Frente C deve fornecer invent\341rio por) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 539.79 Tm (tabela, URL/cita\347\343o, vers\343o, licen\347a,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 531.69 Tm (transforma\347\365es e aprova\347\343o de privacidade.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 510.29 m 553.28 510.29 l S Q
+BT /F2 13.00 Tf 0.090 0.196 0.302 rg 1 0 0 1 42.00 483.29 Tm (5. Quadro de valida\347\343o e pend\352ncias) Tj ET
+q 0.722 0.784 0.847 RG 0.65 w 42.00 479.29 m 553.28 479.29 l S Q
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 463.89 Tm (Use estes estados em relat\363rios e telas:) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 448.89 Tm (\225 Verifica\347\343o t\351cnica no reposit\363rio: teste, esquema ou auditoria autom\341tica passou; n\343o significa confirma\347\343o cient\355fica nem aprova\347\343o da) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 438.09 Tm (equipe.) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 423.29 Tm (\225 Revis\343o de conte\372do registrada: a fonte/decis\343o foi examinada e h\341 evid\352ncia, respons\341vel e data.) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 408.49 Tm (\225 Assinado/homologado: aprova\347\343o expl\355cita de respons\341vel autorizado, com escopo e vers\343o. Nenhuma assinatura geral das bases ou da stack) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 397.69 Tm (foi localizada no reposit\363rio.) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 382.89 Tm (\225 Pendente: fonte, licen\347a, n\372mero, cruzamento ou respons\341vel ainda precisa ser confirmado.) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 368.09 Tm (\225 Fixture/teste: dado artificial ou valor esperado usado apenas por teste; n\343o \351 observa\347\343o de produ\347\343o.) Tj ET
+q 0.141 0.278 0.388 rg 42.00 343.49 511.28 17.00 re f Q
+BT /F2 6.40 Tf 1.000 1.000 1.000 rg 1 0 0 1 46.50 350.59 Tm (Item) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 360.49 m 136.00 343.49 l S Q
+BT /F2 6.40 Tf 1.000 1.000 1.000 rg 1 0 0 1 140.50 350.59 Tm (Evid\352ncia dispon\355vel) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 360.49 m 273.00 343.49 l S Q
+BT /F2 6.40 Tf 1.000 1.000 1.000 rg 1 0 0 1 277.50 350.59 Tm (Estado correto) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 360.49 m 401.00 343.49 l S Q
+BT /F2 6.40 Tf 1.000 1.000 1.000 rg 1 0 0 1 405.50 350.59 Tm (Para fechar) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 343.49 m 553.28 343.49 l S Q
+q 1.000 1.000 1.000 rg 42.00 304.09 511.28 39.40 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 333.59 Tm (FDC: coleta e jun\347\343o) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 325.49 Tm (Foundation/SR Legacy) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 343.49 m 136.00 304.09 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 333.59 Tm (Script registra chave de jun\347\343o, preced\352ncia) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 325.49 Tm (e ID da fonte por nutriente;) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 317.39 Tm (data/raw/fdc/resumo.txt registra) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 309.29 Tm (confer\352ncia e diverg\352ncias de IDs.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 343.49 m 273.00 304.09 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 333.59 Tm (Processo t\351cnico documentado; revis\343o de) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 325.49 Tm (diverg\352ncias pendente; sem assinatura no) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 317.39 Tm (reposit\363rio.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 343.49 m 401.00 304.09 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 333.59 Tm (Validar individualmente IDs de Laranja, Leite) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 325.49 Tm (integral e Leite em p\363 integral anotados como) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 317.39 Tm (divergentes; assinar snapshot de entrada/sa\355da.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 304.09 m 553.28 304.09 l S Q
+q 0.949 0.965 0.980 rg 42.00 272.79 511.28 31.30 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 294.19 Tm (Open Food Facts) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 304.09 m 136.00 272.79 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 294.19 Tm (Extra\347\343o e resumo preservam fonte, c\363digo e) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 286.09 Tm (data; rotina de liga\347\343o e crit\351rios de exclus\343o) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 277.99 Tm (est\343o em scripts/README.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 304.09 m 273.00 272.79 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 294.19 Tm (Rastreabilidade parcial;) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 286.09 Tm (cobertura/duplicidade e atualiza\347\343o variam) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 277.99 Tm (por snapshot; sem assinatura.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 304.09 m 401.00 272.79 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 294.19 Tm (Reconciliar m\351todo API vs dump, data/checksum,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 286.09 Tm (c\363digos duplicados e licen\347a ODbL de cada publica\347\343o) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 277.99 Tm (derivada.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 272.79 m 553.28 272.79 l S Q
+q 1.000 1.000 1.000 rg 42.00 241.49 511.28 31.30 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 262.89 Tm (Formula\347\365es de artigos) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 272.79 m 136.00 241.49 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 262.89 Tm (Planilha guarda DOI/p\341gina e par\342metros;) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 254.79 Tm (app/qualidade.py e /qualidade/artigos) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 246.69 Tm (verificam campos, somas e pend\352ncias.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 272.79 m 273.00 241.49 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 262.89 Tm (Auditoria automatizada dispon\355vel;) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 254.79 Tm (extra\347\343o e interpreta\347\343o cient\355fica) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 246.69 Tm (precisam revis\343o humana por artigo.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 272.79 m 401.00 241.49 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 262.89 Tm (Fechar n\355veis conferir, completar e informativo,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 254.79 Tm (registrar revisor e validar transcri\347\343o contra) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 246.69 Tm (tabela/figura original.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 241.49 m 553.28 241.49 l S Q
+q 0.949 0.965 0.980 rg 42.00 210.19 511.28 31.30 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 231.59 Tm (Ingredientes funcionais) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 241.49 m 136.00 210.19 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 231.59 Tm (JSON marca fontes e situacao conferencia; h\341) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 223.49 Tm (valores descritos como levantamento) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 215.39 Tm (interno/a conferir.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 241.49 m 273.00 210.19 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 231.59 Tm (Parcialmente conferido por registro; n\343o) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 223.49 Tm (homologado como conjunto.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 241.49 m 401.00 210.19 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 231.59 Tm (Resolver a pesquisar, confirmar valores sem fonte,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 223.49 Tm (situa\347\343o legal por categoria e identificar quem) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 215.39 Tm (assina a planilha.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 210.19 m 553.28 210.19 l S Q
+q 1.000 1.000 1.000 rg 42.00 178.89 511.28 31.30 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 200.29 Tm (Restri\347\365es e regras) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 210.19 m 136.00 178.89 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 200.29 Tm (H\341 CSV de revis\343o e CSV separado para) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 192.19 Tm (confer\352ncia; API de qualidade exp\365e) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 184.09 Tm (pend\352ncias.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 210.19 m 273.00 178.89 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 200.29 Tm (Revis\343o parcial; n\343o \351 certifica\347\343o) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 192.19 Tm (regulat\363ria ou de r\363tulo.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 210.19 m 401.00 178.89 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 200.29 Tm (Fechar cada pend\352ncia com evid\352ncia; manter "n\343o) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 192.19 Tm (determinado" quando dados s\343o incompletos.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 178.89 m 553.28 178.89 l S Q
+q 0.949 0.965 0.980 rg 42.00 123.29 511.28 55.60 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 168.99 Tm (Probio Matrix / n\372meros) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 160.89 Tm (divulgados) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 178.89 m 136.00 123.29 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 168.99 Tm (Este checkout cont\351m compatibilidade de) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 160.89 Tm (configura\347\343o com PROBIO MATRIX API URL e) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 152.79 Tm (migra\347\343o de um nome antigo de prefer\352ncia) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 144.69 Tm (local; tamb\351m cadastra o portal ProbioMinDB.) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 136.59 Tm (N\343o h\341 tabela/snapshot/relat\363rio de m\351tricas) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 128.49 Tm (Probio Matrix neste reposit\363rio.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 178.89 m 273.00 123.29 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 168.99 Tm (Pendente de identifica\347\343o e confirma\347\343o;) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 160.89 Tm (esses nomes legados n\343o provam origem nem) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 152.79 Tm (validade dos n\372meros.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 178.89 m 401.00 123.29 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 168.99 Tm (Confirmar se Probio Matrix \351 fonte distinta de) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 160.89 Tm (ProbioMinDB, URL oficial, vers\343o, m\351todo,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 152.79 Tm (denominadores, unidade, licen\347a e respons\341vel pelos) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 144.69 Tm (n\372meros.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 123.29 m 553.28 123.29 l S Q
+q 1.000 1.000 1.000 rg 42.00 67.69 511.28 55.60 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 113.39 Tm (Amazon Reviews 2023) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 123.29 m 136.00 67.69 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 113.39 Tm (O cat\341logo descreve rotas de produtos,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 105.29 Tm (avalia\347\365es, percep\347\365es e experi\352ncias;) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 97.19 Tm (polaridade \351 automatizada.) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 89.09 Tm (tests/frenteC.test.ts cont\351m contagens) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 80.99 Tm (esperadas de cat\341logo/contrato, n\343o uma) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 72.89 Tm (extra\347\343o independente da base de produ\347\343o.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 123.29 m 273.00 67.69 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 113.39 Tm (Contrato documentado; snapshot,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 105.29 Tm (duplicidade e valida\347\343o de sentimento n\343o) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 97.19 Tm (demonstrados neste checkout.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 123.29 m 401.00 67.69 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 113.39 Tm (Registrar identificador e release exatos do) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 105.29 Tm (dataset, licen\347as, datas, recortes, linhas de) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 97.19 Tm (entrada/sa\355da e auditoria da classifica\347\343o) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 89.09 Tm (automatizada.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 67.69 m 553.28 67.69 l S Q
+q 0.843 0.871 0.906 RG 0.60 w 42.00 39.00 m 553.28 39.00 l S Q
+BT /F1 7.00 Tf 0.384 0.490 0.596 rg 1 0 0 1 42.00 24.00 Tm (Documento consolidado  |  22 dez 2026) Tj ET
+BT /F2 7.00 Tf 0.384 0.490 0.596 rg 1 0 0 1 539.28 24.00 Tm (3) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 12264 >>
+stream
+BT /F2 7.20 Tf 0.282 0.396 0.506 rg 1 0 0 1 42.00 810.69 Tm (BIODESSERT DATAHUB  |  GOVERNANCA E VALIDACAO) Tj ET
+q 0.843 0.871 0.906 RG 0.60 w 42.00 798.89 m 553.28 798.89 l S Q
+q 0.141 0.278 0.388 rg 42.00 762.89 511.28 17.00 re f Q
+BT /F2 6.40 Tf 1.000 1.000 1.000 rg 1 0 0 1 46.50 769.99 Tm (Item) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 779.89 m 136.00 762.89 l S Q
+BT /F2 6.40 Tf 1.000 1.000 1.000 rg 1 0 0 1 140.50 769.99 Tm (Evid\352ncia dispon\355vel) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 779.89 m 273.00 762.89 l S Q
+BT /F2 6.40 Tf 1.000 1.000 1.000 rg 1 0 0 1 277.50 769.99 Tm (Estado correto) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 779.89 m 401.00 762.89 l S Q
+BT /F2 6.40 Tf 1.000 1.000 1.000 rg 1 0 0 1 405.50 769.99 Tm (Para fechar) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 762.89 m 553.28 762.89 l S Q
+q 0.949 0.965 0.980 rg 42.00 723.49 511.28 39.40 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 752.99 Tm (Sobreposi\347\343o Amazon x) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 744.89 Tm (OFF/FDC e entre fontes) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 762.89 m 136.00 723.49 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 752.99 Tm (H\341 c\363digos de produto \050por exemplo, ASIN,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 744.89 Tm (GTIN/c\363digo de barras e IDs de fonte\051 em) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 736.79 Tm (fam\355lias diferentes; n\343o h\341 relat\363rio) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 728.69 Tm (versionado de interse\347\343o entre essas bases.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 762.89 m 273.00 723.49 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 752.99 Tm (Pendente; n\343o afirmar que h\341 ou n\343o h\341) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 744.89 Tm (duplicatas.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 762.89 m 401.00 723.49 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 752.99 Tm (Medir interse\347\365es com chaves normalizadas,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 744.89 Tm (preservar chave e fonte originais, distinguir) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 736.79 Tm (produto, variante, an\372ncio, avalia\347\343o e lote; revisar) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 728.69 Tm (falsos positivos e publicar contagens por regra.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 723.49 m 553.28 723.49 l S Q
+q 1.000 1.000 1.000 rg 42.00 684.09 511.28 39.40 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 713.59 Tm (Cruzamentos entre frentes) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 723.49 m 136.00 684.09 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 713.59 Tm (O Workbench registra/proxy consultas; o) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 705.49 Tm (leitor de IA diz n\343o cruzar fontes. N\343o h\341) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 697.39 Tm (protocolo ou relat\363rio assinado de valida\347\343o) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 689.29 Tm (cient\355fica entre frentes.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 723.49 m 273.00 684.09 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 713.59 Tm (N\343o homologado.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 723.49 m 401.00 684.09 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 713.59 Tm (Definir hip\363tese, unidade observacional, chaves e) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 705.49 Tm (crit\351rios antes de cruzar; validar origem,) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 697.39 Tm (temporalidade e denominadores por fonte e obter) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 689.29 Tm (revis\343o cient\355fica.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 684.09 m 553.28 684.09 l S Q
+q 0.949 0.965 0.980 rg 42.00 644.69 511.28 39.40 re f Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 674.19 Tm (Testes e fixtures) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 136.00 684.09 m 136.00 644.69 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 674.19 Tm (Testes FastAPI usam dados m\355nimos artificiais) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 666.09 Tm (conforme README; testes do DataHub) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 657.99 Tm (verificam contratos e incluem valores) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 140.50 649.89 Tm (esperados.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 273.00 684.09 m 273.00 644.69 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 674.19 Tm (Somente teste; nunca dado de) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 277.50 666.09 Tm (usu\341rio/produ\347\343o.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 401.00 684.09 m 401.00 644.69 l S Q
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 674.19 Tm (Isolar fixtures e rotul\341-los como sint\351ticos em) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 666.09 Tm (sa\355das de demonstra\347\343o; n\343o usar seus totais como) Tj ET
+BT /F1 6.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 405.50 657.99 Tm (resultados reais.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 644.69 m 553.28 644.69 l S Q
+BT /F2 10.00 Tf 0.090 0.196 0.302 rg 1 0 0 1 42.00 620.69 Tm (Regra de duplicidade para Amazon Reviews 2023) Tj ET
+q 0.722 0.784 0.847 RG 0.65 w 42.00 617.69 m 553.28 617.69 l S Q
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 602.29 Tm (N\343o deduplicar somente pelo nome de produto. Registrar separadamente dataset id/release, identificador de review, ASIN, ASIN pai/variante,) Tj ET
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 591.09 Tm (c\363digo de barras/GTIN quando dispon\355vel, origem e timestamp. A mesma avalia\347\343o pode aparecer em vers\365es/reprocessamentos do mesmo) Tj ET
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 579.89 Tm (dataset; o mesmo produto pode existir em OFF/FDC sem que isso seja uma avalia\347\343o duplicada. Publicar:) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 564.89 Tm (1. duplicatas exatas de review pela chave est\341vel da avalia\347\343o;) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 550.09 Tm (2. poss\355veis duplicatas de produto por ASIN/c\363digo normalizado, separadas de avalia\347\365es;) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 535.29 Tm (3. correspond\352ncias aproximadas por nome/marca apenas como candidatas para revis\343o manual;) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 520.49 Tm (4. inclus\365es/exclus\365es e regras aplicadas, com dataset release e denominadores.) Tj ET
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 504.49 Tm (As avalia\347\365es Amazon s\343o relatos observacionais/autoselecionados. Contagem, nota, texto, polaridade ou categoria n\343o demonstram aceita\347\343o) Tj ET
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 493.29 Tm (representativa, causalidade, benef\355cio \340 sa\372de nem efic\341cia cl\355nica.) Tj ET
+BT /F2 13.00 Tf 0.090 0.196 0.302 rg 1 0 0 1 42.00 468.49 Tm (6. Limites de interpreta\347\343o cient\355fica) Tj ET
+q 0.722 0.784 0.847 RG 0.65 w 42.00 464.49 m 553.28 464.49 l S Q
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 449.29 Tm (\225 Men\347\343o em r\363tulo de cultura ou microrganismo n\343o comprova viabilidade, dose, identidade de cepa nem efeito probi\363tico.) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 434.49 Tm (\225 Correspond\352ncia de um ingrediente por texto/sin\364nimo \351 uma liga\347\343o para navega\347\343o, n\343o uma confirma\347\343o de composi\347\343o qu\355mica ou) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 423.69 Tm (equival\352ncia.) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 408.89 Tm (\225 Classe funcional Codex n\343o demonstra fun\347\343o efetiva no produto, permiss\343o de uso na categoria ou conformidade com regra brasileira.) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 394.09 Tm (\225 Associa\347\343o/correla\347\343o, coocorr\352ncia, avalia\347\343o de consumidor e sa\355da automatizada de sentimento n\343o provam mecanismo, causalidade,) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 383.29 Tm (prefer\352ncia da popula\347\343o ou efeito experimental.) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 368.49 Tm (\225 Resultados de artigo devem conservar m\351todo, condi\347\343o, unidade, armazenamento e limita\347\365es do estudo. N\343o generalizar condi\347\365es) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 357.69 Tm (experimentais para recomenda\347\343o de formula\347\343o.) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 342.89 Tm (\225 Resposta Gemini/LLM \351 uma transforma\347\343o de texto, n\343o fonte cient\355fica, anota\347\343o assinada, valida\347\343o experimental nem substituto da fonte) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 332.09 Tm (original.) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 317.29 Tm (\225 Aus\352ncia de dado significa n\343o informado/n\343o determinado, n\343o aus\352ncia do fen\364meno.) Tj ET
+BT /F2 13.00 Tf 0.090 0.196 0.302 rg 1 0 0 1 42.00 291.69 Tm (7. Proxy, Gemini e privacidade) Tj ET
+q 0.722 0.784 0.847 RG 0.65 w 42.00 287.69 m 553.28 287.69 l S Q
+BT /F2 10.00 Tf 0.090 0.196 0.302 rg 1 0 0 1 42.00 265.69 Tm (Fluxo atual verificado) Tj ET
+q 0.722 0.784 0.847 RG 0.65 w 42.00 262.69 m 553.28 262.69 l S Q
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 247.49 Tm (1. POST /api/proxy/request aceita m\351todo, URL, cabe\347alhos, query, corpo e frente. O proxy os encaminha ao destino e devolve URL resolvida,) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 236.69 Tm (cabe\347alhos e corpo/resposta bruta \340 interface.) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 221.89 Tm (2. A leitura Gemini \351 uma a\347\343o expl\355cita separada \050POST /api/ai/read\051. A interface envia frenteId, m\351todo, URL resolvida, status, contentType e) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 211.09 Tm (response.data; n\343o envia ao leitor os cabe\347alhos nem o corpo da requisi\347\343o.) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 196.29 Tm (3. Com Gemini configurado, o servi\347o inclui os metadados acima e serializa o payload de resposta at\351 os primeiros 32.000 caracteres. N\343o h\341) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 185.49 Tm (allowlist de campos nem redator geral de dados pessoais antes do envio.) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 170.69 Tm (4. A Frente C usa inspetor local. Sem GEMINI API KEY, as demais frentes tamb\351m usam inspetor local. Isso n\343o substitui a revis\343o de conte\372do) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 159.89 Tm (antes de configurar Gemini.) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 145.09 Tm (5. O limite de 32.000 caracteres \351 truncamento, n\343o anonimiza\347\343o. URLs/query e dados retornados podem conter identificadores ou segredos. A) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 134.29 Tm (chave NCBI anexada pelo servidor \351 ocultada na resposta do proxy, mas credenciais fornecidas pelo usu\341rio n\343o devem ser inseridas em) Tj ET
+BT /F1 8.20 Tf 0.149 0.204 0.271 rg 1 0 0 1 50.00 123.49 Tm (consultas nem presumidas seguras.) Tj ET
+BT /F2 10.00 Tf 0.090 0.196 0.302 rg 1 0 0 1 42.00 100.89 Tm (Pol\355tica m\355nima proposta antes do envio ao Gemini) Tj ET
+q 0.722 0.784 0.847 RG 0.65 w 42.00 97.89 m 553.28 97.89 l S Q
+q 0.141 0.278 0.388 rg 42.00 73.89 511.28 17.00 re f Q
+BT /F2 7.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 46.50 80.39 Tm (Permitido ap\363s curadoria) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 297.64 90.89 m 297.64 73.89 l S Q
+BT /F2 7.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 302.14 80.39 Tm (N\343o enviar sem avalia\347\343o/curadoria e autoriza\347\343o espec\355ficas) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 73.89 m 553.28 73.89 l S Q
+q 0.843 0.871 0.906 RG 0.60 w 42.00 39.00 m 553.28 39.00 l S Q
+BT /F1 7.00 Tf 0.384 0.490 0.596 rg 1 0 0 1 42.00 24.00 Tm (Documento consolidado  |  22 dez 2026) Tj ET
+BT /F2 7.00 Tf 0.384 0.490 0.596 rg 1 0 0 1 539.28 24.00 Tm (4) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 7203 >>
+stream
+BT /F2 7.20 Tf 0.282 0.396 0.506 rg 1 0 0 1 42.00 810.69 Tm (BIODESSERT DATAHUB  |  GOVERNANCA E VALIDACAO) Tj ET
+q 0.843 0.871 0.906 RG 0.60 w 42.00 798.89 m 553.28 798.89 l S Q
+q 0.141 0.278 0.388 rg 42.00 762.89 511.28 17.00 re f Q
+BT /F2 7.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 46.50 769.39 Tm (Permitido ap\363s curadoria) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 297.64 779.89 m 297.64 762.89 l S Q
+BT /F2 7.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 302.14 769.39 Tm (N\343o enviar sem avalia\347\343o/curadoria e autoriza\347\343o espec\355ficas) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 762.89 m 553.28 762.89 l S Q
+q 1.000 1.000 1.000 rg 42.00 703.69 511.28 59.20 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 752.39 Tm (Campos estritamente necess\341rios, provenientes de fonte p\372blica e licenciada para) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 743.69 Tm (o uso; metadados bibliogr\341ficos p\372blicos; atributos n\343o pessoais e agregados;) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 734.99 Tm (valores/unidades cuja interpreta\347\343o e proveni\352ncia foram revisadas.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 297.64 762.89 m 297.64 703.69 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 302.14 752.39 Tm (Chaves de API, tokens, cabe\347alhos Authorization/cookies, URLs com credenciais ou) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 302.14 743.69 Tm (par\342metros secretos; nomes, e-mails, usernames, IDs de autores/revisores ou) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 302.14 734.99 Tm (outros identificadores; texto bruto de avalia\347\365es/reviews e conte\372do livre;) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 302.14 726.29 Tm (localiza\347\343o precisa; dados pessoais ou sens\355veis; dados de participantes; dados) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 302.14 717.59 Tm (laboratoriais n\343o publicados, formula\347\365es confidenciais ou material de parceiro) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 302.14 708.89 Tm (sem autoriza\347\343o.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 703.69 m 553.28 703.69 l S Q
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 686.29 Tm (Antes de habilitar Gemini para uma fonte, documentar finalidade, base legal/consentimento quando aplic\341vel, licen\347a/termos do provedor e) Tj ET
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 675.09 Tm (condi\347\365es do servi\347o de IA \050reten\347\343o, treinamento, regi\343o e contrato\051. Implementar allowlist por endpoint/campo, remo\347\343o de identificadores,) Tj ET
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 663.89 Tm (agrega\347\343o e teste de vazamento; se n\343o houver aprova\347\343o, usar apenas o inspetor local. N\343o encaminhar para IA automaticamente.) Tj ET
+BT /F2 13.00 Tf 0.090 0.196 0.302 rg 1 0 0 1 42.00 639.09 Tm (8. Checklist de homologa\347\343o e respons\341veis) Tj ET
+q 0.722 0.784 0.847 RG 0.65 w 42.00 635.09 m 553.28 635.09 l S Q
+q 0.141 0.278 0.388 rg 42.00 611.09 511.28 17.00 re f Q
+BT /F2 7.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 46.50 617.59 Tm (A\347\343o de fechamento) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 297.64 628.09 m 297.64 611.09 l S Q
+BT /F2 7.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 302.14 617.59 Tm (Evid\352ncia exigida) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 611.09 m 553.28 611.09 l S Q
+q 1.000 1.000 1.000 rg 42.00 594.09 511.28 17.00 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 600.59 Tm (Aprovar stack central e fronteira dos servi\347os) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 297.64 611.09 m 297.64 594.09 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 302.14 600.59 Tm (Decis\343o assinada pelo respons\341vel t\351cnico, com data, vers\343o e diagrama.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 594.09 m 553.28 594.09 l S Q
+q 0.949 0.965 0.980 rg 42.00 569.69 511.28 24.40 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 583.59 Tm (Aprovar empacotamento Docker) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 297.64 594.09 m 297.64 569.69 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 302.14 583.59 Tm (Dockerfile/Compose implementados, build/testes em ambiente limpo e checklist de) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 302.14 574.89 Tm (segredos/volumes/rede aprovado.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 569.69 m 553.28 569.69 l S Q
+q 1.000 1.000 1.000 rg 42.00 545.29 511.28 24.40 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 559.19 Tm (Completar dicion\341rio de fontes da Frente C) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 297.64 569.69 m 297.64 545.29 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 302.14 559.19 Tm (Por arquivo/tabela: origem oficial, vers\343o, respons\341vel, janela temporal, licen\347a,) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 302.14 550.49 Tm (transforma\347\343o e classifica\347\343o de privacidade.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 545.29 m 553.28 545.29 l S Q
+q 0.949 0.965 0.980 rg 42.00 520.89 511.28 24.40 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 534.79 Tm (Validar n\372meros Probio Matrix e integra\347\343o entre frentes) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 297.64 545.29 m 297.64 520.89 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 302.14 534.79 Tm (Fonte identificada, m\351todo reproduz\355vel, denominadores, checagem independente e) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 302.14 526.09 Tm (assinatura cient\355fica.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 520.89 m 553.28 520.89 l S Q
+q 1.000 1.000 1.000 rg 42.00 496.49 511.28 24.40 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 510.39 Tm (Resolver duplicidades Amazon Reviews 2023) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 297.64 520.89 m 297.64 496.49 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 302.14 510.39 Tm (Release exato, chaves de compara\347\343o, relat\363rio de sobreposi\347\343o e revis\343o de) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 302.14 501.69 Tm (casos amb\355guos.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 496.49 m 553.28 496.49 l S Q
+q 0.949 0.965 0.980 rg 42.00 472.09 511.28 24.40 re f Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 46.50 485.99 Tm (Aprovar fluxo Gemini) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 297.64 496.49 m 297.64 472.09 l S Q
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 302.14 485.99 Tm (Lista de campos permitidos por fonte, avalia\347\343o de privacidade/termos e evid\352ncia) Tj ET
+BT /F1 7.00 Tf 0.149 0.204 0.271 rg 1 0 0 1 302.14 477.29 Tm (de que campos bloqueados n\343o chegam ao provedor.) Tj ET
+q 0.851 0.886 0.925 RG 0.35 w 42.00 472.09 m 553.28 472.09 l S Q
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 454.69 Tm (Atualizar este documento junto com cada snapshot de dados homologado. A aprova\347\343o deve citar commit/tag ou checksums dos arquivos) Tj ET
+BT /F1 8.40 Tf 0.149 0.204 0.271 rg 1 0 0 1 42.00 443.49 Tm (validados; n\343o reutilizar uma assinatura para uma nova extra\347\343o ou nova vers\343o de dataset.) Tj ET
+q 0.843 0.871 0.906 RG 0.60 w 42.00 39.00 m 553.28 39.00 l S Q
+BT /F1 7.00 Tf 0.384 0.490 0.596 rg 1 0 0 1 42.00 24.00 Tm (Documento consolidado  |  22 dez 2026) Tj ET
+BT /F2 7.00 Tf 0.384 0.490 0.596 rg 1 0 0 1 539.28 24.00 Tm (5) Tj ET
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000021 00000 n 
+0000000070 00000 n 
+0000000153 00000 n 
+0000000250 00000 n 
+0000000352 00000 n 
+0000000494 00000 n 
+0000014007 00000 n 
+0000014149 00000 n 
+0000037045 00000 n 
+0000037188 00000 n 
+0000060576 00000 n 
+0000060720 00000 n 
+0000073038 00000 n 
+0000073182 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+80438
+%%EOF
